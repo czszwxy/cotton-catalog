@@ -88,7 +88,7 @@ function productView(p) {
       <div><dt>Колір</dt><dd>${esc(p.color)}</dd></div>
       <div><dt>Магазин</dt><dd>${esc(p.store_name)} — ${SELLER[p.seller_type] || ''}${p.seller_name ? `<div class="note">Продавець: ${esc(p.seller_name)}</div>` : ''}${st.legal_entity ? `<div class="note">${esc(st.legal_entity)}</div>` : ''}<div class="note">Перевірено ${esc(date)} · артикул ${esc(p.article)}</div></dd></div>
     </dl>
-    <div class="go"><button class="btn-yellow" id="goShop">Перейти в магазин</button></div>`;
+    <div class="go glass"><button class="btn-yellow" id="goShop">Перейти в магазин</button></div>`;
 }
 
 // ---------- рендер ----------
@@ -147,12 +147,12 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('click', e => { if (e.target.closest('a.card')) haptic('impact'); });
 $('#q').addEventListener('input', e => { state.q = e.target.value; render(); });
-$('#openFilters').onclick = () => { renderFilters(); $('#filters').showModal(); };
+$('#openFilters').onclick = () => { renderFilters(); document.body.dataset.sheet = 'open'; $('#filters').showModal(); };
 const num = v => (v === '' ? null : Math.max(0, +v));
 $('#pmin').oninput = e => { state.pmin = num(e.target.value); };
 $('#pmax').oninput = e => { state.pmax = num(e.target.value); };
 $('#fClear').onclick = e => { e.preventDefault(); Object.assign(state, { sizes: new Set(), makers: new Set(), pmin: null, pmax: null, sort: 'cheap' }); renderFilters(); };
-$('#filters').addEventListener('close', render);
+$('#filters').addEventListener('close', () => { delete document.body.dataset.sheet; render(); });
 $('#filters').addEventListener('click', e => { if (e.target === e.currentTarget) e.currentTarget.close(); }); // тап по затемненню
 $('#reset').onclick = () => { Object.assign(state, { cat: 'all', cotton: 'all', q: '', sizes: new Set(), makers: new Set(), pmin: null, pmax: null }); $('#q').value = ''; render(); };
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
@@ -160,7 +160,13 @@ window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); }
 // ---------- старт ----------
 if (tg) {
   tg.ready(); tg.expand();
-  try { tg.setHeaderColor('#0E1A33'); tg.setBackgroundColor('#0E1A33'); } catch {}
+  const applyTheme = () => {
+    const dark = tg.colorScheme === 'dark';
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    try { const bg = dark ? '#1c2629' : '#f7f4ee'; tg.setHeaderColor(bg); tg.setBackgroundColor(bg); tg.setBottomBarColor?.(bg); } catch {}
+  };
+  applyTheme();
+  tg.onEvent?.('themeChanged', applyTheme);
   tg.BackButton?.onClick(() => (history.length > 1 ? history.back() : (location.hash = '#/')));
 }
 Promise.all([fetch('products.json').then(r => r.json()), fetch('stores.json').then(r => r.json())])

@@ -4,12 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Бавовна 3XL–4XL</title>
-  <meta name="theme-color" content="#0E1A33">
+  <meta name="theme-color" content="#f7f4ee">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="styles.css">
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
 </head>
 <body>
-  <header class="top">
+  <header class="top glass">
     <div class="top-row">
       <h1 class="brand">Бавовна <span>3XL–4XL</span></h1>
       <span class="count" id="count"></span>
@@ -37,7 +40,7 @@
 
   <article id="product" class="product" hidden></article>
 
-  <dialog id="filters" class="sheet">
+  <dialog id="filters" class="sheet glass">
     <form method="dialog">
       <h2>Фільтри</h2>
       <fieldset><legend>Розмір</legend><div class="chips wrap" id="fSize"></div></fieldset>
@@ -50,7 +53,7 @@
     </form>
   </dialog>
 
-  <nav class="tabs" aria-label="Розділи">
+  <nav class="tabs glass" aria-label="Розділи">
     <a href="#/" id="tabAll" class="on">Каталог</a>
     <a href="#/fav" id="tabFav">Обране <b id="favCount" hidden></b></a>
   </nav>
