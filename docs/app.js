@@ -15,28 +15,39 @@ let products = [], stores = {}, favs = new Set();
 
 // ---------- обране: CloudStorage Telegram, інакше localStorage ----------
 const FAV_KEY = 'favs';
+let cloudReady = true;      // false, поки хмара Telegram не відповіла
+const early = new Map();    // натискання до відповіді хмари: id → обрано чи ні
 function loadFavs() {
-  const fromLocal = () => { try { favs = new Set(JSON.parse(localStorage.getItem(FAV_KEY) || '[]')); } catch { favs = new Set(); } };
-  fromLocal();
-  if (tgOk('6.9')) tg.CloudStorage.getItem(FAV_KEY, (err, v) => { if (!err && v) { favs = new Set(JSON.parse(v)); render(); } });
+  try { favs = new Set(JSON.parse(localStorage.getItem(FAV_KEY) || '[]')); } catch { favs = new Set(); }
+  if (!tgOk('6.9')) return;
+  cloudReady = false;
+  tg.CloudStorage.getItem(FAV_KEY, (err, v) => {
+    if (!err && v) { try { favs = new Set(JSON.parse(v)); } catch {} }
+    for (const [id, on] of early) on ? favs.add(id) : favs.delete(id); // ранні натискання поверх хмари
+    early.clear(); cloudReady = true;
+    saveFavs(); render();
+  });
 }
 function saveFavs() {
   const v = JSON.stringify([...favs]);
   try { localStorage.setItem(FAV_KEY, v); } catch {}
-  if (tgOk('6.9')) tg.CloudStorage.setItem(FAV_KEY, v);
+  if (tgOk('6.9') && cloudReady) tg.CloudStorage.setItem(FAV_KEY, v); // не перезаписуємо хмару, яку ще не прочитали
 }
 function toggleFav(id) {
   favs.has(id) ? favs.delete(id) : favs.add(id);
+  if (!cloudReady) early.set(id, favs.has(id));
   saveFavs(); haptic('impact'); render();
 }
 
 // ---------- фільтрація ----------
+// українська клавіатура й iPhone ставлять ’ або ʼ, а в базі прямий ' — зводимо до одного
+const norm = s => s.toLowerCase().replace(/[’ʼ‘`´]/g, "'");
 function filtered(list) {
-  const q = state.q.trim().toLowerCase();
+  const q = norm(state.q.trim());
   let r = list.filter(p =>
     (state.cat === 'all' || p.category === state.cat) &&
     (state.cotton === 'all' || p.cotton_group === state.cotton) &&
-    (!q || (p.title + ' ' + p.manufacturer).toLowerCase().includes(q)) &&
+    (!q || norm(p.title + ' ' + p.manufacturer).includes(q)) &&
     (!state.sizes.size || p.size_tags.some(s => state.sizes.has(s))) &&
     (!state.makers.size || state.makers.has(p.manufacturer)) &&
     (state.pmin == null || p.price_uah >= state.pmin) &&

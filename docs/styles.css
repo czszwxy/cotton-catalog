@@ -14,6 +14,7 @@
   --accent-soft: rgba(247, 183, 75, 0.22);
   --accent-ink: #7a5200;
   --ink: #26363c;
+  --focus: #26363c;
   --on-ink: #fdf8ee;
   --ok: #2f7a4f;
   --ok-soft: rgba(47, 122, 79, 0.12);
@@ -54,6 +55,7 @@
   --accent-soft: rgba(247, 183, 75, 0.16);
   --accent-ink: #f7b74b;
   --ink: #f3efe6;
+  --focus: #f7b74b;
   --on-ink: #1c2629;
   --ok: #6cc596;
   --ok-soft: rgba(108, 197, 150, 0.14);
@@ -82,7 +84,7 @@ body {
 }
 button, input { font: inherit; color: inherit; }
 button { cursor: pointer; }
-:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 
 /* ---------- рідке скло: лише верхня панель, нижня панель, панель «у магазин» і аркуш фільтрів ---------- */
 .glass {
