@@ -1,0 +1,122 @@
+:root {
+  --navy: #0E1A33;
+  --navy-2: #16264A;
+  --navy-3: #22365F;
+  --line: #2C4272;
+  --text: #F3F5FA;
+  --muted: #A8B3CC;
+  --yellow: #FFC531;
+  --yellow-ink: #1A1300;
+  --ok: #7BD88F;
+  --warn: #FFB4A2;
+  --r: 14px;
+  font-size: 17px;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--navy); color: var(--text); }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.4;
+  padding-bottom: calc(76px + env(safe-area-inset-bottom));
+  -webkit-tap-highlight-color: transparent;
+}
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+
+/* ---------- шапка ---------- */
+.top { position: sticky; top: 0; z-index: 5; background: var(--navy); padding: 12px 14px 10px; border-bottom: 1px solid var(--line); }
+.top-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.brand { font-size: 1.3rem; margin: 0 0 10px; letter-spacing: -0.01em; }
+.brand span { color: var(--yellow); }
+.count { color: var(--muted); font-size: .9rem; }
+.search { display: flex; align-items: center; gap: 8px; background: var(--navy-2); border: 1px solid var(--line); border-radius: 12px; padding: 0 12px; min-height: 50px; }
+.search svg { width: 22px; height: 22px; fill: none; stroke: var(--muted); stroke-width: 2; stroke-linecap: round; flex: none; }
+.search input { flex: 1; min-width: 0; border: 0; background: none; outline: none; font-size: 1.05rem; padding: 12px 0; }
+.search input::placeholder { color: var(--muted); }
+
+.chips { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0 2px; scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+.chips.wrap { flex-wrap: wrap; overflow: visible; padding-top: 4px; }
+.chip { flex: none; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--navy-2); font-size: 1rem; white-space: nowrap; }
+.chip.on { background: var(--yellow); color: var(--yellow-ink); border-color: var(--yellow); font-weight: 700; }
+
+.row { display: flex; gap: 10px; align-items: center; margin-top: 10px; }
+.seg { display: flex; flex: 1; background: var(--navy-2); border: 1px solid var(--line); border-radius: 12px; padding: 3px; }
+.seg button { flex: 1; min-height: 42px; border: 0; background: none; border-radius: 9px; font-size: 1rem; }
+.seg button.on { background: var(--yellow); color: var(--yellow-ink); font-weight: 700; }
+.btn-ghost { min-height: 48px; padding: 0 16px; border-radius: 12px; border: 1px solid var(--line); background: var(--navy-2); font-size: 1rem; display: inline-flex; align-items: center; gap: 6px; }
+.btn-ghost b, .tabs b { background: var(--yellow); color: var(--yellow-ink); border-radius: 999px; font-size: .8rem; min-width: 22px; height: 22px; display: inline-grid; place-items: center; padding: 0 6px; }
+.btn-yellow { min-height: 54px; padding: 0 22px; border: 0; border-radius: 14px; background: var(--yellow); color: var(--yellow-ink); font-weight: 800; font-size: 1.1rem; }
+.btn-yellow:active, .chip:active, .btn-ghost:active { transform: scale(.98); }
+
+/* ---------- сітка карточок ---------- */
+main { padding: 12px 12px 0; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+@media (min-width: 640px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.card { position: relative; background: var(--navy-2); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; display: flex; flex-direction: column; text-decoration: none; color: inherit; }
+.ph { position: relative; aspect-ratio: 3 / 4; background: #fff; }
+.ph img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.ph.broken { background: var(--navy-3) url("placeholder.svg") center / 56% no-repeat; }
+.ph.broken img { display: none; }
+.heart { position: absolute; top: 6px; right: 6px; width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(14, 26, 51, .78); display: grid; place-items: center; }
+.heart svg { width: 24px; height: 24px; fill: none; stroke: #fff; stroke-width: 2; }
+.heart.on svg { fill: var(--yellow); stroke: var(--yellow); }
+.body { padding: 10px 10px 12px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+.maker { color: var(--muted); font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; }
+.name { font-size: .98rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.price-now { font-size: 1.25rem; font-weight: 800; color: var(--yellow); margin-top: auto; }
+.price-now { white-space: nowrap; }
+.card .price-now { white-space: normal; }
+.price-old { color: var(--muted); text-decoration: line-through; font-size: .9rem; margin-left: 6px; font-weight: 400; white-space: nowrap; display: inline-block; }
+.card .price-old { margin-left: 0; display: block; }
+.badge { align-self: flex-start; font-size: .8rem; font-weight: 700; padding: 3px 8px; border-radius: 6px; border: 1px solid var(--yellow); color: var(--yellow); }
+.badge.full { background: var(--yellow); color: var(--yellow-ink); }
+.sizes-mini { font-size: .85rem; color: var(--muted); }
+.sizes-mini b { color: var(--text); }
+
+.empty { text-align: center; padding: 48px 16px; color: var(--muted); font-size: 1.05rem; }
+
+/* ---------- карточка товару ---------- */
+.product { padding: 0 0 16px; }
+.product .hero { background: #fff; aspect-ratio: 1 / 1; position: relative; }
+.product .hero img { width: 100%; height: 100%; object-fit: contain; }
+.product .hero.broken { background: var(--navy-3) url("placeholder.svg") center / 40% no-repeat; }
+.product .hero.broken img { display: none; }
+.product .head { padding: 14px 16px 4px; }
+.product h2 { font-size: 1.35rem; margin: 4px 0 8px; line-height: 1.25; }
+.product .price-now { font-size: 1.7rem; }
+.specs { margin: 12px 16px; background: var(--navy-2); border: 1px solid var(--line); border-radius: var(--r); padding: 4px 14px; }
+.specs div { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.specs div:last-child { border-bottom: 0; }
+.specs dt { color: var(--muted); font-size: .9rem; }
+.specs dd { margin: 2px 0 0; font-size: 1.05rem; }
+.mark { display: inline-block; margin-top: 6px; font-size: .88rem; font-weight: 700; padding: 3px 8px; border-radius: 6px; }
+.mark.ok { background: rgba(123, 216, 143, .15); color: var(--ok); }
+.mark.one { background: rgba(255, 180, 162, .14); color: var(--warn); }
+.pill { display: inline-block; margin: 4px 6px 0 0; padding: 4px 10px; border-radius: 8px; border: 1px solid var(--line); }
+.pill.big { background: var(--yellow); color: var(--yellow-ink); border-color: var(--yellow); font-weight: 800; }
+.note { color: var(--muted); font-size: .9rem; margin-top: 6px; }
+.src { color: var(--muted); font-size: .85rem; margin-top: 6px; word-break: break-word; }
+.go { position: sticky; bottom: calc(76px + env(safe-area-inset-bottom)); padding: 10px 16px; background: linear-gradient(transparent, var(--navy) 30%); }
+.go .btn-yellow { width: 100%; }
+
+/* ---------- фільтри (нижній аркуш) ---------- */
+.sheet { border: 0; padding: 0; margin: auto 0 0; width: 100%; max-width: 100%; max-height: 88vh; border-radius: 18px 18px 0 0; background: var(--navy-2); color: var(--text); }
+.sheet::backdrop { background: rgba(0, 0, 0, .55); }
+.sheet form { padding: 18px 16px calc(16px + env(safe-area-inset-bottom)); }
+.sheet h2 { margin: 0 0 6px; font-size: 1.3rem; }
+.sheet fieldset { border: 0; padding: 0; margin: 12px 0 0; min-width: 0; }
+.sheet legend { color: var(--muted); font-size: .95rem; margin-bottom: 4px; }
+.price { display: flex; align-items: center; gap: 10px; }
+.price input { flex: 1; min-width: 0; width: 100%; min-height: 50px; padding: 0 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--navy); font-size: 1.05rem; }
+.sheet-actions { display: flex; gap: 10px; margin-top: 18px; position: sticky; bottom: 0; background: var(--navy-2); padding-top: 8px; }
+.sheet-actions .btn-yellow { flex: 1; }
+
+/* ---------- нижні вкладки ---------- */
+.tabs { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; display: flex; background: var(--navy-2); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); }
+.tabs a { flex: 1; min-height: 64px; display: flex; align-items: center; justify-content: center; gap: 6px; color: var(--muted); text-decoration: none; font-size: 1.05rem; font-weight: 600; }
+.tabs a.on { color: var(--yellow); box-shadow: inset 0 3px 0 var(--yellow); }
+
+[hidden] { display: none !important; }

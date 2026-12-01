@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Бавовна 3XL–4XL</title>
+  <meta name="theme-color" content="#0E1A33">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="top-row">
+      <h1 class="brand">Бавовна <span>3XL–4XL</span></h1>
+      <span class="count" id="count"></span>
+    </div>
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Назва або виробник" autocomplete="off" enterkeyhint="search">
+    </label>
+    <nav class="chips" id="cats" aria-label="Категорії"></nav>
+    <div class="row">
+      <div class="seg" id="cotton" role="radiogroup" aria-label="Група бавовни">
+        <button data-v="all" class="on">Усі</button><button data-v="cotton_100">100%</button><button data-v="cotton_70">70%+</button>
+      </div>
+      <button class="btn-ghost" id="openFilters">Фільтри <b id="fbadge" hidden></b></button>
+    </div>
+  </header>
+
+  <main>
+    <section id="list" class="grid" aria-live="polite"></section>
+    <div id="empty" class="empty" hidden>
+      <p>За цими фільтрами нічого немає.</p>
+      <button class="btn-yellow" id="reset">Скинути фільтри</button>
+    </div>
+  </main>
+
+  <article id="product" class="product" hidden></article>
+
+  <dialog id="filters" class="sheet">
+    <form method="dialog">
+      <h2>Фільтри</h2>
+      <fieldset><legend>Розмір</legend><div class="chips wrap" id="fSize"></div></fieldset>
+      <fieldset><legend>Ціна, грн</legend>
+        <div class="price"><input id="pmin" type="number" inputmode="numeric" placeholder="від 2000"><span>—</span><input id="pmax" type="number" inputmode="numeric" placeholder="до 5000"></div>
+      </fieldset>
+      <fieldset><legend>Сортування</legend><div class="chips wrap" id="fSort"></div></fieldset>
+      <fieldset><legend>Виробник</legend><div class="chips wrap" id="fMaker"></div></fieldset>
+      <div class="sheet-actions"><button class="btn-ghost" value="clear" id="fClear">Очистити</button><button class="btn-yellow" value="ok">Показати</button></div>
+    </form>
+  </dialog>
+
+  <nav class="tabs" aria-label="Розділи">
+    <a href="#/" id="tabAll" class="on">Каталог</a>
+    <a href="#/fav" id="tabFav">Обране <b id="favCount" hidden></b></a>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
