@@ -5093,5 +5093,2299 @@
     "seller_name": "ФОП Якимець Микола Вікторович",
     "seller_type": "marketplace",
     "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11858502",
+    "title": "Футболка з логотипом",
+    "manufacturer": "Karl Lagerfeld",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Сергеєва Марія Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11858502/",
+        "text": "Склад - 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "бавовна, прямий фасон; тип полотна продавець не вказує",
+    "country_of_origin": "Туреччина",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11858502/",
+      "text": "Країна: Туреччина"
+    },
+    "article": "564235.755034;990",
+    "price_uah": 4540,
+    "old_price_uah": 6490,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "чорний",
+    "image_url": "https://s1.media.intertop.com/load/mp1038347/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11858502/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Сергеєва Марія Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11316907",
+    "title": "Футболка з металевим логотипом",
+    "manufacturer": "Karl Lagerfeld",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Сергеєва Марія Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11316907/",
+        "text": "Склад - 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "бавовна, прямий фасон, круглий виріз; тип полотна продавець не вказує",
+    "country_of_origin": "Туреччина",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11316907/",
+      "text": "Країна: Туреччина"
+    },
+    "article": "562301.655006;690",
+    "price_uah": 4490,
+    "old_price_uah": 8990,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "темно-синій",
+    "image_url": "https://s1.media.intertop.com/load/mp942630/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11316907/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Сергеєва Марія Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11288584",
+    "title": "Поло з вишитим логотипом",
+    "manufacturer": "Karl Lagerfeld",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Сергеєва Марія Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11288584/",
+        "text": "Склад - 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "бавовна, прямий фасон, застібка на кнопки; тип полотна продавець не вказує",
+    "country_of_origin": "Китай",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11288584/",
+      "text": "Країна: Китай"
+    },
+    "article": "562200.745000;80",
+    "price_uah": 4490,
+    "old_price_uah": 8990,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "білий",
+    "image_url": "https://s1.media.intertop.com/load/mp934790/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11288584/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Сергеєва Марія Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11288541",
+    "title": "Футболка бавовняна",
+    "manufacturer": "Karl Lagerfeld",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Сергеєва Марія Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11288541/",
+        "text": "Склад - 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "бавовна, круглий виріз; тип полотна продавець не вказує",
+    "country_of_origin": "Туреччина",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11288541/",
+      "text": "Країна: Туреччина"
+    },
+    "article": "562301.655004;10",
+    "price_uah": 4490,
+    "old_price_uah": 8990,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "білий",
+    "image_url": "https://s1.media.intertop.com/load/mp934796/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11288541/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Сергеєва Марія Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11177284",
+    "title": "Футболка бавовняна",
+    "manufacturer": "Karl Lagerfeld",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Сергеєва Марія Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11177284/",
+        "text": "Склад - 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "бавовна, напівприталений фасон; тип полотна продавець не вказує",
+    "country_of_origin": "Польща",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11177284/",
+      "text": "Країна: Польща"
+    },
+    "article": "561200.755004;990",
+    "price_uah": 4490,
+    "old_price_uah": 8990,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "чорний",
+    "image_url": "https://s1.media.intertop.com/load/mp879075/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11177284/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Сергеєва Марія Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11140243",
+    "title": "Футболка з відкладним коміром",
+    "manufacturer": "Karl Lagerfeld",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Сергеєва Марія Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11140243/",
+        "text": "Склад - 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "бавовна, напівприталений фасон; тип полотна продавець не вказує",
+    "country_of_origin": "Польща",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11140243/",
+      "text": "Країна: Польща"
+    },
+    "article": "561200.745001;690",
+    "price_uah": 4490,
+    "old_price_uah": 8990,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "темно-синій",
+    "image_url": "https://s1.media.intertop.com/load/mp879071/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11140243/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Сергеєва Марія Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11065519",
+    "title": "Футболка бавовняна",
+    "manufacturer": "Karl Lagerfeld",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Сергеєва Марія Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065519/",
+        "text": "Склад - 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "бавовна, прямий фасон; тип полотна продавець не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065519/",
+      "text": "Країна: Бангладеш"
+    },
+    "article": "552225.755147;10",
+    "price_uah": 3890,
+    "old_price_uah": 6490,
+    "sizes_available": [
+      "S",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "білий",
+    "image_url": "https://s1.media.intertop.com/load/mp879011/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065519/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Сергеєва Марія Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11065485",
+    "title": "Футболка бавовняна",
+    "manufacturer": "Karl Lagerfeld",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Сергеєва Марія Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065485/",
+        "text": "Склад - 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "бавовна, прямий фасон; тип полотна продавець не вказує",
+    "country_of_origin": "Польща",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065485/",
+      "text": "Країна: Польща"
+    },
+    "article": "551230.755192;10",
+    "price_uah": 3590,
+    "old_price_uah": 5990,
+    "sizes_available": [
+      "S",
+      "M",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "білий",
+    "image_url": "https://s1.media.intertop.com/load/mp878987/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065485/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Сергеєва Марія Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11065488",
+    "title": "Футболка бавовняна",
+    "manufacturer": "Karl Lagerfeld",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Сергеєва Марія Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065488/",
+        "text": "Склад - 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "бавовна, прямий фасон; тип полотна продавець не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065488/",
+      "text": "Країна: Бангладеш"
+    },
+    "article": "552224.755042;10",
+    "price_uah": 3590,
+    "old_price_uah": 5990,
+    "sizes_available": [
+      "S",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "білий",
+    "image_url": "https://s1.media.intertop.com/load/mp879008/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065488/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Сергеєва Марія Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11065514",
+    "title": "Футболка бавовняна",
+    "manufacturer": "Karl Lagerfeld",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Сергеєва Марія Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065514/",
+        "text": "Склад - 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "бавовна, прямий фасон; тип полотна продавець не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065514/",
+      "text": "Країна: Бангладеш"
+    },
+    "article": "552224.755042;990",
+    "price_uah": 3590,
+    "old_price_uah": 5990,
+    "sizes_available": [
+      "S",
+      "M",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "чорний",
+    "image_url": "https://s1.media.intertop.com/load/mp879009/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065514/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Сергеєва Марія Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11065489",
+    "title": "Футболка бавовняна",
+    "manufacturer": "Karl Lagerfeld",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Сергеєва Марія Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065489/",
+        "text": "Склад - 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "бавовна, напівприталений фасон; тип полотна продавець не вказує",
+    "country_of_origin": "Китай",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065489/",
+      "text": "Країна: Китай"
+    },
+    "article": "553200.755000;10",
+    "price_uah": 4190,
+    "old_price_uah": 6990,
+    "sizes_available": [
+      "S",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "білий",
+    "image_url": "https://s1.media.intertop.com/load/mp879023/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065489/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Сергеєва Марія Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11040578",
+    "title": "Футболка бавовняна",
+    "manufacturer": "Karl Lagerfeld",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Сергеєва Марія Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11040578/",
+        "text": "Склад - 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "бавовна, напівприталений фасон; тип полотна продавець не вказує",
+    "country_of_origin": "Китай",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11040578/",
+      "text": "Країна: Китай"
+    },
+    "article": "553200.755000;990",
+    "price_uah": 3490,
+    "old_price_uah": 6990,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "чорний",
+    "image_url": "https://s1.media.intertop.com/load/mp879024/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11040578/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Сергеєва Марія Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11065494",
+    "title": "Футболка бавовняна",
+    "manufacturer": "Karl Lagerfeld",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Сергеєва Марія Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065494/",
+        "text": "Склад - 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "бавовна, прямий фасон; тип полотна продавець не вказує",
+    "country_of_origin": "Польща",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065494/",
+      "text": "Країна: Польща"
+    },
+    "article": "551200.755080;990",
+    "price_uah": 4890,
+    "old_price_uah": 6990,
+    "sizes_available": [
+      "S",
+      "M",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "чорний",
+    "image_url": "https://s1.media.intertop.com/load/mp878916/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065494/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Сергеєва Марія Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11065468",
+    "title": "Футболка бавовняна",
+    "manufacturer": "Karl Lagerfeld",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Сергеєва Марія Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065468/",
+        "text": "Склад - 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "бавовна, прямий фасон; тип полотна продавець не вказує",
+    "country_of_origin": "Польща",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065468/",
+      "text": "Країна: Польща"
+    },
+    "article": "551200.755080;10",
+    "price_uah": 4890,
+    "old_price_uah": 6990,
+    "sizes_available": [
+      "S",
+      "M",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "білий",
+    "image_url": "https://s1.media.intertop.com/load/mp878915/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065468/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Сергеєва Марія Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11040576",
+    "title": "Футболка бавовняна",
+    "manufacturer": "Karl Lagerfeld",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Сергеєва Марія Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11040576/",
+        "text": "Склад - 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "бавовна, прямий фасон; тип полотна продавець не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11040576/",
+      "text": "Країна: Бангладеш"
+    },
+    "article": "552221.755148;60",
+    "price_uah": 3590,
+    "old_price_uah": 5990,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "білий",
+    "image_url": "https://s1.media.intertop.com/load/mp879006/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11040576/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Сергеєва Марія Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11065520",
+    "title": "Футболка бавовняна",
+    "manufacturer": "Karl Lagerfeld",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Сергеєва Марія Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065520/",
+        "text": "Склад - 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "бавовна, прямий фасон; тип полотна продавець не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065520/",
+      "text": "Країна: Бангладеш"
+    },
+    "article": "552235.755030;990",
+    "price_uah": 2990,
+    "old_price_uah": 5990,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "чорний",
+    "image_url": "https://s1.media.intertop.com/load/mp879015/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065520/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Сергеєва Марія Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11065487",
+    "title": "Футболка бавовняна",
+    "manufacturer": "Karl Lagerfeld",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Сергеєва Марія Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065487/",
+        "text": "Склад - 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "бавовна, прямий фасон; тип полотна продавець не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065487/",
+      "text": "Країна: Бангладеш"
+    },
+    "article": "552235.755030;10",
+    "price_uah": 2990,
+    "old_price_uah": 5990,
+    "sizes_available": [
+      "S",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "білий",
+    "image_url": "https://s1.media.intertop.com/load/mp879012/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-karl-lagerfeld-11065487/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Сергеєва Марія Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11295336",
+    "title": "Футболка з перфорованого трикотажу",
+    "manufacturer": "Pierre Cardin",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_70",
+    "composition": "75% бавовна, 25% поліестер",
+    "cotton_percent": 75,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Чижик Карина Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-11295336/",
+        "text": "Склад: 75% бавовна 25% поліестер",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "легкий перфорований трикотаж",
+    "country_of_origin": "Китай",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-11295336/",
+      "text": "Країна: Китай"
+    },
+    "article": "C5 52020.5150.6325",
+    "price_uah": 4070,
+    "old_price_uah": 7990,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "темно-синій",
+    "image_url": "https://s1.media.intertop.com/load/mp934663/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-11295336/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Чижик Карина Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11295349",
+    "title": "Футболка з перфорованого трикотажу",
+    "manufacturer": "Pierre Cardin",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_70",
+    "composition": "75% бавовна, 25% поліестер",
+    "cotton_percent": 75,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Чижик Карина Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-11295349/",
+        "text": "Склад: 75% бавовна 25% поліестер",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "легкий перфорований трикотаж",
+    "country_of_origin": "Китай",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-11295349/",
+      "text": "Країна: Китай"
+    },
+    "article": "C5 52020.5150.1006",
+    "price_uah": 4750,
+    "old_price_uah": 7990,
+    "sizes_available": [
+      "S",
+      "M",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "білий",
+    "image_url": "https://s1.media.intertop.com/load/mp934662/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-11295349/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Чижик Карина Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11255450",
+    "title": "Поло в смужку з мерсеризованої бавовни",
+    "manufacturer": "Pierre Cardin",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Чижик Карина Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-11255450/",
+        "text": "Матеріал: 100% мерсеризована бавовна",
+        "counts": true
+      },
+      {
+        "source": "та сама модель в іншому кольорі (синій, C5-21894-2160-6325) у LargeModa",
+        "url": "https://largemoda.com.ua/product/polo_k-r-12/",
+        "text": "Склад: 100% бавовна",
+        "counts": false,
+        "note": "інший колір — не зараховано"
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "мерсеризована бавовна, гладка й зносостійка",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-11255450/",
+      "text": "Країна: Бангладеш"
+    },
+    "article": "C5 21894.2160.8111",
+    "price_uah": 3560,
+    "old_price_uah": 6990,
+    "sizes_available": [
+      "S",
+      "M",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "коричневий",
+    "image_url": "https://s1.media.intertop.com/load/mp918111/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-11255450/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Чижик Карина Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-10337869",
+    "title": "Футболка Future Flex",
+    "manufacturer": "Pierre Cardin",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Чижик Карина Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337869/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      },
+      {
+        "source": "та сама модель в іншому кольорі (чорний, 21510-2122-9000) у LargeModa",
+        "url": "https://largemoda.com.ua/product/21510-2122-9000/",
+        "text": "Склад: 100% бавовна",
+        "counts": false,
+        "note": "інший колір — не зараховано"
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "легкий бавовняний трикотаж",
+    "country_of_origin": "Індія",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337869/",
+      "text": "Країна: Індія"
+    },
+    "article": "C5 21510.2122.6033",
+    "price_uah": 2130,
+    "old_price_uah": 4990,
+    "sizes_available": [
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "блакитний",
+    "image_url": "https://s1.media.intertop.com/load/mp608197/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337869/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Чижик Карина Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-10337862",
+    "title": "Футболка Future Flex",
+    "manufacturer": "Pierre Cardin",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Чижик Карина Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337862/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      },
+      {
+        "source": "той самий артикул у LargeModa («Три Кити», інший продавець)",
+        "url": "https://largemoda.com.ua/product/21440-2112-6033/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 2,
+    "material_quality": "легкий бавовняний трикотаж",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337862/",
+      "text": "Країна: Бангладеш"
+    },
+    "article": "C5 21440.2112.6033",
+    "price_uah": 2130,
+    "old_price_uah": 4990,
+    "sizes_available": [
+      "S",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "блакитний",
+    "image_url": "https://s1.media.intertop.com/load/mp608165/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337862/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Чижик Карина Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-10337861",
+    "title": "Футболка Future Flex",
+    "manufacturer": "Pierre Cardin",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Чижик Карина Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337861/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      },
+      {
+        "source": "та сама модель в іншому кольорі (синій, 21440-2112-6033) у LargeModa",
+        "url": "https://largemoda.com.ua/product/21440-2112-6033/",
+        "text": "Склад: 100% бавовна",
+        "counts": false,
+        "note": "інший колір — не зараховано"
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "легкий бавовняний трикотаж",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337861/",
+      "text": "Країна: Бангладеш"
+    },
+    "article": "C5 21440.2112.5230",
+    "price_uah": 2130,
+    "old_price_uah": 4990,
+    "sizes_available": [
+      "S",
+      "M",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "світло-зелений",
+    "image_url": "https://s1.media.intertop.com/load/mp608163/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337861/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Чижик Карина Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-10337863",
+    "title": "Футболка Future Flex",
+    "manufacturer": "Pierre Cardin",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Чижик Карина Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337863/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      },
+      {
+        "source": "та сама модель в іншому кольорі (синій, 21440-2112-6033) у LargeModa",
+        "url": "https://largemoda.com.ua/product/21440-2112-6033/",
+        "text": "Склад: 100% бавовна",
+        "counts": false,
+        "note": "інший колір — не зараховано"
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "легкий бавовняний трикотаж",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337863/",
+      "text": "Країна: Бангладеш"
+    },
+    "article": "C5 21440.2112.7015",
+    "price_uah": 2130,
+    "old_price_uah": 4990,
+    "sizes_available": [
+      "S",
+      "M",
+      "XL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "фіолетовий",
+    "image_url": "https://s1.media.intertop.com/load/mp608170/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337863/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Чижик Карина Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-10337859",
+    "title": "Поло без ґудзиків",
+    "manufacturer": "Pierre Cardin",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Чижик Карина Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337859/",
+        "text": "Однотонне поло без гудзиків, виконане зі 100% бавовни",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "бавовна; тип полотна продавець не вказує",
+    "country_of_origin": "Індія",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337859/",
+      "text": "Країна: Індія"
+    },
+    "article": "C5 21546.2122.1105",
+    "price_uah": 2980,
+    "old_price_uah": 6990,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "бежевий",
+    "image_url": "https://s1.media.intertop.com/load/mp707173/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337859/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Чижик Карина Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-10337830",
+    "title": "Поло без ґудзиків",
+    "manufacturer": "Pierre Cardin",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Чижик Карина Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337830/",
+        "text": "Однотонне поло без гудзиків, виконане зі 100% бавовни",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "бавовна; тип полотна продавець не вказує",
+    "country_of_origin": "Індія",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337830/",
+      "text": "Країна: Індія"
+    },
+    "article": "C5 21546.2122.6033",
+    "price_uah": 2980,
+    "old_price_uah": 6990,
+    "sizes_available": [
+      "S",
+      "L",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "блакитний",
+    "image_url": "https://s1.media.intertop.com/load/mp608252/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337830/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Чижик Карина Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-10337890",
+    "title": "Футболка в тонку смужку",
+    "manufacturer": "Pierre Cardin",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Чижик Карина Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337890/",
+        "text": "Виготовлена зі 100% натуральної бавовни",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "легкий бавовняний трикотаж",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337890/",
+      "text": "Країна: Бангладеш"
+    },
+    "article": "C5 21610.2132.1116",
+    "price_uah": 2130,
+    "old_price_uah": 4990,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "бежевий",
+    "image_url": "https://s1.media.intertop.com/load/mp706885/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337890/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Чижик Карина Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-10337891",
+    "title": "Футболка в тонку смужку",
+    "manufacturer": "Pierre Cardin",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Чижик Карина Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337891/",
+        "text": "Виготовлена зі 100% натуральної бавовни",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "легкий бавовняний трикотаж",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337891/",
+      "text": "Країна: Бангладеш"
+    },
+    "article": "C5 21610.2132.6033",
+    "price_uah": 2130,
+    "old_price_uah": 4990,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "блакитний",
+    "image_url": "https://s1.media.intertop.com/load/mp706886/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337891/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Чижик Карина Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-10337844",
+    "title": "Поло бавовняне",
+    "manufacturer": "Pierre Cardin",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Чижик Карина Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337844/",
+        "text": "Модель виготовлена зі 100% натуральної бавовни",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "легкий бавовняний трикотаж",
+    "country_of_origin": "Індія",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337844/",
+      "text": "Країна: Індія"
+    },
+    "article": "C5 51304.5093.1006",
+    "price_uah": 3400,
+    "old_price_uah": 7990,
+    "sizes_available": [
+      "L",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "білий",
+    "image_url": "https://s1.media.intertop.com/load/mp645610/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337844/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Чижик Карина Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-10337883",
+    "title": "Футболка з принтом",
+    "manufacturer": "Pierre Cardin",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Чижик Карина Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337883/",
+        "text": "Виготовлена зі 100% бавовни",
+        "counts": true
+      },
+      {
+        "source": "той самий артикул у LargeModa («Три Кити», інший продавець)",
+        "url": "https://largemoda.com.ua/product/21460-2120-7107/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 2,
+    "material_quality": "бавовна; тип полотна продавець не вказує",
+    "country_of_origin": "Індія",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337883/",
+      "text": "Країна: Індія"
+    },
+    "article": "C5 21460.2120.7107",
+    "price_uah": 2130,
+    "old_price_uah": 4990,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "фіолетовий",
+    "image_url": "https://s1.media.intertop.com/load/mp705987/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337883/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Чижик Карина Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11172698",
+    "title": "Футболка з органічної бавовни",
+    "manufacturer": "Marc O'Polo",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (INTERTOP, офіційний продавець)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-marc-opolo-11172698/",
+        "text": "Екологічність: виріб виготовлений зі 100% органічної бавовни",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "органічна бавовна",
+    "country_of_origin": "Індія",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-marc-opolo-11172698/",
+      "text": "Країна: Індія"
+    },
+    "article": "5000012691-0363",
+    "price_uah": 2399,
+    "old_price_uah": null,
+    "sizes_available": [
+      "S",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "синій",
+    "image_url": "https://s1.media.intertop.com/load/PE6363/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-marc-opolo-11172698/",
+    "store_name": "INTERTOP",
+    "seller_type": "authorized_retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-9542944",
+    "title": "Поло з вишитим ронделем",
+    "manufacturer": "Авіація Галичини (Україна)",
+    "is_known_brand": false,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Генега Оксана Петрівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-aviatsiya-galichini-9542944/",
+        "text": "Пошите зі 100% бавовни",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "бавовна; тип полотна продавець не вказує",
+    "country_of_origin": "Україна",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-aviatsiya-galichini-9542944/",
+      "text": "Країна: Україна"
+    },
+    "article": "000000941",
+    "price_uah": 2100,
+    "old_price_uah": null,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "блакитний",
+    "image_url": "https://s1.media.intertop.com/load/mp516549/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-aviatsiya-galichini-9542944/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Генега Оксана Петрівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11093510",
+    "title": "Спортивні штани з манжетами, Double Face",
+    "manufacturer": "AVECS (Україна)",
+    "is_known_brand": false,
+    "category": "pants",
+    "cotton_group": "cotton_70",
+    "composition": "80% бавовна, 20% поліестер",
+    "cotton_percent": 80,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Оржеховський Ілля Андрійович)",
+        "url": "https://intertop.ua/uk-ua/product/pants-avecs-11093510/",
+        "text": "Склад: бавовна 80%, поліестер 20%",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "двосторонній трикотаж Double Face, манжети, кишені на блискавках",
+    "country_of_origin": "Україна",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/pants-avecs-11093510/",
+      "text": "Країна: Україна"
+    },
+    "article": "50588-1",
+    "price_uah": 2544,
+    "old_price_uah": null,
+    "sizes_available": [
+      "XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "big_size_labels": [
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "size_tags": [
+      "3XL",
+      "4XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL, 4XL, 5XL",
+    "color": "чорний",
+    "image_url": "https://s1.media.intertop.com/load/mp887570/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/pants-avecs-11093510/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Оржеховський Ілля Андрійович",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11093513",
+    "title": "Спортивні штани прямі, Double Face",
+    "manufacturer": "AVECS (Україна)",
+    "is_known_brand": false,
+    "category": "pants",
+    "cotton_group": "cotton_70",
+    "composition": "80% бавовна, 20% поліестер",
+    "cotton_percent": 80,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Оржеховський Ілля Андрійович)",
+        "url": "https://intertop.ua/uk-ua/product/pants-avecs-11093513/",
+        "text": "Склад: бавовна 80%, поліестер 20%",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "двосторонній трикотаж Double Face, прямий крій, кишені на блискавках",
+    "country_of_origin": "Україна",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/pants-avecs-11093513/",
+      "text": "Країна: Україна"
+    },
+    "article": "50590-1",
+    "price_uah": 2471,
+    "old_price_uah": null,
+    "sizes_available": [
+      "XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "big_size_labels": [
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "size_tags": [
+      "3XL",
+      "4XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL, 4XL, 5XL",
+    "color": "чорний",
+    "image_url": "https://s1.media.intertop.com/load/mp887683/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/pants-avecs-11093513/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Оржеховський Ілля Андрійович",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11093516",
+    "title": "Спортивні штани прямі без манжетів, Double Face",
+    "manufacturer": "AVECS (Україна)",
+    "is_known_brand": false,
+    "category": "pants",
+    "cotton_group": "cotton_70",
+    "composition": "80% бавовна, 20% поліестер",
+    "cotton_percent": 80,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Оржеховський Ілля Андрійович)",
+        "url": "https://intertop.ua/uk-ua/product/pants-avecs-11093516/",
+        "text": "Склад: бавовна 80%, поліестер 20%",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "двосторонній трикотаж Double Face, прямий крій без манжетів",
+    "country_of_origin": "Україна",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/pants-avecs-11093516/",
+      "text": "Країна: Україна"
+    },
+    "article": "50592-1",
+    "price_uah": 2471,
+    "old_price_uah": null,
+    "sizes_available": [
+      "XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "big_size_labels": [
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "size_tags": [
+      "3XL",
+      "4XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL, 4XL, 5XL",
+    "color": "чорний",
+    "image_url": "https://s1.media.intertop.com/load/mp888382/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/pants-avecs-11093516/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Оржеховський Ілля Андрійович",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11318383",
+    "title": "Спортивні штани з трикотажу «лакоста»",
+    "manufacturer": "AVECS (Україна)",
+    "is_known_brand": false,
+    "category": "pants",
+    "cotton_group": "cotton_70",
+    "composition": "80% бавовна, 20% поліестер",
+    "cotton_percent": 80,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Оржеховський Ілля Андрійович)",
+        "url": "https://intertop.ua/uk-ua/product/pants-avecs-11318383/",
+        "text": "Склад: бавовна 80%, поліестер 20%",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "двосторонній трикотаж «лакоста», щільність 320, євроманжет",
+    "country_of_origin": "Україна",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/pants-avecs-11318383/",
+      "text": "Країна: Україна"
+    },
+    "article": "50514-1",
+    "price_uah": 4205,
+    "old_price_uah": null,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "чорний",
+    "image_url": "https://s1.media.intertop.com/load/mp943039/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/pants-avecs-11318383/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Оржеховський Ілля Андрійович",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-10771542",
+    "title": "Спортивні штани Dakar VIP",
+    "manufacturer": "Diverse",
+    "is_known_brand": true,
+    "category": "pants",
+    "cotton_group": "cotton_70",
+    "composition": "80% бавовна, 20% поліестер",
+    "cotton_percent": 80,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Карцев Костянтин Володимирович)",
+        "url": "https://intertop.ua/uk-ua/product/pants-diverse-10771542/",
+        "text": "Зовнішній склад 80% бавовна 20% поліестер",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "трикотаж бавовна з поліестером, трохи звужені штанини",
+    "country_of_origin": "Китай",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/pants-diverse-10771542/",
+      "text": "Країна: Китай"
+    },
+    "article": "10048142",
+    "price_uah": 3399,
+    "old_price_uah": null,
+    "sizes_available": [
+      "S",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Буквений розмір бренду 3XL",
+    "color": "чорний",
+    "image_url": "https://s1.media.intertop.com/load/mp793473/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/pants-diverse-10771542/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Карцев Костянтин Володимирович",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11386675",
+    "title": "Шорти джинсові",
+    "manufacturer": "Pierre Cardin",
+    "is_known_brand": true,
+    "category": "shorts",
+    "cotton_group": "cotton_70",
+    "composition": "84% бавовна, 14% поліестер, 2% еластан",
+    "cotton_percent": 84,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Чижик Карина Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/shorts-pierre-cardin-11386675/",
+        "text": "деніму, до складу якого входить 84% бавовни, 14% поліестеру та 2% еластану",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "легкий денім з ефектом потертості, п'ять кишень",
+    "country_of_origin": "Шрі-Ланка",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/shorts-pierre-cardin-11386675/",
+      "text": "Країна: Шрі-Ланка"
+    },
+    "article": "C7 34520.8187.6804",
+    "price_uah": 4750,
+    "old_price_uah": 7990,
+    "sizes_available": [
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "42"
+    ],
+    "big_size_labels": [
+      "42"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Розмір 42 — обхват талії в дюймах (W42, близько 107 см). Таблиці розмірів у картці немає, тому 3XL тут — прикидка за обхватом талії.",
+    "color": "темно-синій",
+    "image_url": "https://s1.media.intertop.com/load/mp957793/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/shorts-pierre-cardin-11386675/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Чижик Карина Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-641005616",
+    "title": "Шорти джинсові 445 Athletic",
+    "manufacturer": "Levi's",
+    "is_known_brand": true,
+    "category": "shorts",
+    "cotton_group": "cotton_70",
+    "composition": "95% бавовна, 3% еластомультіестер, 2% еластан",
+    "cotton_percent": 95,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/levis-1163988409/p641005616/",
+        "text": "Склад: 95% бавовна, 3% еластомультіестер, 2% еластан",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "бавовняний денім зі стрейчем; щільність (oz) магазин не вказує",
+    "country_of_origin": "Єгипет",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/levis-1163988409/p641005616/",
+      "text": "Країна-виробник товару: Єгипет"
+    },
+    "article": "EAN 1163988409",
+    "price_uah": 2338,
+    "old_price_uah": 2893,
+    "sizes_available": [
+      "42"
+    ],
+    "big_size_labels": [
+      "42"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Обхват талії за таблицею Levi's «Чоловічі шорти» на Rozetka: 108–110,5 см. Буквеного розміру в таблиці немає, тому 3XL тут — прикидка за обхватом талії.",
+    "color": "блакитний",
+    "image_url": "https://content1.rozetka.com.ua/goods/images/original/695677398.jpg",
+    "product_url": "https://rozetka.com.ua/ua/levis-1163988409/p641005616/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-640254044",
+    "title": "Шорти джинсові 445 Athletic",
+    "manufacturer": "Levi's",
+    "is_known_brand": true,
+    "category": "shorts",
+    "cotton_group": "cotton_70",
+    "composition": "95% бавовна, 3% еластомультіестер, 2% еластан",
+    "cotton_percent": 95,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/levis-1163822140/p640254044/",
+        "text": "Склад: 95% бавовна, 3% еластомультіестер, 2% еластан",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "бавовняний денім зі стрейчем; щільність (oz) магазин не вказує",
+    "country_of_origin": "Єгипет",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/levis-1163822140/p640254044/",
+      "text": "Країна-виробник товару: Єгипет"
+    },
+    "article": "EAN 1163822140",
+    "price_uah": 2338,
+    "old_price_uah": 2893,
+    "sizes_available": [
+      "44"
+    ],
+    "big_size_labels": [
+      "44"
+    ],
+    "size_tags": [
+      "4XL"
+    ],
+    "size_note": "Обхват талії за таблицею Levi's «Чоловічі шорти» на Rozetka: 113–115,5 см. Буквеного розміру в таблиці немає, тому 4XL тут — прикидка за обхватом талії.",
+    "color": "блакитний",
+    "image_url": "https://content1.rozetka.com.ua/goods/images/original/695677398.jpg",
+    "product_url": "https://rozetka.com.ua/ua/levis-1163822140/p640254044/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11188976",
+    "title": "Поло Essential з органічної бавовни",
+    "manufacturer": "Jack Wolfskin",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Ліфанова Ольга Вікторівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-jack-wolfskin-11188976/",
+        "text": "Матеріал виготовлений зі 100% органічної бавовни",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "органічна бавовна, щільна фактура, вишитий логотип",
+    "country_of_origin": "В'єтнам",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-jack-wolfskin-11188976/",
+      "text": "Країна: В'єтнам"
+    },
+    "article": "A65902_C0413",
+    "price_uah": 2299,
+    "old_price_uah": 2890,
+    "sizes_available": [
+      "44",
+      "46-48",
+      "50-52",
+      "54",
+      "56-58",
+      "60"
+    ],
+    "big_size_labels": [
+      "60"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "За таблицею розмірів у картці: 60 = XXXL (у таблиці «обхват під грудьми» 121–125 см).",
+    "color": "темно-синій",
+    "image_url": "https://s1.media.intertop.com/load/mp904783/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-jack-wolfskin-11188976/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Ліфанова Ольга Вікторівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11188971",
+    "title": "Поло Essential з органічної бавовни",
+    "manufacturer": "Jack Wolfskin",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Ліфанова Ольга Вікторівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-jack-wolfskin-11188971/",
+        "text": "Матеріал виготовлений зі 100% органічної бавовни",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "органічна бавовна, щільна фактура, вишитий логотип",
+    "country_of_origin": "В'єтнам",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-jack-wolfskin-11188971/",
+      "text": "Країна: В'єтнам"
+    },
+    "article": "A65902_5488",
+    "price_uah": 2299,
+    "old_price_uah": 2890,
+    "sizes_available": [
+      "44",
+      "46-48",
+      "50-52",
+      "54",
+      "56-58",
+      "60"
+    ],
+    "big_size_labels": [
+      "60"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "За таблицею розмірів у картці: 60 = XXXL (у таблиці «обхват під грудьми» 121–125 см).",
+    "color": "білий",
+    "image_url": "https://s1.media.intertop.com/load/mp904782/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-jack-wolfskin-11188971/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Ліфанова Ольга Вікторівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11188968",
+    "title": "Поло Essential з органічної бавовни",
+    "manufacturer": "Jack Wolfskin",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Ліфанова Ольга Вікторівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-jack-wolfskin-11188968/",
+        "text": "Матеріал виготовлений зі 100% органічної бавовни",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "органічна бавовна, щільна фактура, вишитий логотип",
+    "country_of_origin": "В'єтнам",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-jack-wolfskin-11188968/",
+      "text": "Країна: В'єтнам"
+    },
+    "article": "A65902_F0303",
+    "price_uah": 2299,
+    "old_price_uah": 2890,
+    "sizes_available": [
+      "44",
+      "54",
+      "56-58",
+      "60"
+    ],
+    "big_size_labels": [
+      "60"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "За таблицею розмірів у картці: 60 = XXXL (у таблиці «обхват під грудьми» 121–125 см).",
+    "color": "сіро-синій",
+    "image_url": "https://s1.media.intertop.com/load/mp904785/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-jack-wolfskin-11188968/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Ліфанова Ольга Вікторівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lm-c5-30874-3079-8301",
+    "title": "Поло бавовняне",
+    "manufacturer": "Pierre Cardin",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (LargeModa / «Три Кити»)",
+        "url": "https://largemoda.com.ua/product/s5-30874-3079-8301/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      },
+      {
+        "source": "той самий артикул і колір на маркетплейсі INTERTOP (продавець ФОП Чижик Карина Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10597101/",
+        "text": "Виготовлене зі 100% натуральної бавовни",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 2,
+    "material_quality": "бавовняний трикотаж; тип полотна магазин не вказує",
+    "country_of_origin": "Індія",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10597101/",
+      "text": "Країна: Індія (той самий артикул C5 30874.3079.8301 на Intertop)"
+    },
+    "article": "C5-30874-3079-8301",
+    "price_uah": 4409,
+    "old_price_uah": 6299,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "size_note": "Розмір бренду 3XL = український 60 (за даними LargeModa)",
+    "color": "коричневий",
+    "image_url": "https://largemoda.com.ua/wp-content/uploads/2025/10/IMG_3688.jpg",
+    "product_url": "https://largemoda.com.ua/product/s5-30874-3079-8301/",
+    "store_name": "LargeModa («Три Кити»)",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lm-21490-2120-5215",
+    "title": "Футболка бавовняна",
+    "manufacturer": "Pierre Cardin",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (LargeModa / «Три Кити»)",
+        "url": "https://largemoda.com.ua/product/21490-2120-5215/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      },
+      {
+        "source": "той самий артикул і колір на маркетплейсі INTERTOP (продавець ФОП Чижик Карина Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337889/",
+        "text": "Виготовлена на 100% з бавовни",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 2,
+    "material_quality": "бавовняний трикотаж; тип полотна магазин не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337889/",
+      "text": "Країна: Бангладеш (той самий артикул 21490.2120.5215 на Intertop)"
+    },
+    "article": "21490-2120-5215",
+    "price_uah": 2099,
+    "old_price_uah": 2999,
+    "sizes_available": [
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "big_size_labels": [
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "size_tags": [
+      "3XL",
+      "4XL"
+    ],
+    "size_note": "Розмір бренду 3XL/4XL/5XL = український 60/64/68 (за даними LargeModa)",
+    "color": "зелений",
+    "image_url": "https://largemoda.com.ua/wp-content/uploads/2025/06/IMG_1746.jpg",
+    "product_url": "https://largemoda.com.ua/product/21490-2120-5215/",
+    "store_name": "LargeModa («Три Кити»)",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lm-21460-2120-6325",
+    "title": "Футболка бавовняна",
+    "manufacturer": "Pierre Cardin",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (LargeModa / «Три Кити»)",
+        "url": "https://largemoda.com.ua/product/21460-2120-6325/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      },
+      {
+        "source": "той самий артикул і колір на маркетплейсі INTERTOP (продавець ФОП Чижик Карина Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337884/",
+        "text": "Виготовлена зі 100% бавовни",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 2,
+    "material_quality": "бавовняний трикотаж; тип полотна магазин не вказує",
+    "country_of_origin": "Індія",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-pierre-cardin-10337884/",
+      "text": "Країна: Індія (той самий артикул 21460.2120.6325 на Intertop)"
+    },
+    "article": "21460-2120-6325",
+    "price_uah": 2099,
+    "old_price_uah": 2999,
+    "sizes_available": [
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "big_size_labels": [
+      "3XL",
+      "4XL"
+    ],
+    "size_tags": [
+      "3XL",
+      "4XL"
+    ],
+    "size_note": "Розмір бренду 2XL/3XL/4XL = український 56/60/64 (за даними LargeModa)",
+    "color": "синій",
+    "image_url": "https://largemoda.com.ua/wp-content/uploads/2025/04/IMG_0580-psd.jpg",
+    "product_url": "https://largemoda.com.ua/product/21460-2120-6325/",
+    "store_name": "LargeModa («Три Кити»)",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
   }
 ]

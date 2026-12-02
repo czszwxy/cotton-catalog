@@ -7,9 +7,9 @@
     "seller_type": "authorized_retailer",
     "brands_in_catalog": [
       "Marc O'Polo",
-      "Timberland",
       "Emporio Armani",
-      "EA7 Emporio Armani"
+      "EA7 Emporio Armani",
+      "Timberland"
     ],
     "why_authorized": [
       "У каталозі беремо лише товари, де в характеристиках «Тип продавця: INTERTOP», тобто продає сам Intertop, а не сторонній ФОП на маркетплейсі.",
@@ -47,7 +47,12 @@
     "url": "https://rozetka.com.ua",
     "legal_entity": "ТОВ «РОЗЕТКА. УА» (так названо в умовах використання сайту, rozetka.com.ua/ua/pages/legal_terms/)",
     "seller_type": "retailer",
-    "brands_in_catalog": [],
+    "brands_in_catalog": [
+      "Calvin Klein",
+      "Tommy Hilfiger",
+      "Levi's",
+      "GAP"
+    ],
     "why_authorized": [
       "Беремо лише товари, які продає сама Rozetka (merchant_id 1, «Продавець: Rozetka»), а не сторонні продавці маркетплейсу.",
       "На сторінці кожного товару є склад, «Країна-виробник товару» і штрихкод EAN виробника.",
@@ -65,16 +70,21 @@
     "legal_entity": "Майданчик — ТОВ «ІНТЕРТОП УКРАЇНА», ЄДРПОУ 41097426. Продавець — ФОП, вказаний у картці товару (ім'я, ІПН, адреса, IBAN показані на сторінці товару у вкладці «Про продавця»).",
     "seller_type": "marketplace",
     "brands_in_catalog": [
-      "Pierre Cardin",
-      "Fynch-Hatton",
       "Diverse",
       "Karl Lagerfeld",
-      "Levi's"
+      "Levi's",
+      "Fynch-Hatton",
+      "Pierre Cardin",
+      "Sun's House",
+      "Авіація Галичини",
+      "AVECS",
+      "Jack Wolfskin"
     ],
     "why_authorized": [
       "Ви дозволили маркетплейси з прямою доставкою в Україну.",
       "Беремо лише картки, де склад з відсотками написаний в описі, а країна — у характеристиках.",
-      "Для трьох поло Pierre Cardin той самий артикул (формат C5 xxxxx.xxxx.xxxx) продає ще й LargeModa з тим самим складом. Це незалежне друге джерело.",
+      "Склад з опису має збігатися з полем «Матеріал верху» в характеристиках. Якщо в описі «95% бавовна, 5% еластан», а в полі лише «Бавовна», товар не беремо.",
+      "Для кількох футболок і поло Pierre Cardin той самий артикул і колір (формат C5 xxxxx.xxxx.xxxx) продає ще й LargeModa з тим самим складом. Це незалежне друге джерело.",
       "Авторизацію ФОП від брендів не підтверджено, і в картці це прямо написано."
     ],
     "evidence_strength": "низька щодо авторизації; продавець ідентифікований (ФОП з реквізитами на сторінці), оплата й повернення через Intertop.",
