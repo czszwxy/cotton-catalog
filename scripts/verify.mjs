@@ -10,6 +10,9 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const UA = 'cotton-catalog-verify/1.0 (personal catalog check)';
 // Верхня межа ціни: джинси до 3000 грн, усе інше до 2000 (нижньої межі немає)
 export const maxPrice = category => (category === 'jeans' ? 3000 : 2000);
+// Нижня межа: дешевші речі — неякісні; і нічого, зробленого в Китаї
+export const MIN_PRICE = 500;
+export const BANNED_COUNTRIES = ['Китай'];
 const KINDS = ['garment', 'body', 'unclear'];
 const REQUIRED = ['id', 'title', 'manufacturer', 'category', 'cotton_group', 'composition', 'cotton_percent',
   'composition_sources', 'composition_confirmed_by', 'material_quality', 'country_of_origin', 'price_uah',
@@ -69,7 +72,9 @@ export function offlineChecks(p) {
   }
   const want = p.cotton_percent === 100 ? 'cotton_100' : p.cotton_percent >= 70 ? 'cotton_70' : 'менше 70%';
   if (p.cotton_group !== want) issues.push(`cotton_group ${p.cotton_group}, а за відсотком має бути ${want}`);
-  if (!(p.price_uah > 0 && p.price_uah <= maxPrice(p.category))) issues.push(`ціна ${p.price_uah} понад межу ${maxPrice(p.category)} грн`);
+  if (!(p.price_uah <= maxPrice(p.category))) issues.push(`ціна ${p.price_uah} понад межу ${maxPrice(p.category)} грн`);
+  if (!(p.price_uah >= MIN_PRICE)) issues.push(`ціна ${p.price_uah} нижча за ${MIN_PRICE} грн`);
+  if (BANNED_COUNTRIES.includes(p.country_of_origin)) issues.push(`країна виробництва ${p.country_of_origin} — такі не беремо`);
   const m = p.measurements;
   if (m) {
     const sizes = Object.entries(m.sizes || {});
@@ -178,6 +183,7 @@ async function verify(p) {
     if (Number.isFinite(d.price)) {
       if (d.price !== p.price_uah) res.changed.push(`ціна ${p.price_uah} → ${d.price}`);
       if (d.price > maxPrice(p.category)) res.changed.push(`ціна ${d.price} вища за межу ${maxPrice(p.category)} грн`);
+      else if (d.price < MIN_PRICE) res.changed.push(`ціна ${d.price} нижча за ${MIN_PRICE} грн`);
       else res.ok.push(`ціна ${d.price}`);
     } else res.manual.push('ціну не вдалося прочитати');
     if (d.inStock) {

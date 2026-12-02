@@ -50,8 +50,10 @@ const good = {
 
 test('узгоджений товар проходить без зауважень', () => assert.deepEqual(offlineChecks(good), []));
 
-test('межа ціни: джинси до 3000, решта до 2000', () => {
+test('межа ціни: від 500; джинси до 3000, решта до 2000', () => {
   assert.ok(offlineChecks({ ...good, price_uah: 2001 }).some(s => s.includes('понад межу 2000')));
+  assert.deepEqual(offlineChecks({ ...good, price_uah: 500 }), []);
+  assert.ok(offlineChecks({ ...good, price_uah: 499 }).some(s => s.includes('нижча за 500')));
   assert.deepEqual(offlineChecks({ ...good, category: 'jeans', price_uah: 2999 }), []);
   assert.ok(offlineChecks({ ...good, category: 'jeans', price_uah: 3001 }).some(s => s.includes('понад межу 3000')));
 });
@@ -67,5 +69,6 @@ test('ловить неузгодженість', () => {
   assert.ok(offlineChecks({ ...good, cotton_group: 'cotton_100' }).some(s => s.includes('cotton_group')));
   assert.ok(offlineChecks({ ...good, composition: '90% бавовна, 3% еластан', cotton_percent: 90 }).some(s => s.includes('у сумі')));
   assert.ok(offlineChecks({ ...good, country_of_origin: 'невідомо' }).some(s => s.includes('невідомо')));
+  assert.ok(offlineChecks({ ...good, country_of_origin: 'Китай' }).some(s => s.includes('Китай')));
   assert.ok(offlineChecks({ ...good, composition_confirmed_by: 2 }).some(s => s.includes('confirmed_by')));
 });

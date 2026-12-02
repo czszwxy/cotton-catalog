@@ -47,11 +47,9 @@
     "seller_type": "retailer",
     "brands_in_catalog": [
       "GAP",
-      "Fruit of the loom",
       "s.Oliver",
-      "Gildan",
+      "Fruit of the loom",
       "Lee",
-      "C&A",
       "Gymshark"
     ],
     "why_authorized": [
@@ -71,17 +69,14 @@
     "legal_entity": "Майданчик — ТОВ «ІНТЕРТОП УКРАЇНА», ЄДРПОУ 41097426. Продавець — ФОП, вказаний у картці товару (ім'я, ІПН, адреса, IBAN показані на сторінці товару у вкладці «Про продавця»).",
     "seller_type": "marketplace",
     "brands_in_catalog": [
-      "Носи своє",
       "Роза",
       "Promin",
+      "Носи своє",
       "Levi's",
       "Наталюкс",
       "Mustang",
       "Camel Active",
-      "Diverse",
-      "MALTA",
-      "KAZKOVA",
-      "Ager"
+      "Diverse"
     ],
     "why_authorized": [
       "Ви дозволили маркетплейси з прямою доставкою в Україну.",
