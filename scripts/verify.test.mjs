@@ -1,7 +1,23 @@
 // node --test scripts/
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseComposition, sameComposition, offlineChecks } from './verify.mjs';
+import { parseComposition, sameComposition, offlineChecks, ADAPTERS } from './verify.mjs';
+
+test('MEGASPORT: ціна, склад і наявність зі сторінки', () => {
+  // розмітка скорочена з реальних сторінок megasport.ua (грудень 2026)
+  const sizes = '<li data-item-value="XXL"><button type="button">XXL, EUR 54. Обхват грудей: 124-136 см</button></li>'
+    + '<li data-item-value="XXXL"><button type="button">XXXL, EUR 58. ⚡️ Останній. Обхват грудей: 136-148 см</button></li>'
+    + '<li data-item-value="M"><button type="button">M, не в наявності. Обхват грудей: 96-104 см</button></li>';
+  const chars = '<li>Матеріали <span>:</span> <span>100% бавовна</span></li><li>Виробник <span>:</span> <span>В&#x27;єтнам</span></li>';
+  const full = ADAPTERS['megasport.ua']('<div class="txLisI" data-test-id="product-price"><div data-has-discount="false"><svg viewBox="0 0 16 16"><path d="M1 2"></path></svg>'
+    + '<span>1 990 грн</span><span><span data-visually-hidden="true"> — </span>повна ціна</span></div><div><span>1 791 грн </span><span>з клубною карткою</span></div></div>' + sizes + chars);
+  assert.equal(full.price, 1990);
+  assert.equal(full.composition, '100% бавовна');
+  assert.deepEqual(full.inStock, ['XXL', 'XXXL']);
+  const sale = ADAPTERS['megasport.ua']('<div class="txLisI" data-test-id="product-price"><div data-has-discount="true"><span>Попередня ціна</span><span>:</span> <span>840 грн</span> <span>-12%</span> '
+    + '<span>Ціна</span><span>:</span> <span>739 грн</span><span>702 грн</span> — <span>з клубною карткою</span></div></div>' + sizes + chars);
+  assert.equal(sale.price, 739);
+});
 
 test('розбір складу різними мовами', () => {
   assert.deepEqual(parseComposition('98% бавовна, 2% еластан'), { cotton: 98, elastane: 2 });

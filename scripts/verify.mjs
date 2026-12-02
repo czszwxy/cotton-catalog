@@ -88,7 +88,7 @@ const decode = s => s.replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#
 const plain = h => decode(h.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ');
 const LACOSTE_SIZE = { T2: 'XS', T3: 'S', T4: 'M', T5: 'L', T6: 'XL', T7: 'XXL', T8: '3XL', T9: '4XL', T10: '5XL' };
 
-const ADAPTERS = {
+export const ADAPTERS = {
   'www.lacoste.ua'(html) {
     const h = html.replace(/\\"/g, '"');
     const price = +(html.match(/"@type":"Offer"[^}]*?"price":"([\d.]+)"/)?.[1] || NaN);

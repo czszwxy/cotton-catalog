@@ -5455,16 +5455,13 @@
     "price_uah": 351,
     "old_price_uah": 467,
     "sizes_available": [
-      "3XL",
-      "4XL"
+      "3XL"
     ],
     "big_size_labels": [
-      "3XL",
-      "4XL"
+      "3XL"
     ],
     "size_tags": [
-      "3XL",
-      "4XL"
+      "3XL"
     ],
     "measurements": {
       "kind": "garment",
@@ -5477,7 +5474,57 @@
           "Обхват стегон": "138–140",
           "Довжина рукава": "20–22",
           "Довжина виробу": "75–77"
-        },
+        }
+      }
+    },
+    "color": "сталевий синій",
+    "image_url": "https://content1.rozetka.com.ua/goods/images/big/10685601.jpg",
+    "product_url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061036032_3xl/p5393366/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-69266588",
+    "title": "Футболка бавовняна чоловіча Valueweight",
+    "manufacturer": "Fruit of the loom",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_5000000088145/p69266588/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Марокко",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_5000000088145/p69266588/",
+      "text": "Країна-виробник товару: Марокко"
+    },
+    "article": "EAN 5000000088145",
+    "price_uah": 351,
+    "old_price_uah": 467,
+    "sizes_available": [
+      "4XL"
+    ],
+    "big_size_labels": [
+      "4XL"
+    ],
+    "size_tags": [
+      "4XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_5000000088145/p69266588/",
+      "sizes": {
         "4XL": {
           "Обхват грудей": "144–146",
           "Обхват талії": "144–146",
@@ -5489,7 +5536,7 @@
     },
     "color": "сталевий синій",
     "image_url": "https://content1.rozetka.com.ua/goods/images/big/10685601.jpg",
-    "product_url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061036032_3xl/p5393366/",
+    "product_url": "https://rozetka.com.ua/ua/fruit_of_the_loom_5000000088145/p69266588/",
     "store_name": "ROZETKA",
     "seller_type": "retailer",
     "checked_at": "2026-12-02"
@@ -5522,16 +5569,13 @@
     "price_uah": 351,
     "old_price_uah": 459,
     "sizes_available": [
-      "3XL",
-      "4XL"
+      "3XL"
     ],
     "big_size_labels": [
-      "3XL",
-      "4XL"
+      "3XL"
     ],
     "size_tags": [
-      "3XL",
-      "4XL"
+      "3XL"
     ],
     "measurements": {
       "kind": "garment",
@@ -5544,7 +5588,57 @@
           "Обхват стегон": "138–140",
           "Довжина рукава": "20–22",
           "Довжина виробу": "75–77"
-        },
+        }
+      }
+    },
+    "color": "чорний",
+    "image_url": "https://content.rozetka.com.ua/goods/images/big/504692257.jpg",
+    "product_url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061036036_3xl/p5394998/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-69268406",
+    "title": "Футболка бавовняна чоловіча Valueweight",
+    "manufacturer": "Fruit of the loom",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_5000000088146/p69268406/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Марокко",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_5000000088146/p69268406/",
+      "text": "Країна-виробник товару: Марокко"
+    },
+    "article": "EAN 5000000088146",
+    "price_uah": 351,
+    "old_price_uah": 459,
+    "sizes_available": [
+      "4XL"
+    ],
+    "big_size_labels": [
+      "4XL"
+    ],
+    "size_tags": [
+      "4XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_5000000088146/p69268406/",
+      "sizes": {
         "4XL": {
           "Обхват грудей": "144–146",
           "Обхват талії": "144–146",
@@ -5556,7 +5650,7 @@
     },
     "color": "чорний",
     "image_url": "https://content.rozetka.com.ua/goods/images/big/504692257.jpg",
-    "product_url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061036036_3xl/p5394998/",
+    "product_url": "https://rozetka.com.ua/ua/fruit_of_the_loom_5000000088146/p69268406/",
     "store_name": "ROZETKA",
     "seller_type": "retailer",
     "checked_at": "2026-12-02"

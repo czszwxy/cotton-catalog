@@ -1,6 +1,6 @@
-# Звіт verify — 2026-12-02 11:32
+# Звіт verify — 2026-12-02 13:30
 
-✅ ок: 45 · ⚠️ змінилось: 0 · ❌ зламалось: 0 · 🔍 ручна перевірка: 75 · усього: 120
+✅ ок: 47 · ⚠️ змінилось: 0 · ❌ зламалось: 0 · 🔍 ручна перевірка: 75 · усього: 122
 
 ✅ — сторінка доступна, ціна в межах, 3XL/4XL є, склад збігається.  
 ⚠️ — щось змінилося (що саме — нижче).  ❌ — зламалось.  🔍 — сайт не пускає скрипти, треба відкрити посилання й глянути очима.
@@ -93,7 +93,9 @@
 | ✅ | rz-639695231 | [Джинси Slim Fit Soft Wear](https://rozetka.com.ua/ua/gap-1163737192/p639695231/) | — |
 | ✅ | rz-24753617 | [Футболка бавовняна чоловіча Valueweight](https://rozetka.com.ua/ua/fruit_of_the_loom_061036030_4xl/p24753617/) | — |
 | ✅ | rz-5393366 | [Футболка бавовняна чоловіча Valueweight](https://rozetka.com.ua/ua/fruit_of_the_loom_061036032_3xl/p5393366/) | — |
+| ✅ | rz-69266588 | [Футболка бавовняна чоловіча Valueweight](https://rozetka.com.ua/ua/fruit_of_the_loom_5000000088145/p69266588/) | — |
 | ✅ | rz-5394998 | [Футболка бавовняна чоловіча Valueweight](https://rozetka.com.ua/ua/fruit_of_the_loom_061036036_3xl/p5394998/) | — |
+| ✅ | rz-69268406 | [Футболка бавовняна чоловіча Valueweight](https://rozetka.com.ua/ua/fruit_of_the_loom_5000000088146/p69268406/) | — |
 | ✅ | rz-113316062 | [Футболка бавовняна чоловіча Original](https://rozetka.com.ua/ua/fruit_of_the_loom_061082030_3xl/p113316062/) | — |
 | ✅ | rz-113316152 | [Футболка бавовняна чоловіча Valueweight](https://rozetka.com.ua/ua/fruit_of_the_loom_0610360gl_3xl/p113316152/) | — |
 | ✅ | rz-113316668 | [Футболка бавовняна чоловіча Valueweight](https://rozetka.com.ua/ua/fruit_of_the_loom_061036038_3xl/p113316668/) | — |
