@@ -61,7 +61,8 @@ const activeFilters = () => state.sizes.size + state.makers.size + (state.pmin !
 const badge = p => p.cotton_group === 'cotton_100' ? '<span class="badge full">100% бавовна</span>' : '<span class="badge">70%+ бавовна</span>';
 const priceHtml = p => `<div class="price-now">${money(p.price_uah)}${p.old_price_uah ? `<span class="price-old">${money(p.old_price_uah)}</span>` : ''}</div>`;
 const heart = p => `<button class="heart${favs.has(p.id) ? ' on' : ''}" data-fav="${esc(p.id)}" aria-label="${favs.has(p.id) ? 'Прибрати з обраного' : 'Додати в обране'}" aria-pressed="${favs.has(p.id)}"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9.2-8.6C1.4 8.7 3 5 6.6 5c2 0 3.4 1.2 4.1 2.4h2.6C14 6.2 15.4 5 17.4 5 21 5 22.6 8.7 21.2 11.4 19 15.6 12 20 12 20z"/></svg></button>`;
-const img = (p, cls) => `<div class="${cls}"><img src="${esc(p.image_url)}" alt="${esc(p.title)}" loading="lazy" onerror="this.parentNode.classList.add('broken')"></div>`;
+// LC Waikiki віддає фото лише без Referer: з адресою github.io їхній сервер відповідає 403
+const img = (p, cls) => `<div class="${cls}"><img src="${esc(p.image_url)}" alt="${esc(p.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('broken')"></div>`;
 
 // «58» -> «58 (4XL)»: великі розміри й буквені теги в базі йдуть у тому самому порядку
 function sizeLabel(p, size) {
