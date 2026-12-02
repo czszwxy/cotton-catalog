@@ -5352,7 +5352,7 @@
     ],
     "size_note": "W42L32: розмір за обхватом талії (107 см за таблицею на сторінці). Буквеного розміру в таблиці немає, тому 3XL тут — прикидка за обхватом талії.",
     "color": "синій",
-    "image_url": "https://content2.rozetka.com.ua/goods/images/original/695366258.jpg",
+    "image_url": "https://content2.rozetka.com.ua/goods/images/big/695366258.jpg",
     "product_url": "https://rozetka.com.ua/ua/gap-1163737192/p639695231/",
     "store_name": "ROZETKA",
     "seller_type": "retailer",
@@ -5369,5 +5369,2059 @@
         }
       }
     }
+  },
+  {
+    "id": "rz-24753617",
+    "title": "Футболка бавовняна чоловіча Valueweight",
+    "manufacturer": "Fruit of the loom",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061036030_4xl/p24753617/",
+        "text": "Склад: 100 % бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Марокко",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061036030_4xl/p24753617/",
+      "text": "Країна-виробник товару: Марокко"
+    },
+    "article": "EAN 5000000086474",
+    "price_uah": 306,
+    "old_price_uah": 386,
+    "sizes_available": [
+      "4XL"
+    ],
+    "big_size_labels": [
+      "4XL"
+    ],
+    "size_tags": [
+      "4XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061036030_4xl/p24753617/",
+      "sizes": {
+        "4XL": {
+          "Обхват грудей": "144–146",
+          "Обхват талії": "144–146",
+          "Обхват стегон": "144–146",
+          "Довжина рукава": "21–23",
+          "Довжина виробу": "75–77"
+        }
+      }
+    },
+    "color": "білий",
+    "image_url": "https://content2.rozetka.com.ua/goods/images/big/504692229.jpg",
+    "product_url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061036030_4xl/p24753617/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-5393366",
+    "title": "Футболка бавовняна чоловіча Valueweight",
+    "manufacturer": "Fruit of the loom",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061036032_3xl/p5393366/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Марокко",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061036032_3xl/p5393366/",
+      "text": "Країна-виробник товару: Марокко"
+    },
+    "article": "EAN 5000000085958",
+    "price_uah": 351,
+    "old_price_uah": 467,
+    "sizes_available": [
+      "3XL",
+      "4XL"
+    ],
+    "big_size_labels": [
+      "3XL",
+      "4XL"
+    ],
+    "size_tags": [
+      "3XL",
+      "4XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061036032_3xl/p5393366/",
+      "sizes": {
+        "3XL": {
+          "Обхват грудей": "138–140",
+          "Обхват талії": "138–140",
+          "Обхват стегон": "138–140",
+          "Довжина рукава": "20–22",
+          "Довжина виробу": "75–77"
+        },
+        "4XL": {
+          "Обхват грудей": "144–146",
+          "Обхват талії": "144–146",
+          "Обхват стегон": "144–146",
+          "Довжина рукава": "21–23",
+          "Довжина виробу": "75–77"
+        }
+      }
+    },
+    "color": "сталевий синій",
+    "image_url": "https://content1.rozetka.com.ua/goods/images/big/10685601.jpg",
+    "product_url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061036032_3xl/p5393366/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-5394998",
+    "title": "Футболка бавовняна чоловіча Valueweight",
+    "manufacturer": "Fruit of the loom",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061036036_3xl/p5394998/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Марокко",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061036036_3xl/p5394998/",
+      "text": "Країна-виробник товару: Марокко"
+    },
+    "article": "EAN 5000000006540",
+    "price_uah": 351,
+    "old_price_uah": 459,
+    "sizes_available": [
+      "3XL",
+      "4XL"
+    ],
+    "big_size_labels": [
+      "3XL",
+      "4XL"
+    ],
+    "size_tags": [
+      "3XL",
+      "4XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061036036_3xl/p5394998/",
+      "sizes": {
+        "3XL": {
+          "Обхват грудей": "138–140",
+          "Обхват талії": "138–140",
+          "Обхват стегон": "138–140",
+          "Довжина рукава": "20–22",
+          "Довжина виробу": "75–77"
+        },
+        "4XL": {
+          "Обхват грудей": "144–146",
+          "Обхват талії": "144–146",
+          "Обхват стегон": "144–146",
+          "Довжина рукава": "21–23",
+          "Довжина виробу": "75–77"
+        }
+      }
+    },
+    "color": "чорний",
+    "image_url": "https://content.rozetka.com.ua/goods/images/big/504692257.jpg",
+    "product_url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061036036_3xl/p5394998/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-113316062",
+    "title": "Футболка бавовняна чоловіча Original",
+    "manufacturer": "Fruit of the loom",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061082030_3xl/p113316062/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Марокко",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061082030_3xl/p113316062/",
+      "text": "Країна-виробник товару: Марокко"
+    },
+    "article": "EAN 5000000088303",
+    "price_uah": 274,
+    "old_price_uah": 359,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061082030_3xl/p113316062/",
+      "sizes": {
+        "3XL": {
+          "Обхват грудей": "140–142",
+          "Обхват талії": "140–142",
+          "Обхват стегон": "140–142",
+          "Довжина рукава": "17–19",
+          "Довжина виробу": "73–75"
+        }
+      }
+    },
+    "color": "опаловий білий",
+    "image_url": "https://content1.rozetka.com.ua/goods/images/big/190726382.jpg",
+    "product_url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061082030_3xl/p113316062/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-113316152",
+    "title": "Футболка бавовняна чоловіча Valueweight",
+    "manufacturer": "Fruit of the loom",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_0610360gl_3xl/p113316152/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Марокко",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_0610360gl_3xl/p113316152/",
+      "text": "Країна-виробник товару: Марокко"
+    },
+    "article": "EAN 5000000088305",
+    "price_uah": 351,
+    "old_price_uah": 467,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_0610360gl_3xl/p113316152/",
+      "sizes": {
+        "3XL": {
+          "Обхват грудей": "138–140",
+          "Обхват талії": "138–140",
+          "Обхват стегон": "138–140",
+          "Довжина рукава": "20–22",
+          "Довжина виробу": "75–77"
+        }
+      }
+    },
+    "color": "темний хакі",
+    "image_url": "https://content1.rozetka.com.ua/goods/images/big/190726536.jpg",
+    "product_url": "https://rozetka.com.ua/ua/fruit_of_the_loom_0610360gl_3xl/p113316152/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-113316668",
+    "title": "Футболка бавовняна чоловіча Valueweight",
+    "manufacturer": "Fruit of the loom",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061036038_3xl/p113316668/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Марокко",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061036038_3xl/p113316668/",
+      "text": "Країна-виробник товару: Марокко"
+    },
+    "article": "EAN 5000000088306",
+    "price_uah": 351,
+    "old_price_uah": 459,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061036038_3xl/p113316668/",
+      "sizes": {
+        "3XL": {
+          "Обхват грудей": "138–140",
+          "Обхват талії": "138–140",
+          "Обхват стегон": "138–140",
+          "Довжина рукава": "20–22",
+          "Довжина виробу": "75–77"
+        }
+      }
+    },
+    "color": "пастельний зелений хакі",
+    "image_url": "https://content1.rozetka.com.ua/goods/images/big/10685522.jpg",
+    "product_url": "https://rozetka.com.ua/ua/fruit_of_the_loom_061036038_3xl/p113316668/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-409819503",
+    "title": "Футболка бавовняна чоловіча з принтом",
+    "manufacturer": "s.Oliver",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/soliver_lv2200004670201/p409819503/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Індонезія",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/soliver_lv2200004670201/p409819503/",
+      "text": "Країна-виробник товару: Індонезія"
+    },
+    "article": "EAN 2200004670201",
+    "price_uah": 799,
+    "old_price_uah": null,
+    "sizes_available": [
+      "4XL"
+    ],
+    "big_size_labels": [
+      "4XL"
+    ],
+    "size_tags": [
+      "4XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/soliver_lv2200004670201/p409819503/",
+      "sizes": {
+        "4XL": {
+          "Обхват грудей": "142",
+          "Обхват талії": "130",
+          "Обхват стегон": "135"
+        }
+      }
+    },
+    "color": "білий",
+    "image_url": "https://content1.rozetka.com.ua/goods/images/big/391763554.jpg",
+    "product_url": "https://rozetka.com.ua/ua/soliver_lv2200004670201/p409819503/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-430996679",
+    "title": "Футболка бавовняна чоловіча Hammer",
+    "manufacturer": "Gildan",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/gildan_5000000088763/p430996679/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/gildan_5000000088763/p430996679/",
+      "text": "Країна-виробник товару: Бангладеш"
+    },
+    "article": "EAN 5000000088763",
+    "price_uah": 314,
+    "old_price_uah": 479,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "характеристики товару на сторінці (ROZETKA, «Додаткові характеристики»)",
+      "url": "https://rozetka.com.ua/ua/gildan_5000000088763/p430996679/",
+      "sizes": {
+        "3XL": {
+          "Ширина": "71",
+          "Довжина": "84"
+        }
+      }
+    },
+    "color": "чорний",
+    "image_url": "https://content2.rozetka.com.ua/goods/images/big/436377817.jpg",
+    "product_url": "https://rozetka.com.ua/ua/gildan_5000000088763/p430996679/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-430996709",
+    "title": "Футболка бавовняна чоловіча Heavy",
+    "manufacturer": "Gildan",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/gildan_5000000088769/p430996709/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/gildan_5000000088769/p430996709/",
+      "text": "Країна-виробник товару: Бангладеш"
+    },
+    "article": "EAN 5000000088769",
+    "price_uah": 343,
+    "old_price_uah": 499,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "характеристики товару на сторінці (ROZETKA, «Додаткові характеристики»)",
+      "url": "https://rozetka.com.ua/ua/gildan_5000000088769/p430996709/",
+      "sizes": {
+        "3XL": {
+          "Ширина": "71",
+          "Довжина": "84"
+        }
+      }
+    },
+    "color": "оливковий",
+    "image_url": "https://content1.rozetka.com.ua/goods/images/big/436383078.jpg",
+    "product_url": "https://rozetka.com.ua/ua/gildan_5000000088769/p430996709/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-432743873",
+    "title": "Футболка бавовняна чоловіча Valueweight",
+    "manufacturer": "Fruit of the loom",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088811/p432743873/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Марокко",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088811/p432743873/",
+      "text": "Країна-виробник товару: Марокко"
+    },
+    "article": "EAN 5000000088811",
+    "price_uah": 351,
+    "old_price_uah": 459,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088811/p432743873/",
+      "sizes": {
+        "3XL": {
+          "Обхват грудей": "138–140",
+          "Обхват талії": "138–140",
+          "Обхват стегон": "138–140",
+          "Довжина рукава": "20–22",
+          "Довжина виробу": "75–77"
+        }
+      }
+    },
+    "color": "пастельний бірюзовий",
+    "image_url": "https://content2.rozetka.com.ua/goods/images/big/191164730.jpg",
+    "product_url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088811/p432743873/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-432744833",
+    "title": "Футболка бавовняна чоловіча Valueweight",
+    "manufacturer": "Fruit of the loom",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088813/p432744833/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Марокко",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088813/p432744833/",
+      "text": "Країна-виробник товару: Марокко"
+    },
+    "article": "EAN 5000000088813",
+    "price_uah": 351,
+    "old_price_uah": 459,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088813/p432744833/",
+      "sizes": {
+        "3XL": {
+          "Обхват грудей": "138–140",
+          "Обхват талії": "138–140",
+          "Обхват стегон": "138–140",
+          "Довжина рукава": "20–22",
+          "Довжина виробу": "75–77"
+        }
+      }
+    },
+    "color": "кобальт",
+    "image_url": "https://content1.rozetka.com.ua/goods/images/big/10685300.jpg",
+    "product_url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088813/p432744833/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-432745940",
+    "title": "Футболка бавовняна чоловіча Valueweight",
+    "manufacturer": "Fruit of the loom",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088816/p432745940/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Марокко",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088816/p432745940/",
+      "text": "Країна-виробник товару: Марокко"
+    },
+    "article": "EAN 5000000088816",
+    "price_uah": 351,
+    "old_price_uah": 459,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "характеристики товару на сторінці (ROZETKA, «Додаткові характеристики»)",
+      "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088816/p432745940/",
+      "sizes": {
+        "3XL": {
+          "Обхват грудей": "132",
+          "Довжина по спині": "78.5"
+        }
+      }
+    },
+    "color": "яскравий зелений",
+    "image_url": "https://content.rozetka.com.ua/goods/images/big/10685734.jpg",
+    "product_url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088816/p432745940/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-432746624",
+    "title": "Футболка бавовняна чоловіча Valueweight",
+    "manufacturer": "Fruit of the loom",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088817/p432746624/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Марокко",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088817/p432746624/",
+      "text": "Країна-виробник товару: Марокко"
+    },
+    "article": "EAN 5000000088817",
+    "price_uah": 351,
+    "old_price_uah": 459,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088817/p432746624/",
+      "sizes": {
+        "3XL": {
+          "Обхват грудей": "138–140",
+          "Обхват талії": "138–140",
+          "Обхват стегон": "138–140",
+          "Довжина рукава": "20–22",
+          "Довжина виробу": "75–77"
+        }
+      }
+    },
+    "color": "бежевий",
+    "image_url": "https://content1.rozetka.com.ua/goods/images/big/191164737.jpg",
+    "product_url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088817/p432746624/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-432751886",
+    "title": "Футболка бавовняна чоловіча Valueweight",
+    "manufacturer": "Fruit of the loom",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088822/p432751886/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Марокко",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088822/p432751886/",
+      "text": "Країна-виробник товару: Марокко"
+    },
+    "article": "EAN 5000000088822",
+    "price_uah": 351,
+    "old_price_uah": 459,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088822/p432751886/",
+      "sizes": {
+        "3XL": {
+          "Обхват грудей": "138–140",
+          "Обхват талії": "138–140",
+          "Обхват стегон": "138–140",
+          "Довжина рукава": "20–22",
+          "Довжина виробу": "75–77"
+        }
+      }
+    },
+    "color": "темний фіолетовий",
+    "image_url": "https://content1.rozetka.com.ua/goods/images/big/10685602.jpg",
+    "product_url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088822/p432751886/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-432752405",
+    "title": "Футболка бавовняна чоловіча Valueweight",
+    "manufacturer": "Fruit of the loom",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088825/p432752405/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Марокко",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088825/p432752405/",
+      "text": "Країна-виробник товару: Марокко"
+    },
+    "article": "EAN 5000000088825",
+    "price_uah": 351,
+    "old_price_uah": 459,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088825/p432752405/",
+      "sizes": {
+        "3XL": {
+          "Обхват грудей": "138–140",
+          "Обхват талії": "138–140",
+          "Обхват стегон": "138–140",
+          "Довжина рукава": "20–22",
+          "Довжина виробу": "75–77"
+        }
+      }
+    },
+    "color": "блакитний",
+    "image_url": "https://content2.rozetka.com.ua/goods/images/big/10685440.jpg",
+    "product_url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088825/p432752405/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-447024230",
+    "title": "Футболка бавовняна чоловіча Valueweight",
+    "manufacturer": "Fruit of the loom",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088888/p447024230/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Марокко",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088888/p447024230/",
+      "text": "Країна-виробник товару: Марокко"
+    },
+    "article": "EAN 5000000088888",
+    "price_uah": 351,
+    "old_price_uah": 459,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088888/p447024230/",
+      "sizes": {
+        "3XL": {
+          "Обхват грудей": "138–140",
+          "Обхват талії": "138–140",
+          "Обхват стегон": "138–140",
+          "Довжина рукава": "20–22",
+          "Довжина виробу": "75–77"
+        }
+      }
+    },
+    "color": "шоколадний",
+    "image_url": "https://content2.rozetka.com.ua/goods/images/big/10685645.jpg",
+    "product_url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088888/p447024230/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-480360344",
+    "title": "Футболка бавовняна чоловіча",
+    "manufacturer": "Fruit of the loom",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088967/p480360344/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Марокко",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088967/p480360344/",
+      "text": "Країна-виробник товару: Марокко"
+    },
+    "article": "EAN 5000000088967",
+    "price_uah": 351,
+    "old_price_uah": 467,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088967/p480360344/",
+      "sizes": {
+        "3XL": {
+          "Обхват грудей": "138–140",
+          "Обхват талії": "138–140",
+          "Обхват стегон": "138–140",
+          "Довжина рукава": "20–22",
+          "Довжина виробу": "75–77"
+        }
+      }
+    },
+    "color": "яскравий бузковий рожевий",
+    "image_url": "https://content2.rozetka.com.ua/goods/images/big/519469052.jpg",
+    "product_url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000088967/p480360344/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-492531659",
+    "title": "Поло чоловіче Преміум",
+    "manufacturer": "Fruit of the loom",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000089015/p492531659/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Єгипет",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000089015/p492531659/",
+      "text": "Країна-виробник товару: Єгипет"
+    },
+    "article": "EAN 5000000089015",
+    "price_uah": 590,
+    "old_price_uah": 767,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000089015/p492531659/",
+      "sizes": {
+        "3XL": {
+          "Обхват грудей": "126–128",
+          "Обхват талії": "126–128",
+          "Обхват стегон": "126–128",
+          "Довжина рукава": "23–25",
+          "Довжина виробу": "77–79"
+        }
+      }
+    },
+    "color": "світлий сірий",
+    "image_url": "https://content1.rozetka.com.ua/goods/images/big/225458640.jpg",
+    "product_url": "https://rozetka.com.ua/ua/fruit-of-the-loom-5000000089015/p492531659/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-492554294",
+    "title": "Футболка бавовняна чоловіча Softstyle Midweight",
+    "manufacturer": "Gildan",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/gildan-5000000089022/p492554294/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/gildan-5000000089022/p492554294/",
+      "text": "Країна-виробник товару: Бангладеш"
+    },
+    "article": "EAN 5000000089022",
+    "price_uah": 308,
+    "old_price_uah": 469,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "характеристики товару на сторінці (ROZETKA, «Додаткові характеристики»)",
+      "url": "https://rozetka.com.ua/ua/gildan-5000000089022/p492554294/",
+      "sizes": {
+        "3XL": {
+          "Ширина": "66",
+          "Довжина": "81"
+        }
+      }
+    },
+    "color": "чорний",
+    "image_url": "https://content.rozetka.com.ua/goods/images/big/436107229.jpg",
+    "product_url": "https://rozetka.com.ua/ua/gildan-5000000089022/p492554294/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-524663659",
+    "title": "Шорти бавовняні довгі чоловічі",
+    "manufacturer": "Lee",
+    "is_known_brand": true,
+    "category": "shorts",
+    "cotton_group": "cotton_70",
+    "composition": "73% бавовна, 24% поліамід, 3% еластан",
+    "cotton_percent": 73,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/lee-kc1000000050527/p524663659/",
+        "text": "Склад: 73% бавовна, 24% нейлон, 3% еластан",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/lee-kc1000000050527/p524663659/",
+      "text": "Країна-виробник товару: Бангладеш"
+    },
+    "article": "EAN 1000000050527",
+    "price_uah": 1089,
+    "old_price_uah": 1416,
+    "sizes_available": [
+      "44"
+    ],
+    "big_size_labels": [
+      "44"
+    ],
+    "size_tags": [
+      "4XL"
+    ],
+    "size_note": "44: обхват талії 116.5 см за таблицею на сторінці. Буквеного розміру в таблиці немає, тому 4XL тут — прикидка за обхватом талії.",
+    "measurements": {
+      "kind": "unclear",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/lee-kc1000000050527/p524663659/",
+      "sizes": {
+        "44": {
+          "Обхват талії": "116.5",
+          "Обхват стегон": "120.5"
+        }
+      }
+    },
+    "color": "камуфляж",
+    "image_url": "https://content1.rozetka.com.ua/goods/images/big/568897453.jpg",
+    "product_url": "https://rozetka.com.ua/ua/lee-kc1000000050527/p524663659/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-643407434",
+    "title": "Шорти чоловічі",
+    "manufacturer": "C&A",
+    "is_known_brand": true,
+    "category": "shorts",
+    "cotton_group": "cotton_70",
+    "composition": "80% бавовна, 20% поліестер",
+    "cotton_percent": 80,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/ca-kc100015694/p643407434/",
+        "text": "Склад: 80% хлопок, 20% полиэстер",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Китай",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/ca-kc100015694/p643407434/",
+      "text": "Країна-виробник товару: Китай"
+    },
+    "article": "EAN 100015694",
+    "price_uah": 639,
+    "old_price_uah": 831,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/ca-kc100015694/p643407434/",
+      "sizes": {
+        "3XL": {
+          "Довжина внутрішнього шва": "85.5–86",
+          "Обхват талії": "124–129",
+          "Обхват стегон": "135"
+        }
+      }
+    },
+    "color": "молочний",
+    "image_url": "https://content1.rozetka.com.ua/goods/images/big/698403716.jpg",
+    "product_url": "https://rozetka.com.ua/ua/ca-kc100015694/p643407434/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-643407452",
+    "title": "Шорти чоловічі",
+    "manufacturer": "C&A",
+    "is_known_brand": true,
+    "category": "shorts",
+    "cotton_group": "cotton_70",
+    "composition": "80% бавовна, 20% поліестер",
+    "cotton_percent": 80,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/ca-kc100015295/p643407452/",
+        "text": "Склад: 80% хлопок, 20% полиэстер",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Китай",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/ca-kc100015295/p643407452/",
+      "text": "Країна-виробник товару: Китай"
+    },
+    "article": "EAN 100015295",
+    "price_uah": 639,
+    "old_price_uah": 831,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/ca-kc100015295/p643407452/",
+      "sizes": {
+        "3XL": {
+          "Довжина внутрішнього шва": "85.5–86",
+          "Обхват талії": "124–129",
+          "Обхват стегон": "135"
+        }
+      }
+    },
+    "color": "темний синій",
+    "image_url": "https://content2.rozetka.com.ua/goods/images/big/580820483.jpg",
+    "product_url": "https://rozetka.com.ua/ua/ca-kc100015295/p643407452/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-643408703",
+    "title": "Шорти чоловічі",
+    "manufacturer": "C&A",
+    "is_known_brand": true,
+    "category": "shorts",
+    "cotton_group": "cotton_70",
+    "composition": "77% бавовна, 18% поліестер, 5% віскоза",
+    "cotton_percent": 77,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/ca-kc100015450/p643408703/",
+        "text": "Склад: 77% хлопок, 18% полиэстер, 5% вискоза",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Китай",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/ca-kc100015450/p643408703/",
+      "text": "Країна-виробник товару: Китай"
+    },
+    "article": "EAN 100015450",
+    "price_uah": 639,
+    "old_price_uah": 831,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/ca-kc100015450/p643408703/",
+      "sizes": {
+        "3XL": {
+          "Довжина внутрішнього шва": "85.5–86",
+          "Обхват талії": "124–129",
+          "Обхват стегон": "135"
+        }
+      }
+    },
+    "color": "сірий",
+    "image_url": "https://content1.rozetka.com.ua/goods/images/big/560976498.jpg",
+    "product_url": "https://rozetka.com.ua/ua/ca-kc100015450/p643408703/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-643408742",
+    "title": "Шорти чоловічі",
+    "manufacturer": "C&A",
+    "is_known_brand": true,
+    "category": "shorts",
+    "cotton_group": "cotton_70",
+    "composition": "80% бавовна, 20% поліестер",
+    "cotton_percent": 80,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/ca-kc100016102/p643408742/",
+        "text": "Склад: 80% хлопок, 20% полиэстер",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Китай",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/ca-kc100016102/p643408742/",
+      "text": "Країна-виробник товару: Китай"
+    },
+    "article": "EAN 100016102",
+    "price_uah": 529,
+    "old_price_uah": 688,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/ca-kc100016102/p643408742/",
+      "sizes": {
+        "3XL": {
+          "Довжина внутрішнього шва": "85.5–86",
+          "Обхват талії": "124–129",
+          "Обхват стегон": "135"
+        }
+      }
+    },
+    "color": "чорний",
+    "image_url": "https://content1.rozetka.com.ua/goods/images/big/560991301.jpg",
+    "product_url": "https://rozetka.com.ua/ua/ca-kc100016102/p643408742/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-643408769",
+    "title": "Сорочка чоловіча",
+    "manufacturer": "C&A",
+    "is_known_brand": true,
+    "category": "shirts",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/ca-kc1000000046781/p643408769/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Китай",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/ca-kc1000000046781/p643408769/",
+      "text": "Країна-виробник товару: Китай"
+    },
+    "article": "EAN 1000000046781",
+    "price_uah": 899,
+    "old_price_uah": 1169,
+    "sizes_available": [
+      "4XL"
+    ],
+    "big_size_labels": [
+      "4XL"
+    ],
+    "size_tags": [
+      "4XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/ca-kc1000000046781/p643408769/",
+      "sizes": {
+        "4XL": {
+          "Обхват грудей": "144–149",
+          "Обхват талії": "130–135",
+          "Обхват шиї": "49–50"
+        }
+      }
+    },
+    "color": "блакитний",
+    "image_url": "https://content.rozetka.com.ua/goods/images/big/540013089.jpg",
+    "product_url": "https://rozetka.com.ua/ua/ca-kc1000000046781/p643408769/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-643408877",
+    "title": "Шорти чоловічі",
+    "manufacturer": "C&A",
+    "is_known_brand": true,
+    "category": "shorts",
+    "cotton_group": "cotton_70",
+    "composition": "80% бавовна, 20% поліестер",
+    "cotton_percent": 80,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/ca-kc100016400/p643408877/",
+        "text": "Склад: 80% хлопок, 20% полиэстер",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Китай",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/ca-kc100016400/p643408877/",
+      "text": "Країна-виробник товару: Китай"
+    },
+    "article": "EAN 100016400",
+    "price_uah": 579,
+    "old_price_uah": 753,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/ca-kc100016400/p643408877/",
+      "sizes": {
+        "3XL": {
+          "Довжина внутрішнього шва": "85.5–86",
+          "Обхват талії": "124–129",
+          "Обхват стегон": "135"
+        }
+      }
+    },
+    "color": "зелений",
+    "image_url": "https://content1.rozetka.com.ua/goods/images/big/687868962.jpg",
+    "product_url": "https://rozetka.com.ua/ua/ca-kc100016400/p643408877/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-643409519",
+    "title": "Поло чоловіче",
+    "manufacturer": "C&A",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_70",
+    "composition": "80% бавовна, 15% поліестер, 5% еластан",
+    "cotton_percent": 80,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/ca-kc100015907/p643409519/",
+        "text": "Склад: 80% хлопок, 15% полиэстер, 5% эластан",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Китай",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/ca-kc100015907/p643409519/",
+      "text": "Країна-виробник товару: Китай"
+    },
+    "article": "EAN 100015907",
+    "price_uah": 1609,
+    "old_price_uah": 2092,
+    "sizes_available": [
+      "4XL"
+    ],
+    "big_size_labels": [
+      "4XL"
+    ],
+    "size_tags": [
+      "4XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/ca-kc100015907/p643409519/",
+      "sizes": {
+        "4XL": {
+          "Обхват грудей": "144–149",
+          "Обхват талії": "130–135",
+          "Обхват шиї": "49–50"
+        }
+      }
+    },
+    "color": "різнобарвний",
+    "image_url": "https://content.rozetka.com.ua/goods/images/big/698556468.jpg",
+    "product_url": "https://rozetka.com.ua/ua/ca-kc100015907/p643409519/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-644308772",
+    "title": "Футболка чоловіча",
+    "manufacturer": "Gymshark",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_70",
+    "composition": "95% бавовна, 5% еластан",
+    "cotton_percent": 95,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/gymshark-kc100005687/p644308772/",
+        "text": "Склад: 95% бавовна, 5% еластан",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/gymshark-kc100005687/p644308772/",
+      "text": "Країна-виробник товару: Бангладеш"
+    },
+    "article": "EAN 100005687",
+    "price_uah": 819,
+    "old_price_uah": 1065,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/gymshark-kc100005687/p644308772/",
+      "sizes": {
+        "3XL": {
+          "Обхват грудей": "124",
+          "Обхват талії": "105",
+          "Обхват стегон": "123"
+        }
+      }
+    },
+    "color": "темний синій",
+    "image_url": "https://content.rozetka.com.ua/goods/images/big/699017607.jpg",
+    "product_url": "https://rozetka.com.ua/ua/gymshark-kc100005687/p644308772/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-644313884",
+    "title": "Футболка чоловіча",
+    "manufacturer": "C&A",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/ca-kc100015905/p644313884/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Китай",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/ca-kc100015905/p644313884/",
+      "text": "Країна-виробник товару: Китай"
+    },
+    "article": "EAN 100015905",
+    "price_uah": 969,
+    "old_price_uah": 1260,
+    "sizes_available": [
+      "4XL"
+    ],
+    "big_size_labels": [
+      "4XL"
+    ],
+    "size_tags": [
+      "4XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/ca-kc100015905/p644313884/",
+      "sizes": {
+        "4XL": {
+          "Обхват грудей": "144–149",
+          "Обхват талії": "130–135",
+          "Обхват шиї": "49–50"
+        }
+      }
+    },
+    "color": "ліловий",
+    "image_url": "https://content2.rozetka.com.ua/goods/images/big/699036384.jpg",
+    "product_url": "https://rozetka.com.ua/ua/ca-kc100015905/p644313884/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "ms-190762",
+    "title": "Футболка M NSW TEE STD CLUB CNCT BRND",
+    "manufacturer": "Nike",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (MEGASPORT)",
+        "url": "https://megasport.ua/ua/product/nike_m-nsw-tee-std-club-cnct-brnd_c757c8b20760/",
+        "text": "Матеріали: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "В'єтнам",
+    "country_source": {
+      "url": "https://megasport.ua/ua/product/nike_m-nsw-tee-std-club-cnct-brnd_c757c8b20760/",
+      "text": "Виробник: В'єтнам"
+    },
+    "article": "IM3745-100",
+    "price_uah": 1990,
+    "old_price_uah": null,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "big_size_labels": [
+      "XXXL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "body",
+      "source": "заміри біля кожного розміру на сторінці товару (MEGASPORT)",
+      "url": "https://megasport.ua/ua/product/nike_m-nsw-tee-std-club-cnct-brnd_c757c8b20760/",
+      "sizes": {
+        "XXXL": {
+          "Обхват грудей": "136–148",
+          "Обхват талії": "121–133",
+          "Обхват стегон": "128–136",
+          "Зріст": "170–183"
+        }
+      }
+    },
+    "color": "білий",
+    "image_url": "https://megasport.ua/api/s3/images/megasport-dev/products/3555570144/6adefd6d33096-68e7b68.png",
+    "product_url": "https://megasport.ua/ua/product/nike_m-nsw-tee-std-club-cnct-brnd_c757c8b20760/",
+    "store_name": "MEGASPORT",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "ms-184575",
+    "title": "Футболка Graffiti",
+    "manufacturer": "Тризуб (Україна)",
+    "is_known_brand": false,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (MEGASPORT)",
+        "url": "https://megasport.ua/ua/product/trizub_graffiti_4bd9760fb59b/",
+        "text": "Матеріали: Бавовна 100 %",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Україна",
+    "country_source": {
+      "url": "https://megasport.ua/ua/product/trizub_graffiti_4bd9760fb59b/",
+      "text": "Виробник: Україна"
+    },
+    "article": "try48020130001",
+    "price_uah": 940,
+    "old_price_uah": null,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "big_size_labels": [
+      "XXXL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "заміри біля кожного розміру на сторінці товару (MEGASPORT)",
+      "url": "https://megasport.ua/ua/product/trizub_graffiti_4bd9760fb59b/",
+      "sizes": {
+        "XXXL": {
+          "Обхват грудей": "132",
+          "Довжина виробу": "82"
+        }
+      }
+    },
+    "color": "білий",
+    "image_url": "https://megasport.ua/api/s3/images/megasport-dev/products/3555570144/6a5a1ab1356a7-68e7b68.png",
+    "product_url": "https://megasport.ua/ua/product/trizub_graffiti_4bd9760fb59b/",
+    "store_name": "MEGASPORT",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "ms-184576",
+    "title": "Футболка Graffiti",
+    "manufacturer": "Тризуб (Україна)",
+    "is_known_brand": false,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (MEGASPORT)",
+        "url": "https://megasport.ua/ua/product/trizub_graffiti_d367294e1822/",
+        "text": "Матеріали: Бавовна 100 %",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Україна",
+    "country_source": {
+      "url": "https://megasport.ua/ua/product/trizub_graffiti_d367294e1822/",
+      "text": "Виробник: Україна"
+    },
+    "article": "try48020130101",
+    "price_uah": 940,
+    "old_price_uah": null,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "big_size_labels": [
+      "XXXL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "заміри біля кожного розміру на сторінці товару (MEGASPORT)",
+      "url": "https://megasport.ua/ua/product/trizub_graffiti_d367294e1822/",
+      "sizes": {
+        "XXXL": {
+          "Обхват грудей": "132",
+          "Довжина виробу": "82"
+        }
+      }
+    },
+    "color": "чорний",
+    "image_url": "https://megasport.ua/api/s3/images/megasport-dev/products/3555570144/6a5a1ab85cbb3-68e7b68.png",
+    "product_url": "https://megasport.ua/ua/product/trizub_graffiti_d367294e1822/",
+    "store_name": "MEGASPORT",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "ms-184577",
+    "title": "Футболка Brave",
+    "manufacturer": "Тризуб (Україна)",
+    "is_known_brand": false,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_70",
+    "composition": "95% бавовна, 5% еластан",
+    "cotton_percent": 95,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (MEGASPORT)",
+        "url": "https://megasport.ua/ua/product/trizub_brave_360d79ddf2b4/",
+        "text": "Матеріали: бавовна 95%, еластан 5%",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Україна",
+    "country_source": {
+      "url": "https://megasport.ua/ua/product/trizub_brave_360d79ddf2b4/",
+      "text": "Виробник: Україна"
+    },
+    "article": "try48020170001",
+    "price_uah": 940,
+    "old_price_uah": null,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "big_size_labels": [
+      "XXXL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "заміри біля кожного розміру на сторінці товару (MEGASPORT)",
+      "url": "https://megasport.ua/ua/product/trizub_brave_360d79ddf2b4/",
+      "sizes": {
+        "XXXL": {
+          "Обхват грудей": "132",
+          "Довжина виробу": "82"
+        }
+      }
+    },
+    "color": "білий",
+    "image_url": "https://megasport.ua/api/s3/images/megasport-dev/products/3555570144/6a5a1ac0d28cf-68e7b68.png",
+    "product_url": "https://megasport.ua/ua/product/trizub_brave_360d79ddf2b4/",
+    "store_name": "MEGASPORT",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "ms-175113",
+    "title": "Футболка Try Basic Tee",
+    "manufacturer": "Тризуб (Україна)",
+    "is_known_brand": false,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_70",
+    "composition": "95% бавовна, 5% еластан",
+    "cotton_percent": 95,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (MEGASPORT)",
+        "url": "https://megasport.ua/ua/product/tryzub_try-basic-tee_52584d18fa18/",
+        "text": "Матеріали: бавовна 95%, еластан 5%",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Україна",
+    "country_source": {
+      "url": "https://megasport.ua/ua/product/tryzub_try-basic-tee_52584d18fa18/",
+      "text": "Виробник: Україна"
+    },
+    "article": "try48020100001",
+    "price_uah": 739,
+    "old_price_uah": 840,
+    "sizes_available": [
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "big_size_labels": [
+      "XXXL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "заміри біля кожного розміру на сторінці товару (MEGASPORT)",
+      "url": "https://megasport.ua/ua/product/tryzub_try-basic-tee_52584d18fa18/",
+      "sizes": {
+        "XXXL": {
+          "Обхват грудей": "132",
+          "Довжина виробу": "82"
+        }
+      }
+    },
+    "color": "білий",
+    "image_url": "https://megasport.ua/api/s3/images/megasport-dev/products/3555570144/69146204b98cc-68e7b68.png",
+    "product_url": "https://megasport.ua/ua/product/tryzub_try-basic-tee_52584d18fa18/",
+    "store_name": "MEGASPORT",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "ms-175114",
+    "title": "Футболка Try Basic Tee",
+    "manufacturer": "Тризуб (Україна)",
+    "is_known_brand": false,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_70",
+    "composition": "95% бавовна, 5% еластан",
+    "cotton_percent": 95,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (MEGASPORT)",
+        "url": "https://megasport.ua/ua/product/tryzub_try-basic-tee_8efcda3ace97/",
+        "text": "Матеріали: бавовна 95%, еластан 5%",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Україна",
+    "country_source": {
+      "url": "https://megasport.ua/ua/product/tryzub_try-basic-tee_8efcda3ace97/",
+      "text": "Виробник: Україна"
+    },
+    "article": "try48020100081",
+    "price_uah": 739,
+    "old_price_uah": 840,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "big_size_labels": [
+      "XXXL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "заміри біля кожного розміру на сторінці товару (MEGASPORT)",
+      "url": "https://megasport.ua/ua/product/tryzub_try-basic-tee_8efcda3ace97/",
+      "sizes": {
+        "XXXL": {
+          "Обхват грудей": "132",
+          "Довжина виробу": "82"
+        }
+      }
+    },
+    "color": "сірий",
+    "image_url": "https://megasport.ua/api/s3/images/megasport-dev/products/3555570144/6914635a9c900-68e7b68.png",
+    "product_url": "https://megasport.ua/ua/product/tryzub_try-basic-tee_8efcda3ace97/",
+    "store_name": "MEGASPORT",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "ms-191239",
+    "title": "Спортивні штани Pants TR3",
+    "manufacturer": "Тризуб (Україна)",
+    "is_known_brand": false,
+    "category": "pants",
+    "cotton_group": "cotton_70",
+    "composition": "80% бавовна, 20% поліестер",
+    "cotton_percent": 80,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (MEGASPORT)",
+        "url": "https://megasport.ua/ua/product/trizub_pants-tr3_4d82467b1c8b/",
+        "text": "Матеріали: 80% - бавовна, 20% - поліестер",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Україна",
+    "country_source": {
+      "url": "https://megasport.ua/ua/product/trizub_pants-tr3_4d82467b1c8b/",
+      "text": "Виробник: Україна"
+    },
+    "article": "try48060430111",
+    "price_uah": 2000,
+    "old_price_uah": null,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "big_size_labels": [
+      "XXXL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри біля кожного розміру на сторінці товару (MEGASPORT)",
+      "url": "https://megasport.ua/ua/product/trizub_pants-tr3_4d82467b1c8b/",
+      "sizes": {
+        "XXXL": {
+          "Обхват талії": "90",
+          "Обхват стегон": "124",
+          "Довжина штанів": "109"
+        }
+      }
+    },
+    "color": "чорний",
+    "image_url": "https://megasport.ua/api/s3/images/megasport-dev/products/3555570144/6af32a25c95d1-68e7b68.png",
+    "product_url": "https://megasport.ua/ua/product/trizub_pants-tr3_4d82467b1c8b/",
+    "store_name": "MEGASPORT",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
   }
 ]

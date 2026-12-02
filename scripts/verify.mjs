@@ -21,7 +21,7 @@ const FIBERS = [
   ['elastane', /еластан|эластан|elasthan|elastan|elastane|spandex|лайкр/i],
   ['polyester', /поліестер|polyester|полиэстер/i],
   ['linen', /льон|leinen|linen|lino/i],
-  ['viscose', /віскоз|viskose|viscose/i],
+  ['viscose', /віскоз|вискоз|viskose|viscose/i],
   ['polyamide', /поліамід|polyamid|nylon|нейлон/i],
   ['lyocell', /ліоцел|lyocell|tencel/i],
   ['wool', /вовн|wolle|wool/i],
@@ -38,6 +38,11 @@ export function parseComposition(text) {
     const pct = parseFloat((m[1] || m[3]).replace(',', '.'));
     const f = fiberOf(m[2] || m[4] || '');
     out[f] = (out[f] || 0) + pct;
+  }
+  // зворотний порядок: «бавовна 95%, еластан 5%», «Бавовна - 100%»
+  if (!Object.keys(out).length) for (const m of main.matchAll(/([A-Za-zА-ЯІЇЄҐа-яіїєґ'’]{3,})\s*[-–:]?\s*(\d{1,3}(?:[.,]\d+)?)\s*%/g)) {
+    const f = fiberOf(m[1]);
+    out[f] = (out[f] || 0) + parseFloat(m[2].replace(',', '.'));
   }
   return Object.keys(out).length ? out : null;
 }
@@ -103,6 +108,14 @@ const ADAPTERS = {
       inStock: (p.skus || []).filter(s => s.is_sale > 0).map(s => s.title.split('/').slice(0, -1).join('/') || s.title),
     };
   },
+  'megasport.ua'(html) {
+    const i = html.indexOf('data-test-id="product-price"');
+    const t = i < 0 ? '' : plain(html.slice(html.indexOf('>', i) + 1, i + 4000)); // «Попередня ціна: 840 грн -12% Ціна: 739 грн» або «1 990 грн — повна ціна»
+    const price = +((t.match(/Ціна\s*:\s*([\d\s]+)грн/) || t.match(/^\s*([\d\s]+)грн/) || [])[1] || '').replace(/\s/g, '') || NaN;
+    const composition = plain(html).match(/Матеріали\s*:\s*(.+?)\s+Виробник\s*:/)?.[1] || null;
+    const inStock = [...html.matchAll(/<li data-item-value="([^"]+)">([\s\S]*?)<\/li>/g)].filter(m => !/не в наявності/i.test(plain(m[2]))).map(m => decode(m[1]));
+    return { price, composition, inStock };
+  },
   'www.marc-o-polo.com'(html) {
     const t = plain(html);
     const m = t.match(/Materialzusammensetzung\s*(Material:\s*.+?)\s+(?:Weitere Materialinformationen|Pflegehinweise)/);
@@ -121,7 +134,8 @@ async function rozetka(url) {
   return {
     price: main.price,
     composition: opts['Склад'] || null,
-    inStock: main.sell_status === 'available' && main.merchant_id === 1 ? [opts['Розмір'] || opts['Розмір виробника']].filter(Boolean) : [],
+    // seller_id 5 — «Продавець: Rozetka» (merchant_id буває 1 або 109)
+    inStock: main.sell_status === 'available' && main.seller_id === 5 ? [opts['Розмір'] || opts['Розмір виробника']].filter(Boolean) : [],
   };
 }
 

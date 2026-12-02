@@ -11,6 +11,10 @@ test('розбір складу різними мовами', () => {
   // Lacoste: береться основна тканина, комір ігнорується
   assert.deepEqual(parseComposition('Матеріал: верх - 94% бавовна, 6% еластан; комір - 95% бавовна, 5% поліестер'), { cotton: 94, elastane: 6 });
   assert.equal(parseComposition('бавовна з домішками'), null);
+  // відсоток після назви (MEGASPORT, «Тризуб»)
+  assert.deepEqual(parseComposition('бавовна 95%, еластан 5%'), { cotton: 95, elastane: 5 });
+  assert.deepEqual(parseComposition('Бавовна 100 %'), { cotton: 100 });
+  assert.deepEqual(parseComposition('5% вискоза, 95% хлопок'), { viscose: 5, cotton: 95 });
 });
 
 test('порівняння складу', () => {
