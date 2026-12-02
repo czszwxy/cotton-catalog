@@ -15,28 +15,34 @@ export const MIN_PRICE = 500;
 export const BANNED_COUNTRIES = ['Китай'];
 export const BANNED_BRANDS = ['Ager'];
 
-// Статура: обхвати грудей і живота ~140 см, широкі плечі — оцінка, не замір.
-// shortcut: пороги з оцінки статури; коли дядька поміряють, поміняти числа тут
-export const UNCLE = { chestBody: 138, waistBody: 134, chestItem: 144, waistItem: 140, shoulders: 53 };
+// Заміри речей, які дядькові добре сидять: майка — півобхват грудей 65 см (обхват 130), довжина 75;
+// штани — півобхват талії 55 см (обхват 110), W42 L30 (талія 107 см, внутрішній шов 76 см).
+// Сорочці (тканина не тягнеться, як трикотаж) даємо +6 см у грудях; довжину й шов — з запасом 2–3 см.
+export const UNCLE = { chestKnit: 130, chestShirt: 136, chestBody: 130, lengthTop: 72, waist: 106, inseam: 74 };
 const top = v => { const m = String(v).replace(/,/g, '.').match(/(\d+(?:\.\d+)?)(?:\s*[–-]\s*(\d+(?:\.\d+)?))?/); return m ? +(m[2] || m[1]) : NaN; };
 // Чи підійде дядькові розмір size: беремо верхню межу кожного заміру; півширину (<100 см) подвоюємо до обхвату
 export function fitsUncle(p, size) {
   const row = p.measurements?.sizes?.[size] || {};
   const body = p.measurements?.kind === 'body';
-  let chest = NaN, waist = NaN, shoulders = NaN;
+  let chest = NaN, waist = NaN, length = NaN, inseam = NaN;
   for (const [k, v] of Object.entries(row)) {
     let n = top(v);
-    if (/ширина|напівобхват/i.test(k) && n < 100 && !/спини|плечей/i.test(k)) n *= 2;
+    if (/ширина|напівобхват/i.test(k) && n < 100 && !/спини|плечей|рукава/i.test(k)) n *= 2;
     if (/груд|^ширина$|ширина футболки|по проймі/i.test(k)) chest = n;
-    else if (/тал|живот|низу|знизу/i.test(k)) waist = n;
-    else if (/ширина (спини|плечей)/i.test(k)) shoulders = n;
+    else if (/тал|живот/i.test(k)) waist = n;
+    else if (/внутр/i.test(k)) inseam = n;
+    else if (/^довжина$|довжина (виробу|по спин|спин|футболки)|загальна довжина/i.test(k)) length = n;
   }
-  const bottoms = ['pants', 'jeans', 'shorts'].includes(p.category);
-  if (bottoms ? isNaN(waist) : isNaN(chest)) return false; // без головного заміру посадку не перевірити
-  return (isNaN(chest) || chest >= (body ? UNCLE.chestBody : UNCLE.chestItem))
-    && (isNaN(waist) || waist >= (body ? UNCLE.waistBody : UNCLE.waistItem))
-    && (isNaN(shoulders) || shoulders >= UNCLE.shoulders);
+  if (['pants', 'jeans', 'shorts'].includes(p.category)) {
+    if (isNaN(waist)) return false; // без талії посадку не перевірити
+    return waist >= UNCLE.waist && (p.category === 'shorts' || body || isNaN(inseam) || inseam >= UNCLE.inseam);
+  }
+  if (isNaN(chest)) return false; // без грудей посадку не перевірити
+  const need = body ? UNCLE.chestBody : p.category === 'shirts' ? UNCLE.chestShirt : UNCLE.chestKnit;
+  return chest >= need && (isNaN(length) || length >= UNCLE.lengthTop);
 }
+// Лонгслів — не футболка: у назві магазин це не завжди пише, але видно з довжини рукава
+const longSleeve = p => p.category === 'tshirts_polo' && Object.values(p.measurements?.sizes || {}).some(m => parseFloat(String(m['Довжина рукава'] || '').replace(',', '.')) > 70);
 const KINDS = ['garment', 'body', 'unclear'];
 const REQUIRED = ['id', 'title', 'manufacturer', 'category', 'cotton_group', 'composition', 'cotton_percent',
   'composition_sources', 'composition_confirmed_by', 'material_quality', 'country_of_origin', 'price_uah',
@@ -101,6 +107,8 @@ export function offlineChecks(p) {
   if (BANNED_COUNTRIES.includes(p.country_of_origin)) issues.push(`країна виробництва ${p.country_of_origin} — такі не беремо`);
   if (BANNED_BRANDS.some(b => (p.manufacturer || '').startsWith(b))) issues.push(`виробник ${p.manufacturer} — такі не беремо`);
   if (p.rating?.count >= 3 && p.rating.value < 4) issues.push(`погані відгуки: ${p.rating.value} з 5 (${p.rating.count})`);
+  // перевірені бренди: невідомий бренд від продавця-ФОП беремо лише з добрими відгуками
+  if (p.seller_type === 'marketplace' && !p.is_known_brand && !(p.rating?.count >= 3 && p.rating.value >= 4.5)) issues.push('невідомий бренд від продавця-ФОП без добрих відгуків');
   const m = p.measurements;
   if (m) {
     const sizes = Object.entries(m.sizes || {});
@@ -109,6 +117,9 @@ export function offlineChecks(p) {
     if (!sizes.length || sizes.some(([, row]) => !Object.keys(row).length)) issues.push('у замірах порожня таблиця');
     for (const [s] of sizes) if (!(p.big_size_labels || []).includes(s)) issues.push(`заміри для розміру ${s}, якого немає серед великих`);
     for (const [s] of sizes) if (!fitsUncle(p, s)) issues.push(`розмір ${s} за замірами не підійде дядькові`);
+    if (longSleeve(p)) issues.push('це лонгслів (рукав понад 70 см), а не футболка');
+    // приталений крій звужується до талії, а заміру талії в магазинів зазвичай немає
+    if (/slim|сл[іи]м|притален/i.test(p.title)) issues.push('приталений крій (slim fit) — тісно в животі');
   }
   const n = (p.composition_sources || []).filter(s => s.counts).length;
   if (n !== p.composition_confirmed_by) issues.push(`composition_confirmed_by ${p.composition_confirmed_by}, а зарахованих джерел ${n}`);

@@ -58,19 +58,26 @@ test('межа ціни: від 500; джинси до 3000, решта до 200
   assert.ok(offlineChecks({ ...good, manufacturer: 'Ager (Україна)' }).some(s => s.includes('Ager')));
   assert.ok(offlineChecks({ ...good, rating: { value: 3.5, count: 12 } }).some(s => s.includes('погані відгуки')));
   assert.deepEqual(offlineChecks({ ...good, rating: { value: 3, count: 2 } }), []); // 2 оцінки — ще не показник
+  assert.ok(offlineChecks({ ...good, seller_type: 'marketplace' }).some(s => s.includes('невідомий бренд')));
+  assert.deepEqual(offlineChecks({ ...good, seller_type: 'marketplace', is_known_brand: true }), []);
+  assert.deepEqual(offlineChecks({ ...good, seller_type: 'marketplace', rating: { value: 4.8, count: 20 } }), []);
 });
 
-test('посадка: груди й живіт ~140 см, широкі плечі', () => {
+test('посадка за речами, що сидять добре: майка 65×2 / 75 см, штани 55×2, W42 L30', () => {
   const p = (kind, row, category = 'tshirts_polo') => ({ category, measurements: { kind, sizes: { X: row } } });
-  assert.ok(fitsUncle(p('garment', { 'Обхват грудей': '144–146' }), 'X')); // Fruit of the Loom 4XL
-  assert.ok(!fitsUncle(p('garment', { 'Обхват грудей': '138–140' }), 'X')); // 3XL — тісно
-  assert.ok(!fitsUncle(p('body', { 'Обхват грудей': '136–148', 'Обхват талії': '121–133' }), 'X')); // Nike XXXL: живіт не влізе
-  assert.ok(fitsUncle(p('unclear', { 'Ширина спини': '53', 'Ширина грудей': '148' }), 'X')); // LC Waikiki 4XL
-  assert.ok(!fitsUncle(p('unclear', { 'Ширина спини': '51.5', 'Ширина грудей': '148' }), 'X')); // вузькі плечі
-  assert.ok(!fitsUncle(p('garment', { 'Напівобхват грудей': '57' }), 'X')); // 57 × 2 = 114
-  assert.ok(fitsUncle(p('garment', { Ширина: '74' }), 'X')); // 74 × 2 = 148
+  assert.ok(fitsUncle(p('garment', { Ширина: '65', Довжина: '75' }), 'X')); // як його майка
+  assert.ok(!fitsUncle(p('garment', { Ширина: '64', Довжина: '75' }), 'X')); // на 2 см вужча
+  assert.ok(!fitsUncle(p('garment', { 'Обхват грудей': '130', 'Довжина виробу': '70' }), 'X')); // закоротка
+  assert.ok(!fitsUncle(p('garment', { 'Ширина грудей': '132' }, 'shirts'), 'X')); // сорочка не тягнеться: треба 136
+  assert.ok(fitsUncle(p('unclear', { 'Ширина грудей': '136' }, 'shirts'), 'X'));
+  assert.ok(fitsUncle(p('body', { 'Обхват грудей': '126–130' }), 'X'));
+  assert.ok(!fitsUncle(p('body', { 'Обхват під грудьми': '116–120' }), 'X'));
   assert.ok(!fitsUncle(p('garment', { Довжина: '80' }), 'X')); // без грудей посадку не перевірити
-  assert.ok(!fitsUncle(p('unclear', { 'Обхват талії': '107' }, 'jeans'), 'X'));
+  assert.ok(fitsUncle(p('unclear', { 'Обхват талії': '107', 'Довжина внутрішнього шва': '80' }, 'jeans'), 'X')); // GAP W42L32
+  assert.ok(!fitsUncle(p('unclear', { 'Обхват талії': '107', 'Довжина внутрішнього шва': '71' }, 'jeans'), 'X')); // закороткі
+  assert.ok(!fitsUncle(p('unclear', { 'Обхват талії': '102' }, 'pants'), 'X'));
+  assert.ok(offlineChecks({ ...good, title: 'Оксфордська сорочка slim fit' }).some(s => s.includes('slim')));
+  assert.ok(offlineChecks({ ...good, category: 'tshirts_polo', measurements: { ...good.measurements, sizes: { 58: { 'Обхват грудей': '136', 'Довжина рукава': '92' } } } }).some(s => s.includes('лонгслів')));
   assert.deepEqual(offlineChecks({ ...good, category: 'jeans', price_uah: 2999 }), []);
   assert.ok(offlineChecks({ ...good, category: 'jeans', price_uah: 3001 }).some(s => s.includes('понад межу 3000')));
 });

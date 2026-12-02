@@ -1,5 +1,234 @@
 [
   {
+    "id": "lcw-4283775",
+    "title": "Чоловіча футболка з коміром-поло",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_70",
+    "composition": "77% бавовна, 23% поліестер",
+    "cotton_percent": 77,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/cholovicha-futbolka-z-komirom-polo-biliy-o-4283775",
+        "text": "Основна Тканина: %77 Бавовна, %23 Поліестер",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/cholovicha-futbolka-z-komirom-polo-biliy-o-4283775",
+      "text": "Країна походження: Бангладеш"
+    },
+    "article": "W6BR96Z8-R9J",
+    "price_uah": 499,
+    "old_price_uah": 799,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/cholovicha-futbolka-z-komirom-polo-biliy-o-4283775",
+      "sizes": {
+        "3XL": {
+          "Ширина спини": "51.5",
+          "Ширина грудей": "134",
+          "Довжина": "78.5",
+          "Довжина рукава": "52.5"
+        }
+      }
+    },
+    "color": "екрю",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/9137103/v2/l_20262-w6br96z8-r9j-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/cholovicha-futbolka-z-komirom-polo-biliy-o-4283775",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lcw-5432384",
+    "title": "Сорочка чоловіча в клітинку звичайного крою",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "shirts",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/sorochka-cholovicha-v-klitinku-zvichaynogo-kroyu-indigo-o-5432384",
+        "text": "Основна Тканина: %100 Бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/sorochka-cholovicha-v-klitinku-zvichaynogo-kroyu-indigo-o-5432384",
+      "text": "Країна походження: Бангладеш"
+    },
+    "article": "W6S453Z8-LMR",
+    "price_uah": 499,
+    "old_price_uah": 749,
+    "sizes_available": [
+      "XL",
+      "M",
+      "L",
+      "3XL",
+      "2XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/sorochka-cholovicha-v-klitinku-zvichaynogo-kroyu-indigo-o-5432384",
+      "sizes": {
+        "3XL": {
+          "Ширина спини": "53",
+          "Ширина грудей": "141",
+          "Довжина рукава": "67"
+        }
+      }
+    },
+    "color": "індиго у клітинку",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/15123753/v2/l_20262-w6s453z8-lmr-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/sorochka-cholovicha-v-klitinku-zvichaynogo-kroyu-indigo-o-5432384",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lcw-5284516",
+    "title": "Сорочка з габардину regular fit",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "shirts",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/sorochka-z-gabardinu-regular-fit-temno-siniy-o-5284516",
+        "text": "Основна Тканина: %100 Бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/sorochka-z-gabardinu-regular-fit-temno-siniy-o-5284516",
+      "text": "Країна походження: Бангладеш"
+    },
+    "article": "W66403Z8-HEU",
+    "price_uah": 499,
+    "old_price_uah": 799,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/sorochka-z-gabardinu-regular-fit-temno-siniy-o-5284516",
+      "sizes": {
+        "3XL": {
+          "Ширина спини": "51.5",
+          "Ширина грудей": "140",
+          "Довжина рукава": "68"
+        }
+      }
+    },
+    "color": "світлий темно-синій",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/9036585/v1/l_20262-w66403z8-heu_u.jpg",
+    "product_url": "https://www.lcwaikiki.ua/sorochka-z-gabardinu-regular-fit-temno-siniy-o-5284516",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lcw-5679739",
+    "title": "Футболка з круглим вирізом горловини з джерсі",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/futbolka-z-kruglim-virizom-gorlovini-z-dzhersi-biliy-o-5679739",
+        "text": "Основна Тканина: %100 Бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Туреччина",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/futbolka-z-kruglim-virizom-gorlovini-z-dzhersi-biliy-o-5679739",
+      "text": "Країна походження: Туреччина"
+    },
+    "article": "W6KQ64Z8-R9J",
+    "price_uah": 549,
+    "old_price_uah": null,
+    "sizes_available": [
+      "XL",
+      "L",
+      "3XL",
+      "2XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/futbolka-z-kruglim-virizom-gorlovini-z-dzhersi-biliy-o-5679739",
+      "sizes": {
+        "3XL": {
+          "Ширина спини": "51.5",
+          "Ширина грудей": "138",
+          "Обхват талії": "140",
+          "Довжина рукава": "53.5"
+        }
+      }
+    },
+    "color": "екрю",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/15718633/v2/l_20262-w6kq64z8-r9j-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/futbolka-z-kruglim-virizom-gorlovini-z-dzhersi-biliy-o-5679739",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
     "id": "lcw-5679738",
     "title": "Футболка з круглим вирізом горловини з джерсі",
     "manufacturer": "LC Waikiki",
@@ -57,6 +286,593 @@
     "checked_at": "2026-12-02"
   },
   {
+    "id": "lcw-5356510",
+    "title": "Джинсова сорочка вільного крою для чоловіків",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "shirts",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/dzhinsova-sorochka-vilnogo-kroyu-dlya-cholovikiv-korichneviy-o-5356510",
+        "text": "Основна Тканина: %100 Бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/dzhinsova-sorochka-vilnogo-kroyu-dlya-cholovikiv-korichneviy-o-5356510",
+      "text": "Країна походження: Бангладеш"
+    },
+    "article": "W64363Z8-RXC",
+    "price_uah": 549,
+    "old_price_uah": 1399,
+    "sizes_available": [
+      "XL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/dzhinsova-sorochka-vilnogo-kroyu-dlya-cholovikiv-korichneviy-o-5356510",
+      "sizes": {
+        "3XL": {
+          "Ширина спини": "60.5",
+          "Ширина грудей": "148",
+          "Довжина рукава": "64.8"
+        }
+      }
+    },
+    "color": "темно-коричневий",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/9010416/v2/l_20262-w64363z8-rxc-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/dzhinsova-sorochka-vilnogo-kroyu-dlya-cholovikiv-korichneviy-o-5356510",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-9866902",
+    "title": "Футболка з принтом",
+    "manufacturer": "Mustang",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Дородній Євгеній Юрійович)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866902/",
+        "text": "круглою горловиною, з білим принтом. Склад: 100% бавовна.",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна продавець не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866902/",
+      "text": "Країна: Бангладеш"
+    },
+    "article": "3015069",
+    "price_uah": 584,
+    "old_price_uah": 870,
+    "sizes_available": [
+      "S",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "big_size_labels": [
+      "3XL",
+      "4XL"
+    ],
+    "size_tags": [
+      "3XL",
+      "4XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "таблиця розмірів на сторінці товару (INTERTOP)",
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866902/",
+      "sizes": {
+        "3XL": {
+          "Обхват під грудьми": "132",
+          "Довжина виробу": "77–79"
+        },
+        "4XL": {
+          "Обхват під грудьми": "142",
+          "Довжина виробу": "79–81"
+        }
+      }
+    },
+    "color": "жовтий",
+    "image_url": "https://s1.media.intertop.com/load/mp600064/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866902/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Дородній Євгеній Юрійович",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-9866883",
+    "title": "Футболка з принтом",
+    "manufacturer": "Mustang",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Дородній Євгеній Юрійович)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866883/",
+        "text": "горловиною, з біло-жовтим принтом. Склад: 100% бавовна.",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна продавець не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866883/",
+      "text": "Країна: Бангладеш"
+    },
+    "article": "1015072",
+    "price_uah": 590,
+    "old_price_uah": 900,
+    "sizes_available": [
+      "S",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "таблиця розмірів на сторінці товару (INTERTOP)",
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866883/",
+      "sizes": {
+        "3XL": {
+          "Обхват під грудьми": "132",
+          "Довжина виробу": "77–79"
+        }
+      }
+    },
+    "color": "світло-зелений",
+    "image_url": "https://s1.media.intertop.com/load/mp599941/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866883/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Дородній Євгеній Юрійович",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lcw-5383403",
+    "title": "Звичайний крій футболка з коміром-поло піке для чоловіків",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/zvichayniy-kriy-futbolka-z-komirom-polo-pike-dlya-cholovikiv-biliy-o-5383403",
+        "text": "Основна Тканина: %100 Бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/zvichayniy-kriy-futbolka-z-komirom-polo-pike-dlya-cholovikiv-biliy-o-5383403",
+      "text": "Країна походження: Бангладеш"
+    },
+    "article": "W69525Z8-Q6K",
+    "price_uah": 599,
+    "old_price_uah": null,
+    "sizes_available": [
+      "XS",
+      "S",
+      "3XL",
+      "2XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/zvichayniy-kriy-futbolka-z-komirom-polo-pike-dlya-cholovikiv-biliy-o-5383403",
+      "sizes": {
+        "3XL": {
+          "Ширина спини": "51.5",
+          "Ширина грудей": "134",
+          "Довжина": "78.5",
+          "Довжина рукава": "51.5"
+        }
+      }
+    },
+    "color": "білий",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/9066360/v2/l_20262-w69525z8-q6k-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/zvichayniy-kriy-futbolka-z-komirom-polo-pike-dlya-cholovikiv-biliy-o-5383403",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lcw-4280518",
+    "title": "Звичайний крій футболка з коміром-поло піке для чоловіків",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/zvichayniy-kriy-futbolka-z-komirom-polo-pike-dlya-cholovikiv-zeleniy-o-4280518",
+        "text": "Основна Тканина: %100 Бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/zvichayniy-kriy-futbolka-z-komirom-polo-pike-dlya-cholovikiv-zeleniy-o-4280518",
+      "text": "Країна походження: Бангладеш"
+    },
+    "article": "W69525Z8-VWU",
+    "price_uah": 599,
+    "old_price_uah": null,
+    "sizes_available": [
+      "XS",
+      "S",
+      "L",
+      "3XL",
+      "2XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/zvichayniy-kriy-futbolka-z-komirom-polo-pike-dlya-cholovikiv-zeleniy-o-4280518",
+      "sizes": {
+        "3XL": {
+          "Ширина спини": "51.5",
+          "Ширина грудей": "134",
+          "Довжина": "78.5",
+          "Довжина рукава": "51.5"
+        }
+      }
+    },
+    "color": "тьмяно-зелений",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/9066360/v1/l_20262-w69525z8-vwu-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/zvichayniy-kriy-futbolka-z-komirom-polo-pike-dlya-cholovikiv-zeleniy-o-4280518",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lcw-5617647",
+    "title": "Чоловіча футболка з круглим вирізом горловини з джерсі",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/cholovicha-futbolka-z-kruglim-virizom-gorlovini-z-dzhersi-chorniy-o-5617647",
+        "text": "Основна Тканина: %100 Бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Туреччина",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/cholovicha-futbolka-z-kruglim-virizom-gorlovini-z-dzhersi-chorniy-o-5617647",
+      "text": "Країна походження: Туреччина"
+    },
+    "article": "W6IT20Z8-CVL",
+    "price_uah": 599,
+    "old_price_uah": null,
+    "sizes_available": [
+      "XL",
+      "M",
+      "L",
+      "3XL",
+      "2XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/cholovicha-futbolka-z-kruglim-virizom-gorlovini-z-dzhersi-chorniy-o-5617647",
+      "sizes": {
+        "3XL": {
+          "Ширина спини": "52",
+          "Ширина грудей": "136",
+          "Довжина рукава": "53.5"
+        }
+      }
+    },
+    "color": "новий чорний",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/15557984/v2/l_20262-w6it20z8-cvl-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/cholovicha-futbolka-z-kruglim-virizom-gorlovini-z-dzhersi-chorniy-o-5617647",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lcw-5617649",
+    "title": "Чоловіча футболка з круглим вирізом горловини з джерсі",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/cholovicha-futbolka-z-kruglim-virizom-gorlovini-z-dzhersi-khaki-o-5617649",
+        "text": "Основна Тканина: %100 Бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Туреччина",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/cholovicha-futbolka-z-kruglim-virizom-gorlovini-z-dzhersi-khaki-o-5617649",
+      "text": "Країна походження: Туреччина"
+    },
+    "article": "W6IT20Z8-YVX",
+    "price_uah": 599,
+    "old_price_uah": null,
+    "sizes_available": [
+      "3XL",
+      "M",
+      "XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/cholovicha-futbolka-z-kruglim-virizom-gorlovini-z-dzhersi-khaki-o-5617649",
+      "sizes": {
+        "3XL": {
+          "Ширина спини": "52",
+          "Ширина грудей": "136",
+          "Довжина рукава": "53.5"
+        }
+      }
+    },
+    "color": "хакі",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/15557984/v2/l_20262-w6it20z8-yvx-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/cholovicha-futbolka-z-kruglim-virizom-gorlovini-z-dzhersi-khaki-o-5617649",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-9866912",
+    "title": "Футболка з принтом",
+    "manufacturer": "Mustang",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Дородній Євгеній Юрійович)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866912/",
+        "text": "круглою горловиною, з чорним принтом. Склад: 100% бавовна.",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна продавець не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866912/",
+      "text": "Країна: Бангладеш"
+    },
+    "article": "3015055",
+    "price_uah": 620,
+    "old_price_uah": 870,
+    "sizes_available": [
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "таблиця розмірів на сторінці товару (INTERTOP)",
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866912/",
+      "sizes": {
+        "3XL": {
+          "Обхват під грудьми": "132",
+          "Довжина виробу": "77–79"
+        }
+      }
+    },
+    "color": "бежевий",
+    "image_url": "https://s1.media.intertop.com/load/mp600082/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866912/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Дородній Євгеній Юрійович",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-9866903",
+    "title": "Футболка з принтом",
+    "manufacturer": "Mustang",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Дородній Євгеній Юрійович)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866903/",
+        "text": "горловиною, з блакитним принтом. Склад: 100% бавовна.",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна продавець не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866903/",
+      "text": "Країна: Бангладеш"
+    },
+    "article": "1015060",
+    "price_uah": 620,
+    "old_price_uah": 900,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "таблиця розмірів на сторінці товару (INTERTOP)",
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866903/",
+      "sizes": {
+        "3XL": {
+          "Обхват під грудьми": "132",
+          "Довжина виробу": "77–79"
+        }
+      }
+    },
+    "color": "м'ятний",
+    "image_url": "https://s1.media.intertop.com/load/mp600067/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866903/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Дородній Євгеній Юрійович",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-9866894",
+    "title": "Футболка з принтом",
+    "manufacturer": "Mustang",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Дородній Євгеній Юрійович)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866894/",
+        "text": "круглою горловиною, з білим принтом. Склад: 100% бавовна.",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна продавець не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866894/",
+      "text": "Країна: Бангладеш"
+    },
+    "article": "1014939",
+    "price_uah": 620,
+    "old_price_uah": 900,
+    "sizes_available": [
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "таблиця розмірів на сторінці товару (INTERTOP)",
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866894/",
+      "sizes": {
+        "3XL": {
+          "Обхват під грудьми": "132",
+          "Довжина виробу": "77–79"
+        }
+      }
+    },
+    "color": "оливковий",
+    "image_url": "https://s1.media.intertop.com/load/mp600055/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866894/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Дородній Євгеній Юрійович",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
     "id": "lcw-5398882",
     "title": "Картата габардинова чоловіча сорочка",
     "manufacturer": "LC Waikiki",
@@ -93,10 +909,12 @@
       "2XL"
     ],
     "big_size_labels": [
-      "4XL"
+      "4XL",
+      "3XL"
     ],
     "size_tags": [
-      "4XL"
+      "4XL",
+      "3XL"
     ],
     "measurements": {
       "kind": "unclear",
@@ -107,6 +925,11 @@
           "Ширина спини": "53",
           "Ширина грудей": "148",
           "Довжина рукава": "68.5"
+        },
+        "3XL": {
+          "Ширина спини": "51.5",
+          "Ширина грудей": "140",
+          "Довжина рукава": "68"
         }
       }
     },
@@ -118,67 +941,122 @@
     "checked_at": "2026-12-02"
   },
   {
-    "id": "lcw-5630765",
-    "title": "Оксамитова сорочка звичайного крою",
-    "manufacturer": "LC Waikiki",
+    "id": "itm-9866842",
+    "title": "Футболка",
+    "manufacturer": "Mustang",
     "is_known_brand": true,
-    "category": "shirts",
+    "category": "tshirts_polo",
     "cotton_group": "cotton_100",
     "composition": "100% бавовна",
     "cotton_percent": 100,
     "composition_sources": [
       {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Дородній Євгеній Юрійович)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866842/",
+        "text": "грудях. Обхват грудей 132-136 см. Склад: 100% бавовна.",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна продавець не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866842/",
+      "text": "Країна: Бангладеш"
+    },
+    "article": "1014009",
+    "price_uah": 695,
+    "old_price_uah": 1170,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "таблиця розмірів на сторінці товару (INTERTOP)",
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866842/",
+      "sizes": {
+        "3XL": {
+          "Обхват під грудьми": "132",
+          "Довжина виробу": "77–79"
+        }
+      }
+    },
+    "color": "білий",
+    "image_url": "https://s1.media.intertop.com/load/mp596110/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866842/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Дородній Євгеній Юрійович",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lcw-5364412",
+    "title": "Чоловіча футболка з коміром-поло з джерсі",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_70",
+    "composition": "73% бавовна, 26% поліестер, 1% еластан",
+    "cotton_percent": 73,
+    "composition_sources": [
+      {
         "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
-        "url": "https://www.lcwaikiki.ua/oksamitova-sorochka-zvichaynogo-kroyu-korichneviy-o-5630765",
-        "text": "Основна Тканина: %100 Бавовна",
+        "url": "https://www.lcwaikiki.ua/cholovicha-futbolka-z-komirom-polo-z-dzhersi-ekryu-o-5364412",
+        "text": "Основна Тканина: %73 Бавовна, %26 Поліестер, %1 Еластан",
         "counts": true
       }
     ],
     "composition_confirmed_by": 1,
     "material_quality": "тип полотна магазин не вказує",
-    "country_of_origin": "Туреччина",
+    "country_of_origin": "Бангладеш",
     "country_source": {
-      "url": "https://www.lcwaikiki.ua/oksamitova-sorochka-zvichaynogo-kroyu-korichneviy-o-5630765",
-      "text": "Країна походження: Туреччина"
+      "url": "https://www.lcwaikiki.ua/cholovicha-futbolka-z-komirom-polo-z-dzhersi-ekryu-o-5364412",
+      "text": "Країна походження: Бангладеш"
     },
-    "article": "W7J123Z8-H55",
-    "price_uah": 1599,
+    "article": "W6AT80Z8-EEW",
+    "price_uah": 699,
     "old_price_uah": null,
     "sizes_available": [
-      "4XL",
+      "XS",
       "XL",
-      "M",
-      "L",
+      "3XL",
       "2XL"
     ],
     "big_size_labels": [
-      "4XL"
+      "3XL"
     ],
     "size_tags": [
-      "4XL"
+      "3XL"
     ],
     "measurements": {
       "kind": "unclear",
       "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
-      "url": "https://www.lcwaikiki.ua/oksamitova-sorochka-zvichaynogo-kroyu-korichneviy-o-5630765",
+      "url": "https://www.lcwaikiki.ua/cholovicha-futbolka-z-komirom-polo-z-dzhersi-ekryu-o-5364412",
       "sizes": {
-        "4XL": {
-          "Ширина спини": "54.5",
-          "Ширина грудей": "149",
-          "Довжина рукава": "67.5"
+        "3XL": {
+          "Ширина спини": "53",
+          "Ширина грудей": "137",
+          "Довжина": "77.5",
+          "Довжина рукава": "53"
         }
       }
     },
-    "color": "світло-коричневий",
-    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20272/15588044/v2/l_20272-w7j123z8-h55-99-76-96-188_a.jpg",
-    "product_url": "https://www.lcwaikiki.ua/oksamitova-sorochka-zvichaynogo-kroyu-korichneviy-o-5630765",
+    "color": "екрю",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/9095287/v1/l_20262-w6at80z8-eew_u.jpg",
+    "product_url": "https://www.lcwaikiki.ua/cholovicha-futbolka-z-komirom-polo-z-dzhersi-ekryu-o-5364412",
     "store_name": "LC WAIKIKI",
     "seller_type": "manufacturer",
     "checked_at": "2026-12-02"
   },
   {
-    "id": "lcw-5397128",
-    "title": "Сорочка стандартного крою з коміром-стійкою",
+    "id": "lcw-5316958",
+    "title": "Звичайного крою смугаста оксфордська чоловіча сорочка",
     "manufacturer": "LC Waikiki",
     "is_known_brand": true,
     "category": "shirts",
@@ -188,7 +1066,7 @@
     "composition_sources": [
       {
         "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
-        "url": "https://www.lcwaikiki.ua/sorochka-standartnogo-kroyu-z-komirom-stiykoyu-siniy-o-5397128",
+        "url": "https://www.lcwaikiki.ua/zvichaynogo-kroyu-smugasta-oksfordska-cholovicha-sorochka-siniy-o-5316958",
         "text": "Основна Тканина: %100 Бавовна",
         "counts": true
       }
@@ -197,19 +1075,359 @@
     "material_quality": "тип полотна магазин не вказує",
     "country_of_origin": "Бангладеш",
     "country_source": {
-      "url": "https://www.lcwaikiki.ua/sorochka-standartnogo-kroyu-z-komirom-stiykoyu-siniy-o-5397128",
+      "url": "https://www.lcwaikiki.ua/zvichaynogo-kroyu-smugasta-oksfordska-cholovicha-sorochka-siniy-o-5316958",
       "text": "Країна походження: Бангладеш"
     },
-    "article": "W66924Z8-CUN",
-    "price_uah": 1099,
-    "old_price_uah": null,
+    "article": "W66791Z8-1AR",
+    "price_uah": 699,
+    "old_price_uah": 899,
     "sizes_available": [
-      "4XL",
+      "S",
+      "M",
+      "3XL",
+      "2XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/zvichaynogo-kroyu-smugasta-oksfordska-cholovicha-sorochka-siniy-o-5316958",
+      "sizes": {
+        "3XL": {
+          "Ширина спини": "53",
+          "Ширина грудей": "142",
+          "Довжина рукава": "67.5"
+        }
+      }
+    },
+    "color": "синій",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/9040841/v3/l_20262-w66791z8-1ar-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/zvichaynogo-kroyu-smugasta-oksfordska-cholovicha-sorochka-siniy-o-5316958",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lcw-5571582",
+    "title": "Вільна посадка чоловіча джинсова сорочка",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "shirts",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/vilna-posadka-cholovicha-dzhinsova-sorochka-khaki-o-5571582",
+        "text": "Основна Тканина: %100 Бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/vilna-posadka-cholovicha-dzhinsova-sorochka-khaki-o-5571582",
+      "text": "Країна походження: Бангладеш"
+    },
+    "article": "W6FV39Z8-VG4",
+    "price_uah": 699,
+    "old_price_uah": 1399,
+    "sizes_available": [
+      "L",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/vilna-posadka-cholovicha-dzhinsova-sorochka-khaki-o-5571582",
+      "sizes": {
+        "3XL": {
+          "Ширина спини": "60.5",
+          "Ширина грудей": "148",
+          "Довжина рукава": "64.8"
+        }
+      }
+    },
+    "color": "світлий хакі",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/15359324/v2/l_20262-w6fv39z8-vg4-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/vilna-posadka-cholovicha-dzhinsova-sorochka-khaki-o-5571582",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-9602526",
+    "title": "Футболка з принтом",
+    "manufacturer": "Diverse",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Карцев Костянтин Володимирович)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9602526/",
+        "text": "ярлик збоку. Сезон: осінь/зима 2024 Склад: 100% бавовна Догляд: - прання при максимум",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна продавець не вказує",
+    "country_of_origin": "Польща",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9602526/",
+      "text": "Країна: Польща"
+    },
+    "article": "10045691",
+    "price_uah": 699,
+    "old_price_uah": 1099,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "опис товару на сторінці (INTERTOP): таблиці розмірів немає, заміри розміру написано в описі",
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9602526/",
+      "sizes": {
+        "3XL": {
+          "Загальна довжина спинки": "79",
+          "Ширина низу": "64",
+          "Ширина грудей": "65",
+          "Довжина рукава від шиї": "24"
+        }
+      }
+    },
+    "color": "бежевий",
+    "image_url": "https://s1.media.intertop.com/load/mp541525/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9602526/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Карцев Костянтин Володимирович",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "ms-175113",
+    "title": "Футболка Try Basic Tee",
+    "manufacturer": "Тризуб (Україна)",
+    "is_known_brand": false,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_70",
+    "composition": "95% бавовна, 5% еластан",
+    "cotton_percent": 95,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (MEGASPORT)",
+        "url": "https://megasport.ua/ua/product/tryzub_try-basic-tee_52584d18fa18/",
+        "text": "Матеріали: бавовна 95%, еластан 5%",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Україна",
+    "country_source": {
+      "url": "https://megasport.ua/ua/product/tryzub_try-basic-tee_52584d18fa18/",
+      "text": "Виробник: Україна"
+    },
+    "article": "try48020100001",
+    "price_uah": 739,
+    "old_price_uah": 840,
+    "sizes_available": [
+      "M",
+      "L",
       "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "big_size_labels": [
+      "XXXL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "заміри біля кожного розміру на сторінці товару (MEGASPORT)",
+      "url": "https://megasport.ua/ua/product/tryzub_try-basic-tee_52584d18fa18/",
+      "sizes": {
+        "XXXL": {
+          "Обхват грудей": "132",
+          "Довжина виробу": "82"
+        }
+      }
+    },
+    "color": "білий",
+    "image_url": "https://megasport.ua/api/s3/images/megasport-dev/products/3555570144/69146204b98cc-68e7b68.png",
+    "product_url": "https://megasport.ua/ua/product/tryzub_try-basic-tee_52584d18fa18/",
+    "store_name": "MEGASPORT",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "ms-175114",
+    "title": "Футболка Try Basic Tee",
+    "manufacturer": "Тризуб (Україна)",
+    "is_known_brand": false,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_70",
+    "composition": "95% бавовна, 5% еластан",
+    "cotton_percent": 95,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (MEGASPORT)",
+        "url": "https://megasport.ua/ua/product/tryzub_try-basic-tee_8efcda3ace97/",
+        "text": "Матеріали: бавовна 95%, еластан 5%",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Україна",
+    "country_source": {
+      "url": "https://megasport.ua/ua/product/tryzub_try-basic-tee_8efcda3ace97/",
+      "text": "Виробник: Україна"
+    },
+    "article": "try48020100081",
+    "price_uah": 739,
+    "old_price_uah": 840,
+    "sizes_available": [
       "S",
       "M",
       "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "big_size_labels": [
+      "XXXL"
+    ],
+    "size_tags": [
       "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "заміри біля кожного розміру на сторінці товару (MEGASPORT)",
+      "url": "https://megasport.ua/ua/product/tryzub_try-basic-tee_8efcda3ace97/",
+      "sizes": {
+        "XXXL": {
+          "Обхват грудей": "132",
+          "Довжина виробу": "82"
+        }
+      }
+    },
+    "color": "сірий",
+    "image_url": "https://megasport.ua/api/s3/images/megasport-dev/products/3555570144/6914635a9c900-68e7b68.png",
+    "product_url": "https://megasport.ua/ua/product/tryzub_try-basic-tee_8efcda3ace97/",
+    "store_name": "MEGASPORT",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lcw-5398888",
+    "title": "Сорочка чоловіча в клітинку звичайного крою",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "shirts",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/sorochka-cholovicha-v-klitinku-zvichaynogo-kroyu-zeleniy-o-5398888",
+        "text": "Основна Тканина: %100 Бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/sorochka-cholovicha-v-klitinku-zvichaynogo-kroyu-zeleniy-o-5398888",
+      "text": "Країна походження: Бангладеш"
+    },
+    "article": "W6C641Z8-LME",
+    "price_uah": 749,
+    "old_price_uah": null,
+    "sizes_available": [
+      "L",
+      "3XL",
+      "2XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/sorochka-cholovicha-v-klitinku-zvichaynogo-kroyu-zeleniy-o-5398888",
+      "sizes": {
+        "3XL": {
+          "Ширина спини": "51.5",
+          "Ширина грудей": "140",
+          "Довжина рукава": "68"
+        }
+      }
+    },
+    "color": "зелений у клітинку",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/9221676/v1/l_20262-w6c641z8-lme_u.jpg",
+    "product_url": "https://www.lcwaikiki.ua/sorochka-cholovicha-v-klitinku-zvichaynogo-kroyu-zeleniy-o-5398888",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-409819503",
+    "title": "Футболка бавовняна чоловіча з принтом",
+    "manufacturer": "s.Oliver",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/soliver_lv2200004670201/p409819503/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Індонезія",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/soliver_lv2200004670201/p409819503/",
+      "text": "Країна-виробник товару: Індонезія"
+    },
+    "article": "EAN 2200004670201",
+    "price_uah": 799,
+    "old_price_uah": null,
+    "sizes_available": [
+      "4XL"
     ],
     "big_size_labels": [
       "4XL"
@@ -219,19 +1437,77 @@
     ],
     "measurements": {
       "kind": "unclear",
-      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
-      "url": "https://www.lcwaikiki.ua/sorochka-standartnogo-kroyu-z-komirom-stiykoyu-siniy-o-5397128",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/soliver_lv2200004670201/p409819503/",
       "sizes": {
         "4XL": {
-          "Ширина спини": "53",
-          "Ширина грудей": "148",
-          "Довжина рукава": "68.5"
+          "Обхват грудей": "142",
+          "Обхват талії": "130",
+          "Обхват стегон": "135"
         }
       }
     },
-    "color": "синій",
-    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/9042467/v1/l_20262-w66924z8-cun_u.jpg",
-    "product_url": "https://www.lcwaikiki.ua/sorochka-standartnogo-kroyu-z-komirom-stiykoyu-siniy-o-5397128",
+    "color": "білий",
+    "image_url": "https://content1.rozetka.com.ua/goods/images/original/391763554.jpg",
+    "product_url": "https://rozetka.com.ua/ua/soliver_lv2200004670201/p409819503/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lcw-5397117",
+    "title": "Сорочка з габардину regular fit",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "shirts",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/sorochka-z-gabardinu-regular-fit-zeleniy-o-5397117",
+        "text": "Основна Тканина: %100 Бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/sorochka-z-gabardinu-regular-fit-zeleniy-o-5397117",
+      "text": "Країна походження: Бангладеш"
+    },
+    "article": "W66403Z8-GHY",
+    "price_uah": 799,
+    "old_price_uah": null,
+    "sizes_available": [
+      "XL",
+      "M",
+      "L",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/sorochka-z-gabardinu-regular-fit-zeleniy-o-5397117",
+      "sizes": {
+        "3XL": {
+          "Ширина спини": "51.5",
+          "Ширина грудей": "140",
+          "Довжина рукава": "68"
+        }
+      }
+    },
+    "color": "тьмяно-зелений",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/9036585/v2/l_20262-w66403z8-ghy-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/sorochka-z-gabardinu-regular-fit-zeleniy-o-5397117",
     "store_name": "LC WAIKIKI",
     "seller_type": "manufacturer",
     "checked_at": "2026-12-02"
@@ -295,8 +1571,8 @@
     "checked_at": "2026-12-02"
   },
   {
-    "id": "lcw-5685489",
-    "title": "Сорочка звичайного крою в клітинку",
+    "id": "lcw-5673523",
+    "title": "Сорочка з габардину regular fit",
     "manufacturer": "LC Waikiki",
     "is_known_brand": true,
     "category": "shirts",
@@ -306,7 +1582,7 @@
     "composition_sources": [
       {
         "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
-        "url": "https://www.lcwaikiki.ua/sorochka-zvichaynogo-kroyu-v-klitinku-temno-siniy-o-5685489",
+        "url": "https://www.lcwaikiki.ua/sorochka-z-gabardinu-regular-fit-korichneviy-o-5673523",
         "text": "Основна Тканина: %100 Бавовна",
         "counts": true
       }
@@ -315,16 +1591,305 @@
     "material_quality": "тип полотна магазин не вказує",
     "country_of_origin": "Туреччина",
     "country_source": {
-      "url": "https://www.lcwaikiki.ua/sorochka-zvichaynogo-kroyu-v-klitinku-temno-siniy-o-5685489",
+      "url": "https://www.lcwaikiki.ua/sorochka-z-gabardinu-regular-fit-korichneviy-o-5673523",
       "text": "Країна походження: Туреччина"
     },
-    "article": "W6LF66Z8-LN6",
-    "price_uah": 1499,
+    "article": "W66403Z8-3AZ",
+    "price_uah": 799,
     "old_price_uah": null,
     "sizes_available": [
+      "M",
+      "L",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/sorochka-z-gabardinu-regular-fit-korichneviy-o-5673523",
+      "sizes": {
+        "3XL": {
+          "Ширина спини": "51.5",
+          "Ширина грудей": "140",
+          "Довжина рукава": "68"
+        }
+      }
+    },
+    "color": "норковий",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/9036585/v2/l_20262-w66403z8-3az-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/sorochka-z-gabardinu-regular-fit-korichneviy-o-5673523",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lcw-5562928",
+    "title": "Оксфордська сорочка стандартного крою",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "shirts",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/oksfordska-sorochka-standartnogo-kroyu-zeleniy-o-5562928",
+        "text": "Основна Тканина: %100 Бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Туреччина",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/oksfordska-sorochka-standartnogo-kroyu-zeleniy-o-5562928",
+      "text": "Країна походження: Туреччина"
+    },
+    "article": "W64799Z8-DJP",
+    "price_uah": 799,
+    "old_price_uah": null,
+    "sizes_available": [
+      "2XL",
       "L",
       "XL",
-      "4XL"
+      "S",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/oksfordska-sorochka-standartnogo-kroyu-zeleniy-o-5562928",
+      "sizes": {
+        "3XL": {
+          "Ширина спини": "51.5",
+          "Ширина грудей": "140",
+          "Довжина рукава": "68"
+        }
+      }
+    },
+    "color": "м&#39;ятно-зелений",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/9017305/v4/l_20262-w64799z8-djp-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/oksfordska-sorochka-standartnogo-kroyu-zeleniy-o-5562928",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-9842158",
+    "title": "Футболка",
+    "manufacturer": "Diverse",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Карцев Костянтин Володимирович)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9842158/",
+        "text": "06 10044544 Сезон: Весна/Літо 2024 Склад: 100% бавовна Догляд: - прання при максимум",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна продавець не вказує",
+    "country_of_origin": "Польща",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9842158/",
+      "text": "Країна: Польща"
+    },
+    "article": "10044544",
+    "price_uah": 799,
+    "old_price_uah": 949,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "опис товару на сторінці (INTERTOP): таблиці розмірів немає, заміри розміру написано в описі",
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9842158/",
+      "sizes": {
+        "3XL": {
+          "Загальна довжина спинки": "79",
+          "Ширина низу": "64",
+          "Ширина грудей": "65",
+          "Довжина рукава від шиї": "24"
+        }
+      }
+    },
+    "color": "чорний",
+    "image_url": "https://s1.media.intertop.com/load/mp564227/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9842158/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Карцев Костянтин Володимирович",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-9675610",
+    "title": "Футболка з принтом",
+    "manufacturer": "Diverse",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_70",
+    "composition": "80% бавовна, 20% поліестер",
+    "cotton_percent": 80,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Карцев Костянтин Володимирович)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9675610/",
+        "text": "на рукаві. Сезон: Весна/Літо 2024 Склад: 80% бавовна, 20% поліестер Догляд: -",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна продавець не вказує",
+    "country_of_origin": "Польща",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9675610/",
+      "text": "Країна: Польща"
+    },
+    "article": "10043938",
+    "price_uah": 849,
+    "old_price_uah": null,
+    "sizes_available": [
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "опис товару на сторінці (INTERTOP): таблиці розмірів немає, заміри розміру написано в описі",
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9675610/",
+      "sizes": {
+        "3XL": {
+          "Загальна довжина спинки": "81",
+          "Ширина низу": "64",
+          "Ширина грудей": "65",
+          "Довжина рукава від шиї": "24"
+        }
+      }
+    },
+    "color": "блакитний",
+    "image_url": "https://s1.media.intertop.com/load/mp564583/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9675610/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Карцев Костянтин Володимирович",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-9675609",
+    "title": "Футболка з принтом",
+    "manufacturer": "Diverse",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_70",
+    "composition": "99% бавовна, 1% віскоза",
+    "cotton_percent": 99,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Карцев Костянтин Володимирович)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9675609/",
+        "text": "на рукаві. Сезон: Весна/Літо 2024 Склад: 99% бавовна, 1% віскоза Догляд: - прання",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна продавець не вказує",
+    "country_of_origin": "Польща",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9675609/",
+      "text": "Країна: Польща"
+    },
+    "article": "10043938",
+    "price_uah": 849,
+    "old_price_uah": null,
+    "sizes_available": [
+      "XXL",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "опис товару на сторінці (INTERTOP): таблиці розмірів немає, заміри розміру написано в описі",
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9675609/",
+      "sizes": {
+        "3XL": {
+          "Загальна довжина спинки": "81",
+          "Ширина низу": "64",
+          "Ширина грудей": "65",
+          "Довжина рукава від шиї": "24"
+        }
+      }
+    },
+    "color": "білий",
+    "image_url": "https://s1.media.intertop.com/load/mp564585/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9675609/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Карцев Костянтин Володимирович",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lcw-5669582",
+    "title": "Сорочка з попліну з візерунком звичайного крою",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "shirts",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/sorochka-z-poplinu-z-vizerunkom-zvichaynogo-kroyu-zeleniy-o-5669582",
+        "text": "Основна Тканина: %100 Бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Туреччина",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/sorochka-z-poplinu-z-vizerunkom-zvichaynogo-kroyu-zeleniy-o-5669582",
+      "text": "Країна походження: Туреччина"
+    },
+    "article": "W6KI60Z8-LRR",
+    "price_uah": 899,
+    "old_price_uah": null,
+    "sizes_available": [
+      "4XL",
+      "XL",
+      "L"
     ],
     "big_size_labels": [
       "4XL"
@@ -333,20 +1898,778 @@
       "4XL"
     ],
     "measurements": {
-      "kind": "unclear",
-      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
-      "url": "https://www.lcwaikiki.ua/sorochka-zvichaynogo-kroyu-v-klitinku-temno-siniy-o-5685489",
+      "kind": "body",
+      "source": "таблиця розмірів на сторінці товару (lcwaikiki.ua, «Таблиця розмірів — Чоловіки»)",
+      "url": "https://www.lcwaikiki.ua/sorochka-z-poplinu-z-vizerunkom-zvichaynogo-kroyu-zeleniy-o-5669582",
       "sizes": {
         "4XL": {
-          "Ширина спини": "54.5",
-          "Ширина грудей": "149",
-          "Довжина рукава": "67.5"
+          "Зріст": "176",
+          "Обхват шиї": "49–50",
+          "Груди": "134",
+          "Талія": "128",
+          "Стегна": "132"
         }
       }
     },
-    "color": "темно-синій у клітинку",
-    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/15787358/v2/l_20262-w6lf66z8-ln6-99-76-96-188_a.jpg",
-    "product_url": "https://www.lcwaikiki.ua/sorochka-zvichaynogo-kroyu-v-klitinku-temno-siniy-o-5685489",
+    "color": "зелений з принтом",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/15680586/v3/l_20262-w6ki60z8-lrr-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/sorochka-z-poplinu-z-vizerunkom-zvichaynogo-kroyu-zeleniy-o-5669582",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-9676729",
+    "title": "Футболка",
+    "manufacturer": "Diverse",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_70",
+    "composition": "80% бавовна, 20% віскоза",
+    "cotton_percent": 80,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Карцев Костянтин Володимирович)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9676729/",
+        "text": "244 10044961 Сезон: осінь/зима 2024 Склад: 80% бавовна 20% віскоза Догляд: - прання",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна продавець не вказує",
+    "country_of_origin": "Польща",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9676729/",
+      "text": "Країна: Польща"
+    },
+    "article": "10044961",
+    "price_uah": 899,
+    "old_price_uah": null,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "опис товару на сторінці (INTERTOP): таблиці розмірів немає, заміри розміру написано в описі",
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9676729/",
+      "sizes": {
+        "3XL": {
+          "Загальна довжина спинки": "79",
+          "Ширина низу": "64",
+          "Ширина грудей": "65",
+          "Довжина рукава від шиї": "24"
+        }
+      }
+    },
+    "color": "чорний",
+    "image_url": "https://s1.media.intertop.com/load/mp564571/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9676729/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Карцев Костянтин Володимирович",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-9602532",
+    "title": "Футболка з принтом",
+    "manufacturer": "Diverse",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Карцев Костянтин Володимирович)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9602532/",
+        "text": "ярлик збоку. Сезон: осінь/зима 2024 Склад: 100% бавовна Догляд: - прання при максимум",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна продавець не вказує",
+    "country_of_origin": "Польща",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9602532/",
+      "text": "Країна: Польща"
+    },
+    "article": "10045696",
+    "price_uah": 899,
+    "old_price_uah": 1199,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "опис товару на сторінці (INTERTOP): таблиці розмірів немає, заміри розміру написано в описі",
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9602532/",
+      "sizes": {
+        "3XL": {
+          "Загальна довжина спинки": "81",
+          "Ширина низу": "67",
+          "Ширина грудей": "67",
+          "Довжина рукава від шиї": "28,5"
+        }
+      }
+    },
+    "color": "хакі",
+    "image_url": "https://s1.media.intertop.com/load/mp541528/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9602532/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Карцев Костянтин Володимирович",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "ms-184575",
+    "title": "Футболка Graffiti",
+    "manufacturer": "Тризуб (Україна)",
+    "is_known_brand": false,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (MEGASPORT)",
+        "url": "https://megasport.ua/ua/product/trizub_graffiti_4bd9760fb59b/",
+        "text": "Матеріали: Бавовна 100 %",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Україна",
+    "country_source": {
+      "url": "https://megasport.ua/ua/product/trizub_graffiti_4bd9760fb59b/",
+      "text": "Виробник: Україна"
+    },
+    "article": "try48020130001",
+    "price_uah": 940,
+    "old_price_uah": null,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "big_size_labels": [
+      "XXXL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "заміри біля кожного розміру на сторінці товару (MEGASPORT)",
+      "url": "https://megasport.ua/ua/product/trizub_graffiti_4bd9760fb59b/",
+      "sizes": {
+        "XXXL": {
+          "Обхват грудей": "132",
+          "Довжина виробу": "82"
+        }
+      }
+    },
+    "color": "білий",
+    "image_url": "https://megasport.ua/api/s3/images/megasport-dev/products/3555570144/6a5a1ab1356a7-68e7b68.png",
+    "product_url": "https://megasport.ua/ua/product/trizub_graffiti_4bd9760fb59b/",
+    "store_name": "MEGASPORT",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "ms-184576",
+    "title": "Футболка Graffiti",
+    "manufacturer": "Тризуб (Україна)",
+    "is_known_brand": false,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (MEGASPORT)",
+        "url": "https://megasport.ua/ua/product/trizub_graffiti_d367294e1822/",
+        "text": "Матеріали: Бавовна 100 %",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Україна",
+    "country_source": {
+      "url": "https://megasport.ua/ua/product/trizub_graffiti_d367294e1822/",
+      "text": "Виробник: Україна"
+    },
+    "article": "try48020130101",
+    "price_uah": 940,
+    "old_price_uah": null,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "big_size_labels": [
+      "XXXL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "заміри біля кожного розміру на сторінці товару (MEGASPORT)",
+      "url": "https://megasport.ua/ua/product/trizub_graffiti_d367294e1822/",
+      "sizes": {
+        "XXXL": {
+          "Обхват грудей": "132",
+          "Довжина виробу": "82"
+        }
+      }
+    },
+    "color": "чорний",
+    "image_url": "https://megasport.ua/api/s3/images/megasport-dev/products/3555570144/6a5a1ab85cbb3-68e7b68.png",
+    "product_url": "https://megasport.ua/ua/product/trizub_graffiti_d367294e1822/",
+    "store_name": "MEGASPORT",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "ms-184577",
+    "title": "Футболка Brave",
+    "manufacturer": "Тризуб (Україна)",
+    "is_known_brand": false,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_70",
+    "composition": "95% бавовна, 5% еластан",
+    "cotton_percent": 95,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (MEGASPORT)",
+        "url": "https://megasport.ua/ua/product/trizub_brave_360d79ddf2b4/",
+        "text": "Матеріали: бавовна 95%, еластан 5%",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Україна",
+    "country_source": {
+      "url": "https://megasport.ua/ua/product/trizub_brave_360d79ddf2b4/",
+      "text": "Виробник: Україна"
+    },
+    "article": "try48020170001",
+    "price_uah": 940,
+    "old_price_uah": null,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "big_size_labels": [
+      "XXXL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "garment",
+      "source": "заміри біля кожного розміру на сторінці товару (MEGASPORT)",
+      "url": "https://megasport.ua/ua/product/trizub_brave_360d79ddf2b4/",
+      "sizes": {
+        "XXXL": {
+          "Обхват грудей": "132",
+          "Довжина виробу": "82"
+        }
+      }
+    },
+    "color": "білий",
+    "image_url": "https://megasport.ua/api/s3/images/megasport-dev/products/3555570144/6a5a1ac0d28cf-68e7b68.png",
+    "product_url": "https://megasport.ua/ua/product/trizub_brave_360d79ddf2b4/",
+    "store_name": "MEGASPORT",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lcw-4278370",
+    "title": "Сорочка чоловіча з доббі звичайного крою",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "shirts",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/sorochka-cholovicha-z-dobbi-zvichaynogo-kroyu-biliy-o-4278370",
+        "text": "Основна Тканина: %100 Бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Туреччина",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/sorochka-cholovicha-z-dobbi-zvichaynogo-kroyu-biliy-o-4278370",
+      "text": "Країна походження: Туреччина"
+    },
+    "article": "W64796Z8-Q6K",
+    "price_uah": 949,
+    "old_price_uah": null,
+    "sizes_available": [
+      "XL",
+      "M",
+      "L",
+      "3XL",
+      "2XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/sorochka-cholovicha-z-dobbi-zvichaynogo-kroyu-biliy-o-4278370",
+      "sizes": {
+        "3XL": {
+          "Ширина спини": "51.5",
+          "Ширина грудей": "140",
+          "Довжина рукава": "68"
+        }
+      }
+    },
+    "color": "білий",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/9017282/v4/l_20262-w64796z8-q6k-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/sorochka-cholovicha-z-dobbi-zvichaynogo-kroyu-biliy-o-4278370",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lcw-5669621",
+    "title": "Сорочка чоловіча смугаста звичайного крою",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "shirts",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/sorochka-cholovicha-smugasta-zvichaynogo-kroyu-temno-siniy-o-5669621",
+        "text": "Основна Тканина: %100 Бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Туреччина",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/sorochka-cholovicha-smugasta-zvichaynogo-kroyu-temno-siniy-o-5669621",
+      "text": "Країна походження: Туреччина"
+    },
+    "article": "W6KI61Z8-LGS",
+    "price_uah": 949,
+    "old_price_uah": null,
+    "sizes_available": [
+      "4XL",
+      "S",
+      "XL"
+    ],
+    "big_size_labels": [
+      "4XL"
+    ],
+    "size_tags": [
+      "4XL"
+    ],
+    "measurements": {
+      "kind": "body",
+      "source": "таблиця розмірів на сторінці товару (lcwaikiki.ua, «Таблиця розмірів — Чоловіки»)",
+      "url": "https://www.lcwaikiki.ua/sorochka-cholovicha-smugasta-zvichaynogo-kroyu-temno-siniy-o-5669621",
+      "sizes": {
+        "4XL": {
+          "Зріст": "176",
+          "Обхват шиї": "49–50",
+          "Груди": "134",
+          "Талія": "128",
+          "Стегна": "132"
+        }
+      }
+    },
+    "color": "темно-синій у смужку",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/15680588/v1/l_20262-w6ki61z8-lgs_u.jpg",
+    "product_url": "https://www.lcwaikiki.ua/sorochka-cholovicha-smugasta-zvichaynogo-kroyu-temno-siniy-o-5669621",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-9602551",
+    "title": "Футболка з принтом",
+    "manufacturer": "Diverse",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Карцев Костянтин Володимирович)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9602551/",
+        "text": "чорному кольорі. Сезон: осінь/зима 2024 Склад: 100% бавовна Догляд: - прання при максимум",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна продавець не вказує",
+    "country_of_origin": "Польща",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9602551/",
+      "text": "Країна: Польща"
+    },
+    "article": "10045705",
+    "price_uah": 949,
+    "old_price_uah": null,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "опис товару на сторінці (INTERTOP): таблиці розмірів немає, заміри розміру написано в описі",
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9602551/",
+      "sizes": {
+        "3XL": {
+          "Загальна довжина спинки": "79",
+          "Ширина низу": "64",
+          "Ширина грудей": "65",
+          "Довжина рукава від шиї": "24"
+        }
+      }
+    },
+    "color": "чорний",
+    "image_url": "https://s1.media.intertop.com/load/mp541546/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-diverse-9602551/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Карцев Костянтин Володимирович",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lcw-5432383",
+    "title": "Сорочка чоловіча вільного крою з шотландкою з габардину",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "shirts",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/sorochka-cholovicha-vilnogo-kroyu-z-shotlandkoyu-z-gabardinu-bordoviy-o-5432383",
+        "text": "Основна Тканина: %100 Бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/sorochka-cholovicha-vilnogo-kroyu-z-shotlandkoyu-z-gabardinu-bordoviy-o-5432383",
+      "text": "Країна походження: Бангладеш"
+    },
+    "article": "W6N243Z8-LLJ",
+    "price_uah": 999,
+    "old_price_uah": null,
+    "sizes_available": [
+      "XL",
+      "M",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/sorochka-cholovicha-vilnogo-kroyu-z-shotlandkoyu-z-gabardinu-bordoviy-o-5432383",
+      "sizes": {
+        "3XL": {
+          "Ширина спини": "53.5",
+          "Ширина грудей": "144",
+          "Довжина рукава": "66.5"
+        }
+      }
+    },
+    "color": "темно-бордовий у клітинку",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/15042751/v2/l_20262-w6n243z8-llj-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/sorochka-cholovicha-vilnogo-kroyu-z-shotlandkoyu-z-gabardinu-bordoviy-o-5432383",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lcw-5527453",
+    "title": "Сорочка чоловіча доббі звичайного крою",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "shirts",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/sorochka-cholovicha-dobbi-zvichaynogo-kroyu-biliy-o-5527453",
+        "text": "Основна Тканина: %100 Бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Туреччина",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/sorochka-cholovicha-dobbi-zvichaynogo-kroyu-biliy-o-5527453",
+      "text": "Країна походження: Туреччина"
+    },
+    "article": "W64801Z8-Q6K",
+    "price_uah": 999,
+    "old_price_uah": null,
+    "sizes_available": [
+      "3XL",
+      "M"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/sorochka-cholovicha-dobbi-zvichaynogo-kroyu-biliy-o-5527453",
+      "sizes": {
+        "3XL": {
+          "Ширина спини": "51.5",
+          "Ширина грудей": "140",
+          "Довжина рукава": "68"
+        }
+      }
+    },
+    "color": "білий",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/9017320/v2/l_20262-w64801z8-q6k-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/sorochka-cholovicha-dobbi-zvichaynogo-kroyu-biliy-o-5527453",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-524663659",
+    "title": "Шорти бавовняні довгі чоловічі",
+    "manufacturer": "Lee",
+    "is_known_brand": true,
+    "category": "shorts",
+    "cotton_group": "cotton_70",
+    "composition": "73% бавовна, 24% поліамід, 3% еластан",
+    "cotton_percent": 73,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/lee-kc1000000050527/p524663659/",
+        "text": "Склад: 73% бавовна, 24% нейлон, 3% еластан",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/lee-kc1000000050527/p524663659/",
+      "text": "Країна-виробник товару: Бангладеш"
+    },
+    "article": "EAN 1000000050527",
+    "price_uah": 1089,
+    "old_price_uah": 1416,
+    "sizes_available": [
+      "44"
+    ],
+    "big_size_labels": [
+      "44"
+    ],
+    "size_tags": [
+      "4XL"
+    ],
+    "size_note": "44: обхват талії 116.5 см за таблицею на сторінці. Буквеного розміру в таблиці немає, тому 4XL тут — прикидка за обхватом талії.",
+    "measurements": {
+      "kind": "unclear",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/lee-kc1000000050527/p524663659/",
+      "sizes": {
+        "44": {
+          "Обхват талії": "116.5",
+          "Обхват стегон": "120.5"
+        }
+      }
+    },
+    "color": "камуфляж",
+    "image_url": "https://content1.rozetka.com.ua/goods/images/big/568897453.jpg",
+    "product_url": "https://rozetka.com.ua/ua/lee-kc1000000050527/p524663659/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-640154243",
+    "title": "Шорти бавовняні чоловічі",
+    "manufacturer": "Columbia",
+    "is_known_brand": true,
+    "category": "shorts",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає сама Rozetka)",
+        "url": "https://rozetka.com.ua/ua/columbia-1163878097/p640154243/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Індія",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/columbia-1163878097/p640154243/",
+      "text": "Країна-виробник товару: Індія"
+    },
+    "article": "EAN 1163878097",
+    "price_uah": 1094,
+    "old_price_uah": null,
+    "sizes_available": [
+      "46"
+    ],
+    "big_size_labels": [
+      "46"
+    ],
+    "size_tags": [
+      "5XL"
+    ],
+    "size_note": "46 = 5XL за таблицею розмірів на сторінці",
+    "measurements": {
+      "kind": "unclear",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/columbia-1163878097/p640154243/",
+      "sizes": {
+        "46": {
+          "Обхват талії": "119",
+          "Обхват стегон": "130"
+        }
+      }
+    },
+    "color": "сірий",
+    "image_url": "https://content1.rozetka.com.ua/goods/images/original/695627214.jpg",
+    "product_url": "https://rozetka.com.ua/ua/columbia-1163878097/p640154243/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lcw-5397128",
+    "title": "Сорочка стандартного крою з коміром-стійкою",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "shirts",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/sorochka-standartnogo-kroyu-z-komirom-stiykoyu-siniy-o-5397128",
+        "text": "Основна Тканина: %100 Бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/sorochka-standartnogo-kroyu-z-komirom-stiykoyu-siniy-o-5397128",
+      "text": "Країна походження: Бангладеш"
+    },
+    "article": "W66924Z8-CUN",
+    "price_uah": 1099,
+    "old_price_uah": null,
+    "sizes_available": [
+      "4XL",
+      "XL",
+      "S",
+      "M",
+      "L",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "4XL",
+      "3XL"
+    ],
+    "size_tags": [
+      "4XL",
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/sorochka-standartnogo-kroyu-z-komirom-stiykoyu-siniy-o-5397128",
+      "sizes": {
+        "4XL": {
+          "Ширина спини": "53",
+          "Ширина грудей": "148",
+          "Довжина рукава": "68.5"
+        },
+        "3XL": {
+          "Ширина спини": "51.5",
+          "Ширина грудей": "140",
+          "Довжина рукава": "68"
+        }
+      }
+    },
+    "color": "синій",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/9042467/v1/l_20262-w66924z8-cun_u.jpg",
+    "product_url": "https://www.lcwaikiki.ua/sorochka-standartnogo-kroyu-z-komirom-stiykoyu-siniy-o-5397128",
     "store_name": "LC WAIKIKI",
     "seller_type": "manufacturer",
     "checked_at": "2026-12-02"
@@ -413,8 +2736,8 @@
     "checked_at": "2026-12-02"
   },
   {
-    "id": "lcw-5432383",
-    "title": "Сорочка чоловіча вільного крою з шотландкою з габардину",
+    "id": "lcw-5284514",
+    "title": "Сорочка з оксамиту для чоловіків звичайного крою",
     "manufacturer": "LC Waikiki",
     "is_known_brand": true,
     "category": "shirts",
@@ -424,7 +2747,7 @@
     "composition_sources": [
       {
         "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
-        "url": "https://www.lcwaikiki.ua/sorochka-cholovicha-vilnogo-kroyu-z-shotlandkoyu-z-gabardinu-bordoviy-o-5432383",
+        "url": "https://www.lcwaikiki.ua/sorochka-z-oksamitu-dlya-cholovikiv-zvichaynogo-kroyu-zeleniy-o-5284514",
         "text": "Основна Тканина: %100 Бавовна",
         "counts": true
       }
@@ -433,16 +2756,20 @@
     "material_quality": "тип полотна магазин не вказує",
     "country_of_origin": "Бангладеш",
     "country_source": {
-      "url": "https://www.lcwaikiki.ua/sorochka-cholovicha-vilnogo-kroyu-z-shotlandkoyu-z-gabardinu-bordoviy-o-5432383",
+      "url": "https://www.lcwaikiki.ua/sorochka-z-oksamitu-dlya-cholovikiv-zvichaynogo-kroyu-zeleniy-o-5284514",
       "text": "Країна походження: Бангладеш"
     },
-    "article": "W6N243Z8-LLJ",
-    "price_uah": 999,
+    "article": "W61325Z8-3ST",
+    "price_uah": 1299,
     "old_price_uah": null,
     "sizes_available": [
+      "XS",
       "XL",
+      "S",
       "M",
-      "3XL"
+      "L",
+      "3XL",
+      "2XL"
     ],
     "big_size_labels": [
       "3XL"
@@ -453,25 +2780,25 @@
     "measurements": {
       "kind": "unclear",
       "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
-      "url": "https://www.lcwaikiki.ua/sorochka-cholovicha-vilnogo-kroyu-z-shotlandkoyu-z-gabardinu-bordoviy-o-5432383",
+      "url": "https://www.lcwaikiki.ua/sorochka-z-oksamitu-dlya-cholovikiv-zvichaynogo-kroyu-zeleniy-o-5284514",
       "sizes": {
         "3XL": {
-          "Ширина спини": "53.5",
-          "Ширина грудей": "144",
-          "Довжина рукава": "66.5"
+          "Ширина спини": "51.5",
+          "Ширина грудей": "141",
+          "Довжина рукава": "68"
         }
       }
     },
-    "color": "темно-бордовий у клітинку",
-    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/15042751/v2/l_20262-w6n243z8-llj-99-76-96-188_a.jpg",
-    "product_url": "https://www.lcwaikiki.ua/sorochka-cholovicha-vilnogo-kroyu-z-shotlandkoyu-z-gabardinu-bordoviy-o-5432383",
+    "color": "смарагдово-зелений",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/8937308/v4/l_20262-w61325z8-3st-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/sorochka-z-oksamitu-dlya-cholovikiv-zvichaynogo-kroyu-zeleniy-o-5284514",
     "store_name": "LC WAIKIKI",
     "seller_type": "manufacturer",
     "checked_at": "2026-12-02"
   },
   {
-    "id": "lcw-5356510",
-    "title": "Джинсова сорочка вільного крою для чоловіків",
+    "id": "lcw-5532169",
+    "title": "Смугаста габардинова сорочка regular fit для чоловіків",
     "manufacturer": "LC Waikiki",
     "is_known_brand": true,
     "category": "shirts",
@@ -481,77 +2808,21 @@
     "composition_sources": [
       {
         "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
-        "url": "https://www.lcwaikiki.ua/dzhinsova-sorochka-vilnogo-kroyu-dlya-cholovikiv-korichneviy-o-5356510",
+        "url": "https://www.lcwaikiki.ua/smugasta-gabardinova-sorochka-regular-fit-dlya-cholovikiv-temno-siniy-o-5532169",
         "text": "Основна Тканина: %100 Бавовна",
         "counts": true
       }
     ],
     "composition_confirmed_by": 1,
     "material_quality": "тип полотна магазин не вказує",
-    "country_of_origin": "Бангладеш",
+    "country_of_origin": "Туреччина",
     "country_source": {
-      "url": "https://www.lcwaikiki.ua/dzhinsova-sorochka-vilnogo-kroyu-dlya-cholovikiv-korichneviy-o-5356510",
-      "text": "Країна походження: Бангладеш"
+      "url": "https://www.lcwaikiki.ua/smugasta-gabardinova-sorochka-regular-fit-dlya-cholovikiv-temno-siniy-o-5532169",
+      "text": "Країна походження: Туреччина"
     },
-    "article": "W64363Z8-RXC",
-    "price_uah": 549,
-    "old_price_uah": 1399,
-    "sizes_available": [
-      "XL",
-      "3XL"
-    ],
-    "big_size_labels": [
-      "3XL"
-    ],
-    "size_tags": [
-      "3XL"
-    ],
-    "measurements": {
-      "kind": "unclear",
-      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
-      "url": "https://www.lcwaikiki.ua/dzhinsova-sorochka-vilnogo-kroyu-dlya-cholovikiv-korichneviy-o-5356510",
-      "sizes": {
-        "3XL": {
-          "Ширина спини": "60.5",
-          "Ширина грудей": "148",
-          "Довжина рукава": "64.8"
-        }
-      }
-    },
-    "color": "темно-коричневий",
-    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/9010416/v2/l_20262-w64363z8-rxc-99-76-96-188_a.jpg",
-    "product_url": "https://www.lcwaikiki.ua/dzhinsova-sorochka-vilnogo-kroyu-dlya-cholovikiv-korichneviy-o-5356510",
-    "store_name": "LC WAIKIKI",
-    "seller_type": "manufacturer",
-    "checked_at": "2026-12-02"
-  },
-  {
-    "id": "lcw-5571582",
-    "title": "Вільна посадка чоловіча джинсова сорочка",
-    "manufacturer": "LC Waikiki",
-    "is_known_brand": true,
-    "category": "shirts",
-    "cotton_group": "cotton_100",
-    "composition": "100% бавовна",
-    "cotton_percent": 100,
-    "composition_sources": [
-      {
-        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
-        "url": "https://www.lcwaikiki.ua/vilna-posadka-cholovicha-dzhinsova-sorochka-khaki-o-5571582",
-        "text": "Основна Тканина: %100 Бавовна",
-        "counts": true
-      }
-    ],
-    "composition_confirmed_by": 1,
-    "material_quality": "тип полотна магазин не вказує",
-    "country_of_origin": "Бангладеш",
-    "country_source": {
-      "url": "https://www.lcwaikiki.ua/vilna-posadka-cholovicha-dzhinsova-sorochka-khaki-o-5571582",
-      "text": "Країна походження: Бангладеш"
-    },
-    "article": "W6FV39Z8-VG4",
-    "price_uah": 699,
-    "old_price_uah": 1399,
+    "article": "W6FU39Z8-LGS",
+    "price_uah": 1299,
+    "old_price_uah": null,
     "sizes_available": [
       "L",
       "3XL"
@@ -565,20 +2836,371 @@
     "measurements": {
       "kind": "unclear",
       "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
-      "url": "https://www.lcwaikiki.ua/vilna-posadka-cholovicha-dzhinsova-sorochka-khaki-o-5571582",
+      "url": "https://www.lcwaikiki.ua/smugasta-gabardinova-sorochka-regular-fit-dlya-cholovikiv-temno-siniy-o-5532169",
       "sizes": {
         "3XL": {
-          "Ширина спини": "60.5",
-          "Ширина грудей": "148",
-          "Довжина рукава": "64.8"
+          "Ширина спини": "53",
+          "Ширина грудей": "141",
+          "Довжина рукава": "67"
         }
       }
     },
-    "color": "світлий хакі",
-    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/15359324/v2/l_20262-w6fv39z8-vg4-99-76-96-188_a.jpg",
-    "product_url": "https://www.lcwaikiki.ua/vilna-posadka-cholovicha-dzhinsova-sorochka-khaki-o-5571582",
+    "color": "темно-синій у смужку",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/15357489/v2/l_20262-w6fu39z8-lgs-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/smugasta-gabardinova-sorochka-regular-fit-dlya-cholovikiv-temno-siniy-o-5532169",
     "store_name": "LC WAIKIKI",
     "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lcw-5532168",
+    "title": "Смугаста сорочка з твілу звичайної посадки для чоловіків",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "shirts",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/smugasta-sorochka-z-tvilu-zvichaynoi-posadki-dlya-cholovikiv-bezheviy-o-5532168",
+        "text": "Основна Тканина: %100 Бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Туреччина",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/smugasta-sorochka-z-tvilu-zvichaynoi-posadki-dlya-cholovikiv-bezheviy-o-5532168",
+      "text": "Країна походження: Туреччина"
+    },
+    "article": "W6FU39Z8-LE8",
+    "price_uah": 1299,
+    "old_price_uah": null,
+    "sizes_available": [
+      "M",
+      "L",
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/smugasta-sorochka-z-tvilu-zvichaynoi-posadki-dlya-cholovikiv-bezheviy-o-5532168",
+      "sizes": {
+        "3XL": {
+          "Ширина спини": "53",
+          "Ширина грудей": "141",
+          "Довжина рукава": "67"
+        }
+      }
+    },
+    "color": "бежевий у смужку",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/15357489/v2/l_20262-w6fu39z8-le8-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/smugasta-sorochka-z-tvilu-zvichaynoi-posadki-dlya-cholovikiv-bezheviy-o-5532168",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lcw-5466231",
+    "title": "Чоловіча футболка з коміром поло",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/cholovicha-futbolka-z-komirom-polo-korichneviy-o-5466231",
+        "text": "Основна Тканина: %100 Бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Туреччина",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/cholovicha-futbolka-z-komirom-polo-korichneviy-o-5466231",
+      "text": "Країна походження: Туреччина"
+    },
+    "article": "W6CN05Z8-HCW",
+    "price_uah": 1399,
+    "old_price_uah": null,
+    "sizes_available": [
+      "XL",
+      "M",
+      "3XL",
+      "2XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/cholovicha-futbolka-z-komirom-polo-korichneviy-o-5466231",
+      "sizes": {
+        "3XL": {
+          "Ширина спини": "51.5",
+          "Ширина грудей": "136",
+          "Довжина рукава": "53.5"
+        }
+      }
+    },
+    "color": "коричневий",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/15205799/v2/l_20262-w6cn05z8-hcw-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/cholovicha-futbolka-z-komirom-polo-korichneviy-o-5466231",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lcw-5685489",
+    "title": "Сорочка звичайного крою в клітинку",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "shirts",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/sorochka-zvichaynogo-kroyu-v-klitinku-temno-siniy-o-5685489",
+        "text": "Основна Тканина: %100 Бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Туреччина",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/sorochka-zvichaynogo-kroyu-v-klitinku-temno-siniy-o-5685489",
+      "text": "Країна походження: Туреччина"
+    },
+    "article": "W6LF66Z8-LN6",
+    "price_uah": 1499,
+    "old_price_uah": null,
+    "sizes_available": [
+      "L",
+      "XL",
+      "4XL"
+    ],
+    "big_size_labels": [
+      "4XL"
+    ],
+    "size_tags": [
+      "4XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/sorochka-zvichaynogo-kroyu-v-klitinku-temno-siniy-o-5685489",
+      "sizes": {
+        "4XL": {
+          "Ширина спини": "54.5",
+          "Ширина грудей": "149",
+          "Довжина рукава": "67.5"
+        }
+      }
+    },
+    "color": "темно-синій у клітинку",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20262/15787358/v2/l_20262-w6lf66z8-ln6-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/sorochka-zvichaynogo-kroyu-v-klitinku-temno-siniy-o-5685489",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "lcw-5630765",
+    "title": "Оксамитова сорочка звичайного крою",
+    "manufacturer": "LC Waikiki",
+    "is_known_brand": true,
+    "category": "shirts",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару на сайті бренду (lcwaikiki.ua, продає сам LC Waikiki)",
+        "url": "https://www.lcwaikiki.ua/oksamitova-sorochka-zvichaynogo-kroyu-korichneviy-o-5630765",
+        "text": "Основна Тканина: %100 Бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Туреччина",
+    "country_source": {
+      "url": "https://www.lcwaikiki.ua/oksamitova-sorochka-zvichaynogo-kroyu-korichneviy-o-5630765",
+      "text": "Країна походження: Туреччина"
+    },
+    "article": "W7J123Z8-H55",
+    "price_uah": 1599,
+    "old_price_uah": null,
+    "sizes_available": [
+      "4XL",
+      "XL",
+      "M",
+      "L",
+      "2XL"
+    ],
+    "big_size_labels": [
+      "4XL"
+    ],
+    "size_tags": [
+      "4XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "заміри цієї моделі у вікні «Посібник по розмірах» на сторінці товару (lcwaikiki.ua)",
+      "url": "https://www.lcwaikiki.ua/oksamitova-sorochka-zvichaynogo-kroyu-korichneviy-o-5630765",
+      "sizes": {
+        "4XL": {
+          "Ширина спини": "54.5",
+          "Ширина грудей": "149",
+          "Довжина рукава": "67.5"
+        }
+      }
+    },
+    "color": "світло-коричневий",
+    "image_url": "https://img-lcwaikiki.mncdn.com/mnpadding/600/800/ffffff/pim/productimages/20272/15588044/v2/l_20272-w7j123z8-h55-99-76-96-188_a.jpg",
+    "product_url": "https://www.lcwaikiki.ua/oksamitova-sorochka-zvichaynogo-kroyu-korichneviy-o-5630765",
+    "store_name": "LC WAIKIKI",
+    "seller_type": "manufacturer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "itm-11177276",
+    "title": "Футболка",
+    "manufacturer": "Levi's",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (маркетплейс INTERTOP, продавець ФОП Сергеєва Марія Володимирівна)",
+        "url": "https://intertop.ua/uk-ua/product/t-shirts-levis-11177276/",
+        "text": "світовий лідер у виробництві джинсів. Склад - 100% бавовна Фасон - прямий Виріз горловини",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна продавець не вказує",
+    "country_of_origin": "Єгипет",
+    "country_source": {
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-levis-11177276/",
+      "text": "Країна: Єгипет"
+    },
+    "article": "17385;0002",
+    "price_uah": 1790,
+    "old_price_uah": null,
+    "sizes_available": [
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "таблиця розмірів на сторінці товару (INTERTOP)",
+      "url": "https://intertop.ua/uk-ua/product/t-shirts-levis-11177276/",
+      "sizes": {
+        "3XL": {
+          "Обхват грудей": "127–132,1",
+          "Обхват талії": "111,8–116,8",
+          "Обхват стегон": "127–132,1",
+          "Обхват шиї": "46,6–47,6"
+        }
+      }
+    },
+    "color": "чорний",
+    "image_url": "https://s1.media.intertop.com/load/mp877805/big/MAIN.webp",
+    "product_url": "https://intertop.ua/uk-ua/product/t-shirts-levis-11177276/",
+    "store_name": "INTERTOP (маркетплейс)",
+    "seller_name": "ФОП Сергеєва Марія Володимирівна",
+    "seller_type": "marketplace",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "ms-190762",
+    "title": "Футболка M NSW TEE STD CLUB CNCT BRND",
+    "manufacturer": "Nike",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (MEGASPORT)",
+        "url": "https://megasport.ua/ua/product/nike_m-nsw-tee-std-club-cnct-brnd_c757c8b20760/",
+        "text": "Матеріали: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "В'єтнам",
+    "country_source": {
+      "url": "https://megasport.ua/ua/product/nike_m-nsw-tee-std-club-cnct-brnd_c757c8b20760/",
+      "text": "Виробник: В'єтнам"
+    },
+    "article": "IM3745-100",
+    "price_uah": 1990,
+    "old_price_uah": null,
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "big_size_labels": [
+      "XXXL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "body",
+      "source": "заміри біля кожного розміру на сторінці товару (MEGASPORT)",
+      "url": "https://megasport.ua/ua/product/nike_m-nsw-tee-std-club-cnct-brnd_c757c8b20760/",
+      "sizes": {
+        "XXXL": {
+          "Обхват грудей": "136–148",
+          "Обхват талії": "121–133",
+          "Обхват стегон": "128–136",
+          "Зріст": "170–183"
+        }
+      }
+    },
+    "color": "білий",
+    "image_url": "https://megasport.ua/api/s3/images/megasport-dev/products/3555570144/6adefd6d33096-68e7b68.png",
+    "product_url": "https://megasport.ua/ua/product/nike_m-nsw-tee-std-club-cnct-brnd_c757c8b20760/",
+    "store_name": "MEGASPORT",
+    "seller_type": "retailer",
     "checked_at": "2026-12-02"
   }
 ]
