@@ -17,15 +17,16 @@
       <h1 class="brand">Бавовна <span>3XL–4XL</span></h1>
       <span class="count" id="count"></span>
     </div>
-    <label class="search">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="q" type="search" placeholder="Назва або виробник" autocomplete="off" enterkeyhint="search">
-    </label>
     <nav class="chips" id="cats" aria-label="Категорії"></nav>
-    <div class="row">
-      <div class="seg" id="cotton" role="radiogroup" aria-label="Група бавовни">
-        <button data-v="all" class="on">Усі</button><button data-v="cotton_100">100%</button><button data-v="cotton_70">70%+</button>
-      </div>
+    <div class="seg" id="cotton" role="radiogroup" aria-label="Група бавовни">
+      <button data-v="all" class="on">Усі</button><button data-v="cotton_100">100%</button><button data-v="cotton_70">70%+</button>
+    </div>
+    <!-- під час прокрутки на екрані лишається тільки цей рядок -->
+    <div class="row" id="stick">
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Назва або бренд" aria-label="Пошук" autocomplete="off" enterkeyhint="search">
+      </label>
       <button class="btn-ghost" id="openFilters">Фільтри <b id="fbadge" hidden></b></button>
     </div>
   </header>

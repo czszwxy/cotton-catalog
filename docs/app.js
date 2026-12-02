@@ -167,6 +167,11 @@ $('#filters').addEventListener('close', () => { delete document.body.dataset.she
 $('#filters').addEventListener('click', e => { if (e.target === e.currentTarget) e.currentTarget.close(); }); // тап по затемненню
 $('#reset').onclick = () => { Object.assign(state, { cat: 'all', cotton: 'all', q: '', sizes: new Set(), makers: new Set(), pmin: null, pmax: null }); $('#q').value = ''; render(); };
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
+// Шапка прилипає так, що над рядком пошуку лишається 10px; решта шапки ховається вгорі екрана.
+const head = $('.top');
+new ResizeObserver(() => { head.style.top = -($('#stick').offsetTop - 10) + 'px'; }).observe(head);
+// Фокус клавіатурою чи читачем екрана на схованій частині шапки — показати її.
+head.addEventListener('focusin', e => { if (e.target.getBoundingClientRect().top < 0) window.scrollTo(0, 0); });
 
 // ---------- старт ----------
 if (tg) {
