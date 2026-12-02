@@ -1,5 +1,60 @@
 [
   {
+    "id": "rz-467222784",
+    "title": "Поло чоловіче",
+    "manufacturer": "s.Oliver",
+    "is_known_brand": true,
+    "category": "tshirts_polo",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає RozetkaEU — ROZETKA EU Sp. z o.o.)",
+        "url": "https://rozetka.com.ua/ua/soliver-4099973743935/p467222784/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Бангладеш",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/soliver-4099973743935/p467222784/",
+      "text": "Країна-виробник товару: Бангладеш"
+    },
+    "article": "EAN 4099973743935",
+    "price_uah": 459,
+    "old_price_uah": 1199,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/soliver-4099973743935/p467222784/",
+      "sizes": {
+        "3XL": {
+          "Обхват грудей": "136",
+          "Обхват талії": "125",
+          "Обхват стегон": "130"
+        }
+      }
+    },
+    "color": "білий",
+    "image_url": "https://content1.rozetka.com.ua/goods/images/original/496967160.jpg",
+    "product_url": "https://rozetka.com.ua/ua/soliver-4099973743935/p467222784/",
+    "store_name": "ROZETKA",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
     "id": "itm-9866902",
     "title": "Футболка з принтом",
     "manufacturer": "Mustang",
@@ -931,6 +986,61 @@
     "image_url": "https://megasport.ua/api/s3/images/megasport-dev/products/3555570144/6afec0ba05860-68e7b68.png",
     "product_url": "https://megasport.ua/ua/product/puma_ess-no-1-logo-jersey-shorts-10_682357a892c35/",
     "store_name": "MEGASPORT",
+    "seller_type": "retailer",
+    "checked_at": "2026-12-02"
+  },
+  {
+    "id": "rz-439398980",
+    "title": "Сорочка бавовняна чоловіча",
+    "manufacturer": "s.Oliver",
+    "is_known_brand": true,
+    "category": "shirts",
+    "cotton_group": "cotton_100",
+    "composition": "100% бавовна",
+    "cotton_percent": 100,
+    "composition_sources": [
+      {
+        "source": "сторінка товару (ROZETKA, продає RozetkaEU — ROZETKA EU Sp. z o.o.)",
+        "url": "https://rozetka.com.ua/ua/soliver-4099976500849/p439398980/",
+        "text": "Склад: 100% бавовна",
+        "counts": true
+      }
+    ],
+    "composition_confirmed_by": 1,
+    "material_quality": "тип полотна магазин не вказує",
+    "country_of_origin": "Індія",
+    "country_source": {
+      "url": "https://rozetka.com.ua/ua/soliver-4099976500849/p439398980/",
+      "text": "Країна-виробник товару: Індія"
+    },
+    "article": "EAN 4099976500849",
+    "price_uah": 1009,
+    "old_price_uah": 2699,
+    "sizes_available": [
+      "3XL"
+    ],
+    "big_size_labels": [
+      "3XL"
+    ],
+    "size_tags": [
+      "3XL"
+    ],
+    "measurements": {
+      "kind": "unclear",
+      "source": "таблиця розмірів на сторінці товару (ROZETKA, кнопка «Таблиця розмірів»)",
+      "url": "https://rozetka.com.ua/ua/soliver-4099976500849/p439398980/",
+      "sizes": {
+        "3XL": {
+          "Обхват грудей": "136",
+          "Обхват талії": "125",
+          "Обхват стегон": "130"
+        }
+      }
+    },
+    "color": "світлий зелений",
+    "image_url": "https://content2.rozetka.com.ua/goods/images/original/482774427.jpg",
+    "product_url": "https://rozetka.com.ua/ua/soliver-4099976500849/p439398980/",
+    "store_name": "ROZETKA",
     "seller_type": "retailer",
     "checked_at": "2026-12-02"
   },

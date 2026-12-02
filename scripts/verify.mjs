@@ -186,8 +186,8 @@ async function rozetka(url) {
   return {
     price: main.price,
     composition: opts['Склад'] || null,
-    // seller_id 5 — «Продавець: Rozetka» (merchant_id буває 1 або 109)
-    inStock: main.sell_status === 'available' && main.seller_id === 5 ? [opts['Розмір'] || opts['Розмір виробника']].filter(Boolean) : [],
+    // seller_id 5 — «Продавець: Rozetka» (merchant_id 1 або 109), 128603 — RozetkaEU (ROZETKA EU Sp. z o.o.)
+    inStock: main.sell_status === 'available' && [5, 128603].includes(main.seller_id) ? [opts['Розмір'] || opts['Розмір виробника']].filter(Boolean) : [],
   };
 }
 

@@ -1,12 +1,13 @@
-# Звіт verify — 2026-12-02 20:48
+# Звіт verify — 2026-12-02 21:06
 
-✅ ок: 61 · ⚠️ змінилось: 0 · ❌ зламалось: 0 · 🔍 ручна перевірка: 7 · усього: 68
+✅ ок: 63 · ⚠️ змінилось: 0 · ❌ зламалось: 0 · 🔍 ручна перевірка: 7 · усього: 70
 
 ✅ — сторінка доступна, ціна в межах, 3XL/4XL є, склад збігається.  
 ⚠️ — щось змінилося (що саме — нижче).  ❌ — зламалось.  🔍 — сайт не пускає скрипти, треба відкрити посилання й глянути очима.
 
 | | id | товар | що не так |
 |---|---|---|---|
+| ✅ | rz-467222784 | [Поло чоловіче](https://rozetka.com.ua/ua/soliver-4099973743935/p467222784/) | — |
 | 🔍 | itm-9866902 | [Футболка з принтом](https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866902/) | intertop.ua не пускає скрипти (захист від ботів, HTTP 403) — відкрий посилання й перевір ціну, розміри та склад очима |
 | 🔍 | itm-9866883 | [Футболка з принтом](https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866883/) | intertop.ua не пускає скрипти (захист від ботів, HTTP 403) — відкрий посилання й перевір ціну, розміри та склад очима |
 | 🔍 | itm-9866912 | [Футболка з принтом](https://intertop.ua/uk-ua/product/t-shirts-mustang-jeans-9866912/) | intertop.ua не пускає скрипти (захист від ботів, HTTP 403) — відкрий посилання й перевір ціну, розміри та склад очима |
@@ -23,6 +24,7 @@
 | ✅ | ms-180392 | [Футболка City Walk T-Shirt](https://megasport.ua/ua/product/new-balance_city-walk-t-shirt_f410a5af1b35/) | — |
 | ✅ | ms-180391 | [Футболка City Walk T-Shirt](https://megasport.ua/ua/product/new-balance_city-walk-t-shirt_dfb3664c6f9d/) | — |
 | ✅ | ms-173728 | [Шорти ESS No. 1 Logo Jersey Shorts 10''](https://megasport.ua/ua/product/puma_ess-no-1-logo-jersey-shorts-10_682357a892c35/) | — |
+| ✅ | rz-439398980 | [Сорочка бавовняна чоловіча](https://rozetka.com.ua/ua/soliver-4099976500849/p439398980/) | — |
 | ✅ | ms-186020 | [Футболка Layered 574 Relaxed T-Shirt](https://megasport.ua/ua/product/new-balance_layered-574-relaxed-t-shirt_cb00efd6bc16/) | — |
 | ✅ | ms-186578 | [Футболка FCDK Small Logo](https://megasport.ua/ua/product/new-balance_fcdk-small-logo_e6b696886901/) | — |
 | ✅ | ms-186579 | [Футболка FCDK Graphic](https://megasport.ua/ua/product/new-balance_fcdk-graphic_250ff48ab8fc/) | — |
