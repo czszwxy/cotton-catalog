@@ -5,10 +5,7 @@
     "url": "https://intertop.ua",
     "legal_entity": "ТОВ «ІНТЕРТОП УКРАЇНА», ЄДРПОУ 41097426, 03056, м. Київ, просп. Берестейський, 23",
     "seller_type": "authorized_retailer",
-    "brands_in_catalog": [
-      "Marc O'Polo",
-      "Timberland"
-    ],
+    "brands_in_catalog": [],
     "why_authorized": [
       "У каталозі беремо лише товари, де в характеристиках «Тип продавця: INTERTOP», тобто продає сам Intertop, а не сторонній ФОП на маркетплейсі.",
       "У даних про наявність на сторінках товарів указано фірмові монобрендові магазини, з яких іде товар: сім магазинів «Marc O'Polo» (Passage Mall, Ocean Plaza, Sky Mall, Lavina Mall, River Mall, DREAM yellow, Respublika Park), «Timberland» (Sky Mall, Lavina Mall, River Mall, City Center, Respublika Park), «EA7» (Respublika Park), «Armani Exchange» (Gulliver). Отже, Intertop керує фірмовими магазинами цих брендів в Україні.",
@@ -26,9 +23,7 @@
     "url": "https://arber.ua",
     "legal_entity": "ТОВ «АРБЕР ФЕШН ГРУП», ЄДРПОУ 44768060 (зі сторінки «Обмін і повернення»)",
     "seller_type": "manufacturer",
-    "brands_in_catalog": [
-      "Arber"
-    ],
+    "brands_in_catalog": [],
     "why_authorized": [
       "Сторінка «Про бренд» (arber.ua/about): «Вертикально-інтегрована компанія», «Власне виробництво з пошиття ключового асортименту», «Виробництво на власних фабриках».",
       "Там само сказано, що бренд «купує матеріали та готову продукцію тільки у виробників». Тобто не все шиється на власних фабриках, тому країну беремо для кожного артикула окремо.",
@@ -45,13 +40,7 @@
     "url": "https://rozetka.com.ua",
     "legal_entity": "ТОВ «РОЗЕТКА. УА» (так названо в умовах використання сайту, rozetka.com.ua/ua/pages/legal_terms/)",
     "seller_type": "retailer",
-    "brands_in_catalog": [
-      "GAP",
-      "s.Oliver",
-      "Fruit of the loom",
-      "Lee",
-      "Gymshark"
-    ],
+    "brands_in_catalog": [],
     "why_authorized": [
       "Беремо лише товари, які продає сама Rozetka (у даних товару seller_id 5, на сторінці «Продавець: Rozetka»), а не сторонні продавці маркетплейсу.",
       "На сторінці кожного товару є склад, «Країна-виробник товару» і штрихкод EAN виробника.",
@@ -68,16 +57,7 @@
     "url": "https://intertop.ua",
     "legal_entity": "Майданчик — ТОВ «ІНТЕРТОП УКРАЇНА», ЄДРПОУ 41097426. Продавець — ФОП, вказаний у картці товару (ім'я, ІПН, адреса, IBAN показані на сторінці товару у вкладці «Про продавця»).",
     "seller_type": "marketplace",
-    "brands_in_catalog": [
-      "Роза",
-      "Promin",
-      "Носи своє",
-      "Levi's",
-      "Наталюкс",
-      "Mustang",
-      "Camel Active",
-      "Diverse"
-    ],
+    "brands_in_catalog": [],
     "why_authorized": [
       "Ви дозволили маркетплейси з прямою доставкою в Україну.",
       "Беремо лише картки, де склад з відсотками написаний в описі, а країна — у характеристиках.",
@@ -113,10 +93,7 @@
     "url": "https://megasport.ua",
     "legal_entity": "ТОВ «БАЛФОРТ», ТОВ «РЕДДИНГ», ТОВ «ВОКСХОЛ» та інші (так названо в угоді користувача, megasport.ua/ua/static/ugoda-koristuvacha/)",
     "seller_type": "retailer",
-    "brands_in_catalog": [
-      "Nike",
-      "Тризуб"
-    ],
+    "brands_in_catalog": [],
     "why_authorized": [
       "Мережа спортивних магазинів. На сторінці кожного товару є «Матеріали» зі складом у відсотках, «Виробник» (країна виробництва) і заміри для кожного розміру.",
       "Магазин пише, що продає лише оригінальні товари і має сертифікати якості (megasport.ua/ua/static/sertifikati-yakosti/). Документа, що MEGASPORT — авторизований продавець конкретного бренду, ми не знайшли, тому тип продавця — «retailer»."

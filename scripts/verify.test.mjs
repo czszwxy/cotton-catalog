@@ -1,7 +1,7 @@
 // node --test scripts/
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseComposition, sameComposition, offlineChecks, ADAPTERS } from './verify.mjs';
+import { parseComposition, sameComposition, offlineChecks, ADAPTERS, fitsUncle } from './verify.mjs';
 
 test('MEGASPORT: ціна, склад і наявність зі сторінки', () => {
   // розмітка скорочена з реальних сторінок megasport.ua (грудень 2026)
@@ -44,7 +44,7 @@ const good = {
   composition_sources: [{ source: 'сторінка товару', url: 'u', text: '97 % бавовна, 3% еластан', counts: true }],
   composition_confirmed_by: 1, material_quality: 'q', country_of_origin: 'Україна', price_uah: 1999, old_price_uah: null,
   sizes_available: ['58'], big_size_labels: ['58'], color: 'c', image_url: 'i', product_url: 'u', store_name: 's',
-  measurements: { kind: 'body', source: 'таблиця розмірів', url: 'u', sizes: { 58: { 'Обхват грудей': '116' } } },
+  measurements: { kind: 'body', source: 'таблиця розмірів', url: 'u', sizes: { 58: { 'Обхват грудей': '136–144', 'Обхват талії': '134–140' } } },
   seller_type: 'manufacturer', checked_at: '2026-12-01',
 };
 
@@ -54,6 +54,23 @@ test('межа ціни: від 500; джинси до 3000, решта до 200
   assert.ok(offlineChecks({ ...good, price_uah: 2001 }).some(s => s.includes('понад межу 2000')));
   assert.deepEqual(offlineChecks({ ...good, price_uah: 500 }), []);
   assert.ok(offlineChecks({ ...good, price_uah: 499 }).some(s => s.includes('нижча за 500')));
+  assert.deepEqual(offlineChecks({ ...good, price_uah: 450, old_price_uah: 600 }), []); // знижка: рахуємо звичайну ціну
+  assert.ok(offlineChecks({ ...good, manufacturer: 'Ager (Україна)' }).some(s => s.includes('Ager')));
+  assert.ok(offlineChecks({ ...good, rating: { value: 3.5, count: 12 } }).some(s => s.includes('погані відгуки')));
+  assert.deepEqual(offlineChecks({ ...good, rating: { value: 3, count: 2 } }), []); // 2 оцінки — ще не показник
+});
+
+test('посадка: груди й живіт ~140 см, широкі плечі', () => {
+  const p = (kind, row, category = 'tshirts_polo') => ({ category, measurements: { kind, sizes: { X: row } } });
+  assert.ok(fitsUncle(p('garment', { 'Обхват грудей': '144–146' }), 'X')); // Fruit of the Loom 4XL
+  assert.ok(!fitsUncle(p('garment', { 'Обхват грудей': '138–140' }), 'X')); // 3XL — тісно
+  assert.ok(!fitsUncle(p('body', { 'Обхват грудей': '136–148', 'Обхват талії': '121–133' }), 'X')); // Nike XXXL: живіт не влізе
+  assert.ok(fitsUncle(p('unclear', { 'Ширина спини': '53', 'Ширина грудей': '148' }), 'X')); // LC Waikiki 4XL
+  assert.ok(!fitsUncle(p('unclear', { 'Ширина спини': '51.5', 'Ширина грудей': '148' }), 'X')); // вузькі плечі
+  assert.ok(!fitsUncle(p('garment', { 'Напівобхват грудей': '57' }), 'X')); // 57 × 2 = 114
+  assert.ok(fitsUncle(p('garment', { Ширина: '74' }), 'X')); // 74 × 2 = 148
+  assert.ok(!fitsUncle(p('garment', { Довжина: '80' }), 'X')); // без грудей посадку не перевірити
+  assert.ok(!fitsUncle(p('unclear', { 'Обхват талії': '107' }, 'jeans'), 'X'));
   assert.deepEqual(offlineChecks({ ...good, category: 'jeans', price_uah: 2999 }), []);
   assert.ok(offlineChecks({ ...good, category: 'jeans', price_uah: 3001 }).some(s => s.includes('понад межу 3000')));
 });

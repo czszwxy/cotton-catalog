@@ -10,9 +10,33 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const UA = 'cotton-catalog-verify/1.0 (personal catalog check)';
 // Верхня межа ціни: джинси до 3000 грн, усе інше до 2000 (нижньої межі немає)
 export const maxPrice = category => (category === 'jeans' ? 3000 : 2000);
-// Нижня межа: дешевші речі — неякісні; і нічого, зробленого в Китаї
+// Нижня межа (звичайна ціна, знижка не рахується): дешевші речі — неякісні; нічого з Китаю; Ager — поганий виробник
 export const MIN_PRICE = 500;
 export const BANNED_COUNTRIES = ['Китай'];
+export const BANNED_BRANDS = ['Ager'];
+
+// Статура: обхвати грудей і живота ~140 см, широкі плечі — оцінка, не замір.
+// shortcut: пороги з оцінки статури; коли дядька поміряють, поміняти числа тут
+export const UNCLE = { chestBody: 138, waistBody: 134, chestItem: 144, waistItem: 140, shoulders: 53 };
+const top = v => { const m = String(v).replace(/,/g, '.').match(/(\d+(?:\.\d+)?)(?:\s*[–-]\s*(\d+(?:\.\d+)?))?/); return m ? +(m[2] || m[1]) : NaN; };
+// Чи підійде дядькові розмір size: беремо верхню межу кожного заміру; півширину (<100 см) подвоюємо до обхвату
+export function fitsUncle(p, size) {
+  const row = p.measurements?.sizes?.[size] || {};
+  const body = p.measurements?.kind === 'body';
+  let chest = NaN, waist = NaN, shoulders = NaN;
+  for (const [k, v] of Object.entries(row)) {
+    let n = top(v);
+    if (/ширина|напівобхват/i.test(k) && n < 100 && !/спини|плечей/i.test(k)) n *= 2;
+    if (/груд|^ширина$|ширина футболки|по проймі/i.test(k)) chest = n;
+    else if (/тал|живот|низу|знизу/i.test(k)) waist = n;
+    else if (/ширина (спини|плечей)/i.test(k)) shoulders = n;
+  }
+  const bottoms = ['pants', 'jeans', 'shorts'].includes(p.category);
+  if (bottoms ? isNaN(waist) : isNaN(chest)) return false; // без головного заміру посадку не перевірити
+  return (isNaN(chest) || chest >= (body ? UNCLE.chestBody : UNCLE.chestItem))
+    && (isNaN(waist) || waist >= (body ? UNCLE.waistBody : UNCLE.waistItem))
+    && (isNaN(shoulders) || shoulders >= UNCLE.shoulders);
+}
 const KINDS = ['garment', 'body', 'unclear'];
 const REQUIRED = ['id', 'title', 'manufacturer', 'category', 'cotton_group', 'composition', 'cotton_percent',
   'composition_sources', 'composition_confirmed_by', 'material_quality', 'country_of_origin', 'price_uah',
@@ -73,8 +97,10 @@ export function offlineChecks(p) {
   const want = p.cotton_percent === 100 ? 'cotton_100' : p.cotton_percent >= 70 ? 'cotton_70' : 'менше 70%';
   if (p.cotton_group !== want) issues.push(`cotton_group ${p.cotton_group}, а за відсотком має бути ${want}`);
   if (!(p.price_uah <= maxPrice(p.category))) issues.push(`ціна ${p.price_uah} понад межу ${maxPrice(p.category)} грн`);
-  if (!(p.price_uah >= MIN_PRICE)) issues.push(`ціна ${p.price_uah} нижча за ${MIN_PRICE} грн`);
+  if (!((p.old_price_uah || p.price_uah) >= MIN_PRICE)) issues.push(`ціна ${p.price_uah} нижча за ${MIN_PRICE} грн`);
   if (BANNED_COUNTRIES.includes(p.country_of_origin)) issues.push(`країна виробництва ${p.country_of_origin} — такі не беремо`);
+  if (BANNED_BRANDS.some(b => (p.manufacturer || '').startsWith(b))) issues.push(`виробник ${p.manufacturer} — такі не беремо`);
+  if (p.rating?.count >= 3 && p.rating.value < 4) issues.push(`погані відгуки: ${p.rating.value} з 5 (${p.rating.count})`);
   const m = p.measurements;
   if (m) {
     const sizes = Object.entries(m.sizes || {});
@@ -82,6 +108,7 @@ export function offlineChecks(p) {
     if (!m.url || !m.source) issues.push('у замірів не вказано джерело');
     if (!sizes.length || sizes.some(([, row]) => !Object.keys(row).length)) issues.push('у замірах порожня таблиця');
     for (const [s] of sizes) if (!(p.big_size_labels || []).includes(s)) issues.push(`заміри для розміру ${s}, якого немає серед великих`);
+    for (const [s] of sizes) if (!fitsUncle(p, s)) issues.push(`розмір ${s} за замірами не підійде дядькові`);
   }
   const n = (p.composition_sources || []).filter(s => s.counts).length;
   if (n !== p.composition_confirmed_by) issues.push(`composition_confirmed_by ${p.composition_confirmed_by}, а зарахованих джерел ${n}`);
@@ -183,7 +210,7 @@ async function verify(p) {
     if (Number.isFinite(d.price)) {
       if (d.price !== p.price_uah) res.changed.push(`ціна ${p.price_uah} → ${d.price}`);
       if (d.price > maxPrice(p.category)) res.changed.push(`ціна ${d.price} вища за межу ${maxPrice(p.category)} грн`);
-      else if (d.price < MIN_PRICE) res.changed.push(`ціна ${d.price} нижча за ${MIN_PRICE} грн`);
+      else if (d.price < MIN_PRICE && !(p.old_price_uah >= MIN_PRICE)) res.changed.push(`ціна ${d.price} нижча за ${MIN_PRICE} грн`);
       else res.ok.push(`ціна ${d.price}`);
     } else res.manual.push('ціну не вдалося прочитати');
     if (d.inStock) {
