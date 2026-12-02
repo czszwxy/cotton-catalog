@@ -598,6 +598,30 @@
     {
       "item": "ROZETKA: Dressmann — 1 шт. (https://rozetka.com.ua/ua/dressmann-smt2000000054025/p634314578/)",
       "reason": "«Країна-виробник: Німеччина», а бренд з Норвегія — схоже на помилку даних (перевірено 2 грудня 2026)"
+    },
+    {
+      "item": "LC WAIKIKI: LC WAIKIKI — 5 шт.",
+      "reason": "на сторінці кілька країн походження (наприклад, «Бангладеш,Туреччина»), для конкретної речі невідомо яка (перевірено 2 грудня 2026)"
+    },
+    {
+      "item": "LC WAIKIKI: LCW CLASSIC — 16 шт.",
+      "reason": "на сторінці кілька країн походження (наприклад, «Бангладеш,Туреччина»), для конкретної речі невідомо яка (перевірено 2 грудня 2026)"
+    },
+    {
+      "item": "LC WAIKIKI: LCW CLASSIC — 5 шт.",
+      "reason": "немає країни виробництва (перевірено 2 грудня 2026)"
+    },
+    {
+      "item": "LC WAIKIKI: SOUTHBLUE — 2 шт.",
+      "reason": "немає країни виробництва (перевірено 2 грудня 2026)"
+    },
+    {
+      "item": "LC WAIKIKI: LCW BUSINESS — 1 шт. (https://www.lcwaikiki.ua/cholovicha-sorochka-slim-fit-z-gabardinu-chorniy-o-4275731)",
+      "reason": "на сторінці кілька країн походження (наприклад, «Бангладеш,Туреччина»), для конкретної речі невідомо яка (перевірено 2 грудня 2026)"
+    },
+    {
+      "item": "LC WAIKIKI: SOUTHBLUE — 4 шт.",
+      "reason": "на сторінці кілька країн походження (наприклад, «Бангладеш,Туреччина»), для конкретної речі невідомо яка (перевірено 2 грудня 2026)"
     }
   ],
   "size_not_really_3xl": [
@@ -852,6 +876,30 @@
     {
       "item": "MEGASPORT: Тризуб — 1 шт. (https://megasport.ua/ua/product/tryzub_pixel-tee_f9e3bff92286/)",
       "reason": "бавовни 0% (перевірено 2 грудня 2026)"
+    },
+    {
+      "item": "LC WAIKIKI: LCW CLASSIC — 64 шт.",
+      "reason": "бавовни менше 70% (перевірено 2 грудня 2026)"
+    },
+    {
+      "item": "LC WAIKIKI: XSIDE ACTIVE — 1 шт. (https://www.lcwaikiki.ua/dikhayucha-sportivna-futbolka-z-kruglim-virizom-dlya-cholovikiv-biliy-o-5315349)",
+      "reason": "бавовни менше 70% (перевірено 2 грудня 2026)"
+    },
+    {
+      "item": "LC WAIKIKI: SOUTHBLUE — 12 шт.",
+      "reason": "бавовни менше 70% (перевірено 2 грудня 2026)"
+    },
+    {
+      "item": "LC WAIKIKI: LCW BUSINESS — 28 шт.",
+      "reason": "бавовни менше 70% (перевірено 2 грудня 2026)"
+    },
+    {
+      "item": "LC WAIKIKI: LCW VISION — 1 шт. (https://www.lcwaikiki.ua/teksturovana-cholovicha-sorochka-slim-fit-chorniy-o-5402807)",
+      "reason": "бавовни менше 70% (перевірено 2 грудня 2026)"
+    },
+    {
+      "item": "LC WAIKIKI: LC WAIKIKI — 1 шт. (https://www.lcwaikiki.ua/shorti-relax-fit-dlya-cholovikiv-chorniy-o-5618517)",
+      "reason": "бавовни менше 70% (перевірено 2 грудня 2026)"
     }
   ],
   "price_above_new_limit": [
