@@ -7,8 +7,6 @@
     "seller_type": "authorized_retailer",
     "brands_in_catalog": [
       "Marc O'Polo",
-      "Emporio Armani",
-      "EA7 Emporio Armani",
       "Timberland"
     ],
     "why_authorized": [
@@ -48,9 +46,6 @@
     "legal_entity": "ТОВ «РОЗЕТКА. УА» (так названо в умовах використання сайту, rozetka.com.ua/ua/pages/legal_terms/)",
     "seller_type": "retailer",
     "brands_in_catalog": [
-      "Calvin Klein",
-      "Tommy Hilfiger",
-      "Levi's",
       "GAP"
     ],
     "why_authorized": [
@@ -70,15 +65,13 @@
     "legal_entity": "Майданчик — ТОВ «ІНТЕРТОП УКРАЇНА», ЄДРПОУ 41097426. Продавець — ФОП, вказаний у картці товару (ім'я, ІПН, адреса, IBAN показані на сторінці товару у вкладці «Про продавця»).",
     "seller_type": "marketplace",
     "brands_in_catalog": [
-      "Diverse",
-      "Karl Lagerfeld",
+      "Носи своє",
+      "Роза",
+      "Promin",
       "Levi's",
-      "Fynch-Hatton",
-      "Pierre Cardin",
-      "Sun's House",
-      "Авіація Галичини",
-      "AVECS",
-      "Jack Wolfskin"
+      "Наталюкс",
+      "Mustang",
+      "Camel Active"
     ],
     "why_authorized": [
       "Ви дозволили маркетплейси з прямою доставкою в Україну.",
@@ -98,9 +91,7 @@
     "url": "https://largemoda.com.ua",
     "legal_entity": "ФОП Слива Дар’я Вадимівна, м. Харків (з публічної оферти largemoda.com.ua/publichna-oferta/)",
     "seller_type": "retailer",
-    "brands_in_catalog": [
-      "Pierre Cardin"
-    ],
+    "brands_in_catalog": [],
     "why_authorized": [
       "Спеціалізована мережа одягу великих розмірів «Три Кити» (Київ, Харків, Одеса). Працює 25 років, має шоуруми (bigsize.com.ua).",
       "Документа про авторизацію від брендів на сайті немає. Тому тип продавця — «retailer».",

@@ -22,17 +22,30 @@ const good = {
   id: 'x', title: 't', manufacturer: 'm', is_known_brand: false, category: 'shirts', cotton_group: 'cotton_70',
   composition: '97% бавовна, 3% еластан', cotton_percent: 97,
   composition_sources: [{ source: 'сторінка товару', url: 'u', text: '97 % бавовна, 3% еластан', counts: true }],
-  composition_confirmed_by: 1, material_quality: 'q', country_of_origin: 'Україна', price_uah: 3499, old_price_uah: null,
+  composition_confirmed_by: 1, material_quality: 'q', country_of_origin: 'Україна', price_uah: 1999, old_price_uah: null,
   sizes_available: ['58'], big_size_labels: ['58'], color: 'c', image_url: 'i', product_url: 'u', store_name: 's',
+  measurements: { kind: 'body', source: 'таблиця розмірів', url: 'u', sizes: { 58: { 'Обхват грудей': '116' } } },
   seller_type: 'manufacturer', checked_at: '2026-12-01',
 };
 
 test('узгоджений товар проходить без зауважень', () => assert.deepEqual(offlineChecks(good), []));
 
+test('межа ціни: джинси до 3000, решта до 2000', () => {
+  assert.ok(offlineChecks({ ...good, price_uah: 2001 }).some(s => s.includes('понад межу 2000')));
+  assert.deepEqual(offlineChecks({ ...good, category: 'jeans', price_uah: 2999 }), []);
+  assert.ok(offlineChecks({ ...good, category: 'jeans', price_uah: 3001 }).some(s => s.includes('понад межу 3000')));
+});
+
+test('заміри обовʼязкові й лише для великих розмірів', () => {
+  assert.ok(offlineChecks({ ...good, measurements: undefined }).some(s => s.includes('measurements')));
+  assert.ok(offlineChecks({ ...good, measurements: { ...good.measurements, kind: 'x' } }).some(s => s.includes('kind')));
+  assert.ok(offlineChecks({ ...good, measurements: { ...good.measurements, sizes: { 58: {} } } }).some(s => s.includes('порожня')));
+  assert.ok(offlineChecks({ ...good, measurements: { ...good.measurements, sizes: { L: { a: '1' } } } }).some(s => s.includes('розміру L')));
+});
+
 test('ловить неузгодженість', () => {
   assert.ok(offlineChecks({ ...good, cotton_group: 'cotton_100' }).some(s => s.includes('cotton_group')));
   assert.ok(offlineChecks({ ...good, composition: '90% бавовна, 3% еластан', cotton_percent: 90 }).some(s => s.includes('у сумі')));
-  assert.ok(offlineChecks({ ...good, price_uah: 5600 }).some(s => s.includes('поза')));
   assert.ok(offlineChecks({ ...good, country_of_origin: 'невідомо' }).some(s => s.includes('невідомо')));
   assert.ok(offlineChecks({ ...good, composition_confirmed_by: 2 }).some(s => s.includes('confirmed_by')));
 });

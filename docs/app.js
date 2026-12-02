@@ -63,6 +63,20 @@ const priceHtml = p => `<div class="price-now">${money(p.price_uah)}${p.old_pric
 const heart = p => `<button class="heart${favs.has(p.id) ? ' on' : ''}" data-fav="${esc(p.id)}" aria-label="${favs.has(p.id) ? 'Прибрати з обраного' : 'Додати в обране'}" aria-pressed="${favs.has(p.id)}"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9.2-8.6C1.4 8.7 3 5 6.6 5c2 0 3.4 1.2 4.1 2.4h2.6C14 6.2 15.4 5 17.4 5 21 5 22.6 8.7 21.2 11.4 19 15.6 12 20 12 20z"/></svg></button>`;
 const img = (p, cls) => `<div class="${cls}"><img src="${esc(p.image_url)}" alt="${esc(p.title)}" loading="lazy" onerror="this.parentNode.classList.add('broken')"></div>`;
 
+// «58» -> «58 (4XL)»: великі розміри й буквені теги в базі йдуть у тому самому порядку
+function sizeLabel(p, size) {
+  const i = p.big_size_labels.indexOf(size), tag = p.size_tags[i];
+  return BIG.includes(size) || p.big_size_labels.length !== p.size_tags.length || !tag ? size : `${size} (${tag})`;
+}
+
+// головний замір для картки: обхват грудей (верх) або талії (низ) першого великого розміру
+function keyMeasure(p) {
+  const [size, row] = Object.entries(p.measurements?.sizes || {})[0] || [];
+  if (!row) return '';
+  const [k, v] = Object.entries(row).find(([k]) => /груд|тал/i.test(k)) || Object.entries(row)[0];
+  return `<div class="mini-m">${esc(sizeLabel(p, size))}: ${esc(k.toLowerCase())} <b>${esc(v)} см</b></div>`;
+}
+
 function card(p) {
   const big = p.size_tags.join(', ');
   return `<a class="card" href="#/p/${encodeURIComponent(p.id)}">
@@ -72,8 +86,25 @@ function card(p) {
       <div class="name">${esc(p.title)}</div>
       ${badge(p)}
       <div class="sizes-mini">Є <b>${esc(big)}</b></div>
+      ${keyMeasure(p)}
       ${priceHtml(p)}
     </div></a>`;
+}
+
+const KIND = { garment: 'Заміри самої речі', body: 'Обхвати тіла, на які розрахований розмір', unclear: 'Таблиця магазину (не сказано, заміри тіла чи речі)' };
+function measures(p) {
+  const m = p.measurements;
+  if (!m) return '';
+  const rows = Object.entries(m.sizes).map(([size, r]) => `<div class="msize">
+      <div class="mlabel">Розмір ${esc(sizeLabel(p, size))}</div>
+      ${Object.entries(r).map(([k, v]) => `<div class="mrow"><span>${esc(k)}</span><b>${esc(v)} см</b></div>`).join('')}
+    </div>`).join('');
+  return `<section class="measure" aria-label="Заміри розміру">
+      <h3>Заміри</h3>
+      <div class="mkind">${KIND[m.kind]}</div>
+      ${rows}
+      <div class="note">Джерело: ${esc(m.source)}</div>
+    </section>`;
 }
 
 function productView(p) {
@@ -90,6 +121,7 @@ function productView(p) {
       ${priceHtml(p)}
       <div style="margin-top:8px">${badge(p)}</div>
     </div>
+    ${measures(p)}
     <dl class="specs">
       <div><dt>Виробник / бренд</dt><dd>${esc(p.manufacturer)}</dd></div>
       <div><dt>Країна виробництва</dt><dd>${esc(p.country_of_origin)}</dd></div>

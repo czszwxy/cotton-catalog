@@ -8,10 +8,12 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const UA = 'cotton-catalog-verify/1.0 (personal catalog check)';
-const PRICE_MIN = 2000, PRICE_MAX = 5000;
+// Верхня межа ціни: джинси до 3000 грн, усе інше до 2000 (нижньої межі немає)
+export const maxPrice = category => (category === 'jeans' ? 3000 : 2000);
+const KINDS = ['garment', 'body', 'unclear'];
 const REQUIRED = ['id', 'title', 'manufacturer', 'category', 'cotton_group', 'composition', 'cotton_percent',
   'composition_sources', 'composition_confirmed_by', 'material_quality', 'country_of_origin', 'price_uah',
-  'sizes_available', 'big_size_labels', 'color', 'image_url', 'product_url', 'store_name', 'seller_type', 'checked_at'];
+  'sizes_available', 'big_size_labels', 'measurements', 'color', 'image_url', 'product_url', 'store_name', 'seller_type', 'checked_at'];
 
 // ---------- склад: розбір і порівняння ----------
 const FIBERS = [
@@ -62,7 +64,15 @@ export function offlineChecks(p) {
   }
   const want = p.cotton_percent === 100 ? 'cotton_100' : p.cotton_percent >= 70 ? 'cotton_70' : 'менше 70%';
   if (p.cotton_group !== want) issues.push(`cotton_group ${p.cotton_group}, а за відсотком має бути ${want}`);
-  if (!(p.price_uah >= PRICE_MIN && p.price_uah <= PRICE_MAX)) issues.push(`ціна ${p.price_uah} поза ${PRICE_MIN}–${PRICE_MAX}`);
+  if (!(p.price_uah > 0 && p.price_uah <= maxPrice(p.category))) issues.push(`ціна ${p.price_uah} понад межу ${maxPrice(p.category)} грн`);
+  const m = p.measurements;
+  if (m) {
+    const sizes = Object.entries(m.sizes || {});
+    if (!KINDS.includes(m.kind)) issues.push(`measurements.kind «${m.kind}» — має бути ${KINDS.join(' / ')}`);
+    if (!m.url || !m.source) issues.push('у замірів не вказано джерело');
+    if (!sizes.length || sizes.some(([, row]) => !Object.keys(row).length)) issues.push('у замірах порожня таблиця');
+    for (const [s] of sizes) if (!(p.big_size_labels || []).includes(s)) issues.push(`заміри для розміру ${s}, якого немає серед великих`);
+  }
   const n = (p.composition_sources || []).filter(s => s.counts).length;
   if (n !== p.composition_confirmed_by) issues.push(`composition_confirmed_by ${p.composition_confirmed_by}, а зарахованих джерел ${n}`);
   return issues;
@@ -153,7 +163,7 @@ async function verify(p) {
     res.ok.push('сторінка відкривається');
     if (Number.isFinite(d.price)) {
       if (d.price !== p.price_uah) res.changed.push(`ціна ${p.price_uah} → ${d.price}`);
-      if (d.price < PRICE_MIN || d.price > PRICE_MAX) res.changed.push(`ціна ${d.price} вийшла за ${PRICE_MIN}–${PRICE_MAX}`);
+      if (d.price > maxPrice(p.category)) res.changed.push(`ціна ${d.price} вища за межу ${maxPrice(p.category)} грн`);
       else res.ok.push(`ціна ${d.price}`);
     } else res.manual.push('ціну не вдалося прочитати');
     if (d.inStock) {
