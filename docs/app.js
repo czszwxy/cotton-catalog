@@ -8,7 +8,7 @@ const haptic = kind => { try { kind === 'tap' ? tg?.HapticFeedback?.selectionCha
 
 const CATS = [['all', 'Усі'], ['tshirts_polo', 'Футболки й поло'], ['shirts', 'Сорочки'], ['pants', 'Штани'], ['jeans', 'Джинси'], ['shorts', 'Шорти']];
 const SORTS = [['cheap', 'Дешевші'], ['expensive', 'Дорожчі'], ['new', 'Нові']];
-const BIG = ['3XL', '4XL', '5XL', '6XL'];
+const BIG = ['2XL', '3XL', '4XL', '5XL', '6XL'];
 const SELLER = { manufacturer: 'сам виробник', authorized_retailer: 'офіційний продавець', retailer: 'великий магазин; авторизацію бренду не підтверджено', marketplace: 'продавець на маркетплейсі; авторизацію бренду не підтверджено' };
 const state = { cat: 'all', cotton: 'all', q: '', sizes: new Set(), makers: new Set(), pmin: null, pmax: null, sort: 'cheap' };
 let products = [], stores = {}, favs = new Set();

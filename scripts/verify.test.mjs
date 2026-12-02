@@ -44,7 +44,7 @@ const good = {
   composition_sources: [{ source: 'сторінка товару', url: 'u', text: '97 % бавовна, 3% еластан', counts: true }],
   composition_confirmed_by: 1, material_quality: 'q', country_of_origin: 'Україна', price_uah: 1999, old_price_uah: null,
   sizes_available: ['58'], big_size_labels: ['58'], color: 'c', image_url: 'i', product_url: 'u', store_name: 's',
-  measurements: { kind: 'body', source: 'таблиця розмірів', url: 'u', sizes: { 58: { 'Обхват грудей': '136–144', 'Обхват талії': '134–140' } } },
+  measurements: { kind: 'body', source: 'таблиця розмірів', url: 'u', sizes: { 58: { 'Обхват грудей': '128–136', 'Обхват талії': '108–114' } } },
   seller_type: 'manufacturer', checked_at: '2026-12-01',
 };
 
@@ -56,6 +56,7 @@ test('межа ціни: від 500; джинси до 3000, решта до 200
   assert.ok(offlineChecks({ ...good, price_uah: 499 }).some(s => s.includes('нижча за 500')));
   assert.deepEqual(offlineChecks({ ...good, price_uah: 450, old_price_uah: 600 }), []); // знижка: рахуємо звичайну ціну
   assert.ok(offlineChecks({ ...good, manufacturer: 'Ager (Україна)' }).some(s => s.includes('Ager')));
+  assert.ok(offlineChecks({ ...good, manufacturer: 'LC WAIKIKI' }).some(s => s.includes('не беремо'))); // мас-маркет мережа
   assert.ok(offlineChecks({ ...good, rating: { value: 3.5, count: 12 } }).some(s => s.includes('погані відгуки')));
   assert.deepEqual(offlineChecks({ ...good, rating: { value: 3, count: 2 } }), []); // 2 оцінки — ще не показник
   assert.ok(offlineChecks({ ...good, seller_type: 'marketplace' }).some(s => s.includes('невідомий бренд')));
@@ -76,6 +77,13 @@ test('посадка за речами, що сидять добре: майка
   assert.ok(fitsUncle(p('unclear', { 'Обхват талії': '107', 'Довжина внутрішнього шва': '80' }, 'jeans'), 'X')); // GAP W42L32
   assert.ok(!fitsUncle(p('unclear', { 'Обхват талії': '107', 'Довжина внутрішнього шва': '71' }, 'jeans'), 'X')); // закороткі
   assert.ok(!fitsUncle(p('unclear', { 'Обхват талії': '102' }, 'pants'), 'X'));
+  // завеликі теж не беремо
+  assert.ok(!fitsUncle(p('unclear', { 'Ширина грудей': '160' }, 'shirts'), 'X')); // 6XL
+  assert.ok(!fitsUncle(p('garment', { 'Обхват грудей': '154–156' }), 'X')); // Fruit of the Loom 5XL
+  assert.ok(!fitsUncle(p('unclear', { 'Обхват талії': '119' }, 'shorts'), 'X'));
+  assert.ok(!fitsUncle(p('body', { 'Груди': '142' }), 'X')); // LC Waikiki 5XL за таблицею тіла
+  assert.ok(fitsUncle(p('body', { 'Обхват грудей': '136–148' }), 'X')); // Nike XXXL: накриває 130–136
+  assert.ok(!fitsUncle(p('unclear', { 'Обхват талії': '107', 'Довжина внутрішнього шва': '86' }, 'jeans'), 'X')); // L34 задовгі
   assert.ok(offlineChecks({ ...good, title: 'Оксфордська сорочка slim fit' }).some(s => s.includes('slim')));
   assert.ok(offlineChecks({ ...good, category: 'tshirts_polo', measurements: { ...good.measurements, sizes: { 58: { 'Обхват грудей': '136', 'Довжина рукава': '92' } } } }).some(s => s.includes('лонгслів')));
   assert.deepEqual(offlineChecks({ ...good, category: 'jeans', price_uah: 2999 }), []);

@@ -13,33 +13,42 @@ export const maxPrice = category => (category === 'jeans' ? 3000 : 2000);
 // Нижня межа (звичайна ціна, знижка не рахується): дешевші речі — неякісні; нічого з Китаю; Ager — поганий виробник
 export const MIN_PRICE = 500;
 export const BANNED_COUNTRIES = ['Китай'];
-export const BANNED_BRANDS = ['Ager'];
+// Ager — поганий виробник; LC Waikiki і подібні дешеві мас-маркет мережі — погана якість (рішення власника каталогу)
+export const BANNED_BRANDS = ['Ager', 'LC Waikiki', 'Diverse', 'DeFacto', 'Koton', "Colin's", 'Sinsay', 'C&A'];
 
 // Заміри речей, які дядькові добре сидять: майка — півобхват грудей 65 см (обхват 130), довжина 75;
 // штани — півобхват талії 55 см (обхват 110), W42 L30 (талія 107 см, внутрішній шов 76 см).
-// Сорочці (тканина не тягнеться, як трикотаж) даємо +6 см у грудях; довжину й шов — з запасом 2–3 см.
-export const UNCLE = { chestKnit: 130, chestShirt: 136, chestBody: 130, lengthTop: 72, waist: 106, inseam: 74 };
-const top = v => { const m = String(v).replace(/,/g, '.').match(/(\d+(?:\.\d+)?)(?:\s*[–-]\s*(\d+(?:\.\d+)?))?/); return m ? +(m[2] || m[1]) : NaN; };
-// Чи підійде дядькові розмір size: беремо верхню межу кожного заміру; півширину (<100 см) подвоюємо до обхвату
+// Сорочці (тканина не тягнеться, як трикотаж) даємо +6 см у грудях. Верхня межа — щоб річ не була на кілька розмірів більшою.
+// Діапазони [від, до] для замірів самої речі; таблиця обхватів тіла має «накривати» тіло (body*: діапазон розміру перетинається з цим).
+export const UNCLE = {
+  chestKnit: [130, 146], chestShirt: [136, 152], lengthTop: [72, 86], waist: [106, 116], inseam: [74, 84],
+  chestBody: [130, 136], waistBody: [106, 112],
+};
+const range = v => { const m = String(v).replace(/,/g, '.').match(/(\d+(?:\.\d+)?)(?:\s*[–-]\s*(\d+(?:\.\d+)?))?/); return m ? [+m[1], +(m[2] || m[1])] : null; };
+const within = (r, [lo, hi]) => r[1] >= lo && r[1] <= hi; // верхня межа заміру речі в діапазоні
+const covers = (r, [lo, hi]) => r[1] >= lo && r[0] <= hi; // розмір з таблиці тіла перетинається з тілом дядька
+// Чи підійде дядькові розмір size; півширину (<100 см) подвоюємо до обхвату
 export function fitsUncle(p, size) {
   const row = p.measurements?.sizes?.[size] || {};
   const body = p.measurements?.kind === 'body';
-  let chest = NaN, waist = NaN, length = NaN, inseam = NaN;
+  let chest = null, waist = null, length = null, inseam = null;
   for (const [k, v] of Object.entries(row)) {
-    let n = top(v);
-    if (/ширина|напівобхват/i.test(k) && n < 100 && !/спини|плечей|рукава/i.test(k)) n *= 2;
-    if (/груд|^ширина$|ширина футболки|по проймі/i.test(k)) chest = n;
-    else if (/тал|живот/i.test(k)) waist = n;
-    else if (/внутр/i.test(k)) inseam = n;
-    else if (/^довжина$|довжина (виробу|по спин|спин|футболки)|загальна довжина/i.test(k)) length = n;
+    let r = range(v);
+    if (!r) continue;
+    if (/ширина|напівобхват/i.test(k) && r[1] < 100 && !/спини|плечей|рукава/i.test(k)) r = r.map(x => x * 2);
+    if (/груд|^ширина$|ширина футболки|по проймі/i.test(k)) chest = r;
+    else if (/тал|живот/i.test(k)) waist = r;
+    else if (/внутр/i.test(k)) inseam = r;
+    else if (/^довжина$|довжина (виробу|по спин|спин|футболки)|загальна довжина/i.test(k)) length = r;
   }
   if (['pants', 'jeans', 'shorts'].includes(p.category)) {
-    if (isNaN(waist)) return false; // без талії посадку не перевірити
-    return waist >= UNCLE.waist && (p.category === 'shorts' || body || isNaN(inseam) || inseam >= UNCLE.inseam);
+    if (!waist) return false; // без талії посадку не перевірити
+    return (body ? covers(waist, UNCLE.waistBody) : within(waist, UNCLE.waist))
+      && (p.category === 'shorts' || body || !inseam || within(inseam, UNCLE.inseam));
   }
-  if (isNaN(chest)) return false; // без грудей посадку не перевірити
-  const need = body ? UNCLE.chestBody : p.category === 'shirts' ? UNCLE.chestShirt : UNCLE.chestKnit;
-  return chest >= need && (isNaN(length) || length >= UNCLE.lengthTop);
+  if (!chest) return false; // без грудей посадку не перевірити
+  const ok = body ? covers(chest, UNCLE.chestBody) : within(chest, p.category === 'shirts' ? UNCLE.chestShirt : UNCLE.chestKnit);
+  return ok && (body || !length || within(length, UNCLE.lengthTop));
 }
 // Лонгслів — не футболка: у назві магазин це не завжди пише, але видно з довжини рукава
 const longSleeve = p => p.category === 'tshirts_polo' && Object.values(p.measurements?.sizes || {}).some(m => parseFloat(String(m['Довжина рукава'] || '').replace(',', '.')) > 70);
@@ -105,7 +114,7 @@ export function offlineChecks(p) {
   if (!(p.price_uah <= maxPrice(p.category))) issues.push(`ціна ${p.price_uah} понад межу ${maxPrice(p.category)} грн`);
   if (!((p.old_price_uah || p.price_uah) >= MIN_PRICE)) issues.push(`ціна ${p.price_uah} нижча за ${MIN_PRICE} грн`);
   if (BANNED_COUNTRIES.includes(p.country_of_origin)) issues.push(`країна виробництва ${p.country_of_origin} — такі не беремо`);
-  if (BANNED_BRANDS.some(b => (p.manufacturer || '').startsWith(b))) issues.push(`виробник ${p.manufacturer} — такі не беремо`);
+  if (BANNED_BRANDS.some(b => (p.manufacturer || '').toLowerCase().startsWith(b.toLowerCase()))) issues.push(`виробник ${p.manufacturer} — такі не беремо`);
   if (p.rating?.count >= 3 && p.rating.value < 4) issues.push(`погані відгуки: ${p.rating.value} з 5 (${p.rating.count})`);
   // перевірені бренди: невідомий бренд від продавця-ФОП беремо лише з добрими відгуками
   if (p.seller_type === 'marketplace' && !p.is_known_brand && !(p.rating?.count >= 3 && p.rating.value >= 4.5)) issues.push('невідомий бренд від продавця-ФОП без добрих відгуків');
