@@ -74,7 +74,8 @@ test('посадка за речами, що сидять добре: майка
   assert.ok(fitsUncle(p('body', { 'Обхват грудей': '126–130' }), 'X'));
   assert.ok(!fitsUncle(p('body', { 'Обхват під грудьми': '116–120' }), 'X'));
   assert.ok(!fitsUncle(p('garment', { Довжина: '80' }), 'X')); // без грудей посадку не перевірити
-  assert.ok(fitsUncle(p('unclear', { 'Обхват талії': '107', 'Довжина внутрішнього шва': '80' }, 'jeans'), 'X')); // GAP W42L32
+  assert.ok(fitsUncle(p('unclear', { 'Обхват талії': '107', 'Довжина внутрішнього шва': '76' }, 'jeans'), 'X')); // W42 L30
+  assert.ok(!fitsUncle(p('unclear', { 'Обхват талії': '107', 'Довжина внутрішнього шва': '80' }, 'jeans'), 'X')); // GAP W42L32: лише L30
   assert.ok(!fitsUncle(p('unclear', { 'Обхват талії': '107', 'Довжина внутрішнього шва': '71' }, 'jeans'), 'X')); // закороткі
   assert.ok(!fitsUncle(p('unclear', { 'Обхват талії': '102' }, 'pants'), 'X'));
   // завеликі теж не беремо

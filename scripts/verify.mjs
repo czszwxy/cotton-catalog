@@ -21,7 +21,7 @@ export const BANNED_BRANDS = ['Ager', 'LC Waikiki', 'Diverse', 'DeFacto', 'Koton
 // Сорочці (тканина не тягнеться, як трикотаж) даємо +6 см у грудях. Верхня межа — щоб річ не була на кілька розмірів більшою.
 // Діапазони [від, до] для замірів самої речі; таблиця обхватів тіла має «накривати» тіло (body*: діапазон розміру перетинається з цим).
 export const UNCLE = {
-  chestKnit: [130, 146], chestShirt: [136, 152], lengthTop: [72, 86], waist: [106, 116], inseam: [74, 84],
+  chestKnit: [130, 146], chestShirt: [136, 152], lengthTop: [72, 86], waist: [106, 116], inseam: [74, 79], // лише L30 (76 см), без підшивання
   chestBody: [130, 136], waistBody: [106, 112],
 };
 const range = v => { const m = String(v).replace(/,/g, '.').match(/(\d+(?:\.\d+)?)(?:\s*[–-]\s*(\d+(?:\.\d+)?))?/); return m ? [+m[1], +(m[2] || m[1])] : null; };
